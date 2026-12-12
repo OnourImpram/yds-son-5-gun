@@ -1,4 +1,4 @@
-# YDS Son 5 Gün | Proje geçmişi
+# YDS 90 | Proje geçmişi
 
 İngilizce YDS için hazırlanan beş günlük program, geçmiş kitapçıklarda görülen dilsel ayrımları özgün derslere, örneklere ve sınav provasına dönüştürdü. Programın ortak çekirdeğinde 176 görsel sözcük ve kalıp kartı, ayrıntılı dil bilgisi anlatımı, okuma atölyeleri ve gerekçeli çözümler yer alır.
 
@@ -10,6 +10,12 @@
 | 4 · İçerik ve prova incelemesi | 23 çoktan seçmeli madde ve dört açık uçlu görev düzenlendi. Beş güne 20 çözümlü örnek ve 20 aktarım sorusu eklendi. Puanlamada önceki soru bankasının anahtarı korundu. PDF görselleri ve cevap formu, HTML'de günlük okuma girişi, ayraç ve oynatıcı yeniden işlendi. | Soru ve seçenek gerekçeleri, medya dosyaları, PDF düzeni ve DOM davranışı denetlendi. Ayrıntılar [dördüncü baskı kaydında](Dorduncu_Baski_Inceleme.md). |
 | 23 Kasım 2026 · Sınav sonrası ek | Sekiz özgün alıştırma web ve PDF için hazırlandı. | Sekiz resmî madde, numara ve anahtar üzerinden [22 Kasım sınav kaydına](2026-YDS-2.md) bağlandı. |
 
+## 12 Aralık 2026 · Sürüm 5.0.0
+
+YDS 90 çalışma alanı, önceki beş günlük kitabın üzerine 90 günlük plan, performansa göre soru seçimi, aralıklı tekrar, dersler, iki tam deneme, hata defteri ve hesap başına özel ilerleme kaydı ekler. Kök giriş yeni platformu açar; özgün kitap `kitap.html` yolunda korunur. Yönetici rolü, erişim kuralları ve eşzamanlı kayıt koruması sunucuda uygulanır. Toplam 317 soru, 176 kelime kartı ve 10 ders vardır. Soru havuzu sonludur; tekrarlı alıştırma gerçek sınav puanı tahmini değildir.
+
+[Doğrulama kaydı](../docs/dogrulama.md) geçen testleri ve e-posta teslimi için bekleyen hizmet ayarlarını, [yayınlama rehberi](../docs/yayinlama.md) GitHub Pages ve Cloudflare kurulumunu açıklar.
+
 ## Yöntem ve sınırlar
 
 [Derlem yöntemi](../kaynak/source_analysis.md), dosya bazında görünen soru numaralarını ve yüzey biçimi sayımını açıklar. [Envanter](../kaynak/source_inventory.json) dosya kimliklerini ve SHA-256 özetlerini, [sayım dökümü](../kaynak/corpus_stats.json) toplu sonuçları ve kullanılan örüntüleri verir. Kitapçık PDF'leri, toplu soru metinleri ve örnek alıntı alanları bu dağıtımdan çıkarılmıştır. [Kaynakça](../kaynak/references.md) resmî belgelere ve öğretim kararlarının araştırma dayanaklarına bağlanır.
@@ -18,7 +24,8 @@ Kısmi ÖSYM seçkisinin rastgele örneklendiği varsayılamaz. Yüzey sayımı 
 
 ## Çıktılar
 
-- [Etkileşimli kitap](../index.html)
+- [YDS 90 çalışma alanı](../yds90/)
+- [Etkileşimli kitap](../kitap.html)
 - [Basılabilir hazırlık kitabı](../kitap/YDS_Son_5_Gun_Hazirlik_Kitabi.pdf)
 - [Yeniden üretim adımları](Yeniden_Uretim.md)
 - [Lisanslar ve atıflar](Lisanslar_ve_Atiflar.md)

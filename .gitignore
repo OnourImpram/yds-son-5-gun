@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.wrangler/
+.local/
+test-results/
+playwright-report/
+*.private.json
+__pycache__/
+*.pyc
+.openai/

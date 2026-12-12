@@ -1,0 +1,162 @@
+{
+  "vocab": {
+    "title": "Yakın anlamlıları bağlam içinde ayır",
+    "objective": "Bir sözcüğün yönünü, derecesini ve birlikte kullanıldığı öbeği sınayarak seçim yap.",
+    "steps": [
+      "Boşluğu kapatıp cümlenin olayını Türkçe birkaç sözcükle söyle. Varsa but, even, still ve no longer gibi işaretleri ekle.",
+      "Boşluğa gelecek sözcük türünü ve tamamlayıcıyı belirle. Örneğin allow someone to do ile prevent someone from doing aynı yapıyı almaz.",
+      "En yakın iki seçeneği tüm cümle içinde oku. Yalnız sözlük anlamını değil, anlam derecesini denetle: azaltmak ile ortadan kaldırmak aynı sonuç değildir."
+    ],
+    "example": {
+      "stem": "The new lining did not eliminate leakage, but it did ___ it. Which fits: curb or conceal?",
+      "answer": "curb",
+      "explanation": "Did not eliminate bir derece sınırı koyar. Curb sızıntıyı sınırlar. Conceal sızıntıyı gizleyebilir, ancak miktarın azaldığını söylemez."
+    },
+    "trap": "Sözcüğün olumlu veya olumsuz tınısı tek başına ayrım sağlamaz. Kalıbı ve eylemin nesnesini birlikte oku.",
+    "practice": "İki yeni cümle yaz. Birinde qualify a claim ile iddianın kapsamını daralt, diğerinde verify a claim ile doğrulamayı anlat."
+  },
+  "grammar": {
+    "title": "Cümlenin iskeletini görünür kıl",
+    "objective": "Ana yüklemi, öznesini ve zaman referansını yan cümleciklerden ayır.",
+    "steps": [
+      "Çekimli yüklemleri bul. Relative clause ve edat öbeklerini geçici olarak paranteze al.",
+      "Her yüklemin öznesini işaretle. Yakındaki isme değil yüklemi yöneten çekirdeğe bak.",
+      "Zaman, kip ve çatıyı ayrı ayrı denetle. By the time ile bir referans noktası verilen geçmişte hangi işin daha önce bittiğini belirle."
+    ],
+    "example": {
+      "stem": "The number of doors that require new hinges ___ fallen since March. Which fits: has or have?",
+      "answer": "has",
+      "explanation": "Ana özne the number. That require new hinges, doors sözcüğünü niteler. İçte require çoğul, ana yüklem has fallen tekil olur."
+    },
+    "trap": "The number of ile a number of aynı uyumu kurmaz. A number of doors have ... çoğul öznelerden söz eder.",
+    "practice": "The number of requests that need a signature has risen cümlesinde iki yüklemin öznesini ayrı ayrı bul. Ardından A number of requests ile başlayan yeni bir cümle kur."
+  },
+  "cloze": {
+    "title": "Boşluğun iki yanını birlikte oku",
+    "objective": "Bir paragrafta yerel dil bilgisini, önceki cümlenin amacı ve sonraki cümlenin yönüyle birleştir.",
+    "steps": [
+      "Seçenekleri incelemeden parçayı baştan sona oku. Her cümlenin işini bir kelimeyle not et: amaç, yöntem, sınır veya sonuç.",
+      "Boşluğun iki yanındaki biçimsel işareti bul. An isim ister, to bağlama göre mastar veya edat olabilir.",
+      "Çözümü yerleştirip komşu cümleyi tekrar oku. Örneğin sonuç bağlacını ancak ikinci cümle birinciden sonuç çıkarıyorsa seç."
+    ],
+    "example": {
+      "stem": "Every entry had a date. ___, three entries lacked a place of origin. Which transition fits: Nevertheless or Consequently?",
+      "answer": "Nevertheless",
+      "explanation": "Tarih alanının dolu olmasından köken alanının eksikliği çıkmaz. Nevertheless, tamamlanan bilgiye rağmen başka bir alanda eksikliği gösterir."
+    },
+    "trap": "Bir paragrafın bütün boşluklarında aynı stratejiyi kullanma. Bir boşluğun anahtarı edat kalıbı, diğerininki iki cümle arasındaki ödünleme olabilir.",
+    "practice": "Bir cloze parçasında önce en güvenli boşluğu doldur. Sonraki iki boşluk için ayrı ayrı hangi sözcüğün gerekçeni değiştireceğini belirt."
+  },
+  "sentence": {
+    "title": "Yarım cümlenin açıklık bıraktığı ilişkiyi bul",
+    "objective": "Bir cümleyi hem sözdizimi hem mantık bakımından tamamla.",
+    "steps": [
+      "Verilen bölüm çekimli ve bağımsız mı? Başındaki although, unless veya because ile tamamlanmayı mı bekliyor?",
+      "İkinci bölümün görevini seçenekleri görmeden öngör. Although beklentinin tersine kalan sonucu, because gerekçeyle uyumlu sonucu çağırır.",
+      "Kurulan tam cümlede zamirlerin dayanağını ve zaman sırasını denetle. Dil bilgisi doğru olan bir seçenek anlamda başarısız olabilir."
+    ],
+    "example": {
+      "stem": "Although the lamps had been installed in every room, ___ . Which continuation fits: the building still had no electricity / the installers had put in all the lamps?",
+      "answer": "the building still had no electricity",
+      "explanation": "Lambaların varlığı aydınlatma beklentisi doğurur. Elektrik yokluğu beklentiyi bozar. Diğer seçenek ilk bölümü tekrarlar."
+    },
+    "trap": "Although gördüğünde olumsuz kelime aramakla yetinme. İki olumlu cümle de beklentiye aykırı sonuçla bağlanabilir.",
+    "practice": "Bir tamamlamayı seçtikten sonra bağlacı because yap. Kurduğun ilişkinin neden değiştiğini bir cümleyle açıkla."
+  },
+  "translation": {
+    "title": "İki dil arasında anlam bileşenlerini koru",
+    "objective": "Özne, eylem yönü, kiplik, olumsuzluk ve kapsamı iki dilde eşleştir.",
+    "steps": [
+      "Cümleyi özne, temel eylem ve etkilenen nesne olarak yeniden kur. Türkçe edilgen cümlenin İngilizce karşılığı açık bir genel özne içerebilir.",
+      "May have, need not, only after, unless ve almost gibi işaretleri tek tek işaretle. Her birinin hangi sözcüğü sınırladığını belirle.",
+      "En güçlü iki seçeneği kaynak dile geri çevir. Birinde olmayan neden, kesinlik veya zorunluluk eklenmişse ele."
+    ],
+    "example": {
+      "stem": "The delay need not indicate a fault. Which is closer: Gecikme mutlaka bir arızaya işaret etmez / Gecikme bir arızaya işaret edemez?",
+      "answer": "Gecikme mutlaka bir arızaya işaret etmez.",
+      "explanation": "Need not indicate çıkarımın zorunlu olmadığını bildirir. Cannot indicate olsaydı arıza ihtimali dışlanırdı."
+    },
+    "trap": "Only if gerekli, if yeterli koşul anlatabilir. X only if Y ile Y happens whenever X aynı yönü kurar; Y alone guarantees X kurmaz.",
+    "practice": "“Arızanın giderilmiş olması, gecikmenin sona erdiği anlamına gelmek zorunda değildir” cümlesini İngilizceye çevir. Need not mean ve zaman ilişkisini denetle."
+  },
+  "reading": {
+    "title": "Çıkarımın sınırını metin belirler",
+    "objective": "Ana sav, ayrıntı, gönderim ve çıkarım sorularında pasajın desteklediği en dar iddiayı bul.",
+    "steps": [
+      "Önce sorunun türünü belirle. Ana sav için bütün pasajın görevine, ayrıntı için ilgili cümleye dön.",
+      "Doğru olduğunu düşündüğün seçeneğin yanına onu destekleyen kısa ifadeyi koy. Tek kelime örtüşmesi yerine ilişkileri denetle.",
+      "Çeldiricinin hangi adımda kanıtı aştığını adlandır. Sıra nedensellik, örneklem evren, olasılık kesinlik değildir."
+    ],
+    "example": {
+      "stem": "An archive listed maps lent to visitors. Maps kept in a locked room were never lent. Can the loans list establish how many maps the archive owned?",
+      "answer": "No. It omits at least one class of map.",
+      "explanation": "Kilitli odadaki haritalar ödünç verilmiyor. Ödünç listesini envanter yerine kullanmak, gözlemi koleksiyonun tümüne geneller."
+    },
+    "trap": "Yazarın sözünü ettiği alternatif açıklama, yazarın kesin kabul ettiği açıklama olmayabilir. Proposed, may ve established ayrımını izle.",
+    "practice": "Bir pasaj için üç ayrı soru yaz: metnin açıkça söylediği, iki cümleden çıkarılabilen ve metne bakarak bilinemeyen bir şey."
+  },
+  "dialogue": {
+    "title": "Boşluğun her iki yanına yanıt ver",
+    "objective": "Konuşmacının amacını ve bir sonraki konuşma sırasının önvarsayımını birlikte çöz.",
+    "steps": [
+      "Boşluktan önceki söz edimini adlandır: soru, kuşku, itiraz, öneri veya düzeltme.",
+      "Boşluktan sonraki yanıtın kabul ettiği bilgiyi bul. In that case bir koşul, exactly ortak bir çıkarım, not necessarily bir genelleme bekler.",
+      "Yanıtı iki komşu konuşmayla sesli oku. İlk konuşmaya uyan ama sonraki tepkiyi hazırlamayan seçeneği ele."
+    ],
+    "example": {
+      "stem": "A: The queue is shorter. Is service faster? B: ___. A: Good point. I will check whether fewer people are arriving.",
+      "answer": "Perhaps, but a lower arrival rate could also shorten the queue.",
+      "explanation": "B, ilk soruya ihtimal düzeyinde yanıt verir. Sonraki arrival rate ölçümünü gerektiren alternatif açıklamayı da sunar."
+    },
+    "trap": "Aynı konudaki iki ifade konuşma çifti oluşturmayabilir. Who sorusu, neden bildiren bir cevapla tamamlanmaz.",
+    "practice": "Bir konuşmada son repliği sil. Sonra geri koy ve hangi iki seçeneği elediğini yaz."
+  },
+  "restatement": {
+    "title": "Yeniden ifadede mantık yönünü denetle",
+    "objective": "Sözcükler değişse bile aynı doğruluk koşullarını koruyan cümleyi belirle.",
+    "steps": [
+      "Cümleyi basitleştirirken miktar, zaman ve kip işaretlerini tut. Some, all, only, before ile may silindiğinde anlam değişebilir.",
+      "Koşul varsa okla göster. X only if Y, X gerçekleşirse Y gerekir demektir. Y tek başına X sonucunu doğurmaz.",
+      "Aday cümleyi çürüten küçük bir karşı örnek tasarla. Kaynak doğruyken aday yanlış olabiliyorsa eşdeğer değildir."
+    ],
+    "example": {
+      "stem": "A receipt is required for a refund. Does this say that anyone holding a receipt will receive a refund?",
+      "answer": "No. A receipt is a necessary condition.",
+      "explanation": "Makbuzsuz iade yapılamaması, her makbuz sahibine iade yapılacağı anlamına gelmez. Ek koşullar olabilir."
+    },
+    "trap": "Yüzeyde aynı sözcükler güvence vermez. Failure to prove X ve proof that X is false farklı iddialardır.",
+    "practice": "“Not all the samples were damaged” için iki yeniden ifade yaz. Some escaped damage anlamını koruyanı, none were damaged iddiasından ayır."
+  },
+  "paragraph": {
+    "title": "Boşluğun öncesiyle sonrasını bağla",
+    "objective": "Bir cümlenin iki geçişi birden tamamlamasını sağla.",
+    "steps": [
+      "Boşluktan önce hazırlanmış beklentiyi bul. Bir sorun anlatıldıysa metin örnek, neden veya çözümle ilerleyebilir.",
+      "Sonraki cümlenin başındaki this, these, such veya however neye dönüyor? Boşluğa somut bir öncül gerekip gerekmediğini belirle.",
+      "Seçeneği yerleştir ve üç cümleyi birlikte oku. Öncekiyle aynı konuda ama sonraki gönderimle uyumsuz cümleyi ele."
+    ],
+    "example": {
+      "stem": "The notices on the door were often missed. ___. That change placed the warning directly beside the handle.",
+      "answer": "The caretaker moved the warning from the upper panel to where people reached to open the door.",
+      "explanation": "That change önceki yer değiştirme eylemine, beside the handle yeni konuma bağlanır."
+    },
+    "trap": "Yeni cümledeki bilgi genel olarak doğru olabilir. Yerel bağ için hem önceki sorunu hem sonraki gönderimi denetle.",
+    "practice": "Bir paragrafta boşluktan sonraki ilk zamir veya bağlacı işaretle. İki adayın bu sözcüğe sunduğu öncülleri karşılaştır."
+  },
+  "irrelevant": {
+    "title": "Kopuk cümleyi çıkarıp metni yeniden oku",
+    "objective": "Konu sözcüğü ortak olsa da açıklama zincirinden ayrılan cümleyi saptayıp çıkarma testi uygula.",
+    "steps": [
+      "Her cümle için kısa bir işlev yaz. Örneğin I sorun, II yöntem, III veri, IV yorum, V sonuç.",
+      "Adayı geçici olarak çıkar. Öncesi ve sonrası arasında gönderim, zaman sırası veya neden-sonuç bağının güçlenip güçlenmediğine bak.",
+      "Kalan cümlelerden birinin zamirini öncülsüz bırakıyorsan başka aday dene. İlk veya son cümle de bütünlüğü bozabilir."
+    ],
+    "example": {
+      "stem": "(I) The labels faded outdoors. (II) The team put clear covers over them. (III) The covers arrived in a van with new tyres. (IV) The covers kept rain away from the ink. Which sentence interrupts the explanation?",
+      "answer": "III",
+      "explanation": "I sorun, II çözüm, IV çözümün nasıl işlediği. III, kapaklardan aracın lastiklerine geçer. Çıkarılınca II ile IV doğrudan bağlanır."
+    },
+    "trap": "Sözcük tekrarı konu birliğine eşit değildir. The covers ifadesini yineleyen III, sorunun açıklanmasına katkı sağlamaz.",
+    "practice": "Bir metinde en şüpheli iki cümleyi sırayla çıkar. Her çıkarımdan sonra kalan ilk bağ kopukluğunu adlandır."
+  }
+}

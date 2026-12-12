@@ -1,4 +1,4 @@
-"""Publish the external-media book and the YDS/2 supplement to Pages."""
+"""Publish the archived study book and supplement without replacing YDS 90."""
 
 from pathlib import Path
 
@@ -47,7 +47,7 @@ def main():
     hero = '</div>' + supplement + download + HERO_SPLIT.removeprefix('</div>')
     html = replace_once(html, HEAD_END, DOWNLOAD_STYLE + HEAD_END)
     html = replace_once(html, HERO_SPLIT, hero)
-    (SITE / 'index.html').write_text(html, encoding='utf-8')
+    (SITE / 'kitap.html').write_text(html, encoding='utf-8')
 
 
 if __name__ == '__main__':

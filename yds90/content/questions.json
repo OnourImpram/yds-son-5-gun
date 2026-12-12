@@ -1,0 +1,2641 @@
+{
+  "notice": "Özgün, kurgusal öğretim maddeleri. Zorluk etiketleri öğretimsel tahmindir. Resmî veya psikometrik olarak kalibre edilmiş sınav değildir.",
+  "passages": {
+    "B-c1": "A council wanted to learn which bus stops lacked shelter. Volunteers first drew up a list (17) ---- walking the entire route. The list covered every stop, (18) ---- it did not show how many people used each one. The council therefore asked drivers to count passengers for a week. A stop (19) ---- regularly served thirty people received a higher priority than one used only occasionally. Even so, the counts were treated as (20) ----, since the survey took place during a holiday. The council agreed to check them again before (21) ---- money to any construction work.",
+    "B-c2": "When a printer sold his workshop, he left a cabinet of metal type behind. Most pieces looked (22) ---- at first glance. On closer inspection, an apprentice noticed tiny cuts on some letters. She arranged the letters in sets (23) ---- the shapes of these cuts. Each set seemed to belong to a different batch. (24) ---- this interpretation was plausible, the cuts could also have resulted from later repairs. To distinguish (25) ---- these possibilities, she examined dated samples of printing. Some cuts appeared in samples (26) ---- well before the first recorded repair.",
+    "B-r1": "The winter ferry to Alder Island used to wait beside the market, where passengers could see the boat from the shelter. When repairs moved the departure point around a corner, complaints about long waits increased. The harbour office first proposed adding a sailing. A clerk who read the complaints noticed that few mentioned missed departures. Most described leaving the shelter repeatedly to check whether the boat had arrived. The office therefore tried a cheaper change: a light in the shelter that came on when boarding began. Complaints fell the following winter, although the timetable stayed the same. That winter was milder, too. The clerk advised keeping the light, but resisted a claim that it had shortened the crossing.",
+    "B-r2": "At a pottery school, apprentices once learned to gauge the thickness of a bowl by tapping its side. A teacher replaced this exercise with a digital gauge and found that beginners reached the requested thickness more often. Yet when asked to shape a bowl away from the gauge, several could not decide when to stop trimming. The teacher restored the tapping exercise, now asking students first to predict the reading and then to check it on the screen. The screen had not become less accurate. What changed was the moment at which learners consulted it. An exact reading that arrives after a prediction can expose an error in judgement; one that is available throughout may allow a learner to finish without making that judgement at all.",
+    "B-r3": "A coastal village had two names for the wind that reached its quay from the east. In a visitor’s notebook the names were translated simply as “east wind”, which made one of them seem unnecessary. Fishers used the first name for the wind before it passed the high wall and the second for the gust that curled back after striking the wall. A sailor approaching from the open bay could use the visitor’s expression without much difficulty. Someone tying a small boat to the quay had reason to be more precise. When a new harbour guide was prepared, its editor retained both local names, adding a drawing of the wall. The drawing explained a difference that a list of compass points could not show.",
+    "B-r4": "A theatre once offered unsold seats cheaply five minutes before a performance. Regular customers learned to wait, and advance sales declined. To reverse this, the manager replaced the last-minute offer with a draw held two days earlier. Entry to the draw was free, but winners had to accept whichever seats remained after ordinary bookings. Advance sales recovered. One explanation was that customers disliked uncertainty about location more than they disliked the higher price. Another was that some who enjoyed waiting outside the theatre simply stopped coming once the queue disappeared. Ticket totals alone could not distinguish these accounts. The manager therefore proposed asking former queue members whether they had bought an ordinary ticket, entered the draw, or stayed away.",
+    "B-r5": "During a hill walk, a guide asked trainees to estimate the distance to a hut. From the first viewpoint, a narrow stream looked as though it ran beside the building. After walking sideways along the ridge, the trainees saw the stream move across their view while the hut hardly shifted against the far slope. Their initial sketch had placed the two features at roughly the same distance. They revised it without moving any closer to the hut. The guide's point was modest: changing viewpoint could reveal a mistake about which feature was nearer. It did not supply the hut's exact distance. For that, the trainees would need a known length or some other scale.",
+    "P-r1": "An allotment club lent tools for two-hour periods. During a trial week, it opened one row for each member who used a particular tool. When that member used the same tool for another period, the period was added to the same row. The long spade had fewer rows than the short one. A member took this to mean that the long spade had spent fewer periods in use. Yet several rows for the long spade covered much of a day, while most rows for the short one covered a single period. The club decided to count occupied periods as well as borrowers before deciding whether to replace the long spade.",
+    "P-r2": "A librarian compared the books requested at two desks in the same reading room. At the larger desk, users wrote a title on a slip. At the smaller desk, users selected a title from a printed list. The smaller desk produced fewer distinct titles, even on days when both desks received the same number of requests. The first interpretation was that users who chose the smaller desk had narrower interests. The librarian then found that assistants at either desk had been told to direct anyone without a title in mind to the smaller one. Its shorter list of requests could therefore reflect both the available choices and the way readers reached the desk."
+  },
+  "questions": [
+    {
+      "id": "B01",
+      "type": "vocab",
+      "skill": "Bağlamdan sıfat",
+      "difficulty": "orta-ileri",
+      "stem": "The schedule was described as ----: it would take effect immediately but could be revised once the river survey was complete.",
+      "options": [
+        "binding for life",
+        "provisional",
+        "retrospective",
+        "overdue",
+        "redundant"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ömür boyu bağlayıcılık, sonradan değiştirme olanağıyla çelişir.",
+        "Hemen uygulanabilmesi kesinleştiği anlamına gelmez. Araştırma bitince değişebilmesi provisional seçeneğini destekler.",
+        "Retrospective geçmişe dönüktür. Takvim şimdi yürürlüğe girecek.",
+        "Overdue gecikmiş demektir. Metinde vadenin aşıldığı söylenmiyor.",
+        "Redundant gereksiz ya da yinelenen demektir. Takvim gerekli olabilir."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B02",
+      "type": "vocab",
+      "skill": "Eşdizim",
+      "difficulty": "orta-ileri",
+      "stem": "When the original invoice disappeared, a copy from the supplier helped ---- the accountant’s claim about the amount paid.",
+      "options": [
+        "waive",
+        "outsource",
+        "retract",
+        "defer",
+        "substantiate"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Waive bir hak veya ücretten feragat etmektir. Ödemeyi belgelemek başka bir işlemdir.",
+        "Outsource işi dışarıdan birine vermektir. Tedarikçi burada belge sağlıyor.",
+        "Retract iddiayı geri çekmektir. Kopya iddiaya destek veriyor.",
+        "Defer ertelemektir. İddianın ele alınma zamanı tartışılmıyor.",
+        "Kopya, ödenen tutar hakkındaki iddiaya belge sağlıyor. Substantiate a claim bu işlevi karşılar."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B03",
+      "type": "vocab",
+      "skill": "Deyim öbeği",
+      "difficulty": "orta-ileri",
+      "stem": "Several residents objected to the new pier. The council therefore ---- a decision until it could hear their objections in person.",
+      "options": [
+        "ruled out",
+        "brought about",
+        "drew on",
+        "put off",
+        "passed on to"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Rule out bir seçeneği elemek demektir. Karar için yeni bir aşama öngörülüyor.",
+        "Bring about gerçekleşmesini sağlamaktır. Karar henüz alınmadı.",
+        "Draw on bir kaynaktan yararlanmaktır. Burada kararın zamanı değişiyor.",
+        "Until ile verilen yeni zaman sınırı ve itirazları önce dinleme gerekçesi ertelemeyi gösterir.",
+        "Pass on to ardından alıcı ister ve iletmeyi anlatır. Karar bir alıcıya aktarılmıyor."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B04",
+      "type": "vocab",
+      "skill": "Edimsel anlam",
+      "difficulty": "orta-ileri",
+      "stem": "The chair asked for a ---- account of the debate: readers needed the main arguments from both sides in less than a page.",
+      "options": [
+        "verbatim",
+        "speculative",
+        "concise",
+        "one-sided",
+        "confidential"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Kelimesi kelimesine aktarım konuşmaların tümünü gerektirebilir. İstenen ana savların özeti.",
+        "Speculative varsayıma dayalıdır. Tartışmanın gerçekleşmiş içeriği aktarılacak.",
+        "Bir sayfadan kısa olma koşulu ile ana savları koruma birlikte özlü anlatım gerektirir.",
+        "One-sided tek yanlıdır. Her iki tarafın savları isteniyor.",
+        "Confidential gizlidir. Okuyuculara erişim kısıtı belirtilmiyor."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B05",
+      "type": "vocab",
+      "skill": "Anlam derecesi",
+      "difficulty": "orta-ileri",
+      "stem": "The insulation did not eliminate heat loss, but it did ---- it enough to keep the room usable overnight.",
+      "options": [
+        "conceal",
+        "simulate",
+        "accelerate",
+        "attribute",
+        "curb"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Conceal gizlemektir. Kayıp miktarında azalmayı anlatmaz.",
+        "Simulate benzetimini yapmak demektir. Gerçek odadaki kayıp değişiyor.",
+        "Accelerate hızlandırır. Isı kaybının artması gerekçenin tersine işler.",
+        "Attribute neden atfeder ve genellikle to ile kurulur. Fiziksel azalmayı ifade etmez.",
+        "Curb sınırlamak demektir. Kayıp sürüyor fakat kullanılabilirliği engellemeyecek düzeye iniyor."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B06",
+      "type": "vocab",
+      "skill": "Benzerlik ve çıkarım",
+      "difficulty": "orta-ileri",
+      "stem": "The two drawings show the same cracks in exactly the same places. This close ---- suggests that one draughtsperson may have copied the other’s work.",
+      "options": [
+        "inspection",
+        "proximity",
+        "correspondence",
+        "sequence",
+        "estimate"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Close inspection dikkatli incelemedir. This sözcüğü bir inceleme eylemine değil çizimlerde gözlenen örtüşmeye döner.",
+        "Close proximity fiziksel veya zamansal yakınlıktır. Çizimlerin birbirine yakın yerde veya tarihte oluşu belirtilmiyor.",
+        "Örtüşen ayrıntılar için close correspondence kullanılır. Bu benzerlik kopyalama olasılığına dayanak oluşturur.",
+        "Sequence sıra bildirir. Hangi çizimin önce yapıldığı bilinmiyor.",
+        "Close estimate yaklaşık tahmindir. Çatlakların eşleşmesi bir tahmin olarak tanımlanmıyor."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B07",
+      "type": "grammar",
+      "skill": "Özne-yüklem uyumu",
+      "difficulty": "orta-ileri",
+      "stem": "A series of letters from residents who live beside the tracks ---- the proposal’s original timetable.",
+      "options": [
+        "have challenged",
+        "challenges",
+        "challenge",
+        "are challenging",
+        "were challenging"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Present perfect için özneyle uyumlu yardımcı has olurdu.",
+        "Ana özne tekil a series; residents ve tracks iç öbeklerde kalır.",
+        "Çoğul yüklem residents ile uyuşabilirdi. Ana cümlenin öznesi a series.",
+        "Are, tekil series ile uyuşmaz.",
+        "Were çoğul uyum gösterir. Tekil seri için was gerekir."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B08",
+      "type": "grammar",
+      "skill": "Geçmişte öncelik",
+      "difficulty": "orta-ileri",
+      "stem": "By the time the team opened the crates on Tuesday, the courier ---- a second copy of the inventory.",
+      "options": [
+        "is already delivering",
+        "will already deliver",
+        "has already been delivering",
+        "had already delivered",
+        "would already be delivered"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Şimdiki süreç geçmişte tamamlanmış önceki eylemi vermez.",
+        "Gelecek zaman geçmişteki opened çıpasıyla uyuşmaz.",
+        "Şimdiye uzanan süreç, anlatının salı günündeki kapanmış çıpasına uymaz.",
+        "Salı günü kasaların açılması geçmiş referans noktası. Teslim ondan önce tamamlanmıştı.",
+        "Bu biçim kuryeyi teslim edilen nesne yapar. Kurye kopyayı teslim ediyor."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B09",
+      "type": "grammar",
+      "skill": "Koşul ve sonuç",
+      "difficulty": "orta-ileri",
+      "stem": "Had the fare been announced before booking opened, passengers ---- their routes differently; by the time it appeared, all bookings were final.",
+      "options": [
+        "are planning",
+        "might have planned",
+        "have since planned",
+        "will be planning",
+        "must now plan"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Devam eden şimdiki süreç, kesinleşmiş rezervasyonlarla uyuşmaz.",
+        "Had + özne + V3 geçmiş karşıolgusal koşuldur. Geçmişte gerçekleşmemiş olasılık might have planned ile kurulur.",
+        "Gerçekleşmiş eylem bildirir. Koşul geçmişte gerçekleşmedi.",
+        "Gelecek süreç, kaçırılmış geçmiş olanağı karşılamaz.",
+        "Şimdiki zorunluluk, kapanmış rezervasyon döneminde kaçan olanağı vermez."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B10",
+      "type": "grammar",
+      "skill": "İlgi tümcesi",
+      "difficulty": "orta-ileri",
+      "stem": "The archive restored three notebooks, none of ---- had retained its original cover.",
+      "options": [
+        "them",
+        "whose",
+        "what",
+        "whom",
+        "which"
+      ],
+      "answer": 4,
+      "explanations": [
+        "None of them ayrı bağımsız cümle olurdu. Burada yalnız virgül var.",
+        "Whose ardından ait olunan ad beklenir. Boşluk doğrudan had fiilinden önce.",
+        "What kendi öncülünü içerir. Üç defter zaten adlandırılmış.",
+        "Whom insanlara gönderimde kullanılır. Antecedent notebooks.",
+        "Virgülden sonra nesneler için none of which ilgi yapısını kurar."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B11",
+      "type": "grammar",
+      "skill": "Zıtlık edatı",
+      "difficulty": "orta-ileri",
+      "stem": "---- the lack of an index, readers could find entries quickly because each volume covered a single street.",
+      "options": [
+        "Since",
+        "Despite",
+        "Although",
+        "Unless",
+        "Whereas"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Neden bağlacı olarak çekimli cümle ister. Zaman edatı anlamı da buraya uymaz.",
+        "The lack of an index bir isim öbeğidir. Despite + isim, beklenmeyen kolaylığı açıklar.",
+        "Although çekimli yan cümle gerektirir. The lack of an index içinde yüklem yok.",
+        "Unless koşul cümlesini başlatır. Burada koşul değil zıtlık var.",
+        "Whereas iki çekimli cümleyi karşılaştırır. İlk bölüm isim öbeğidir."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B12",
+      "type": "grammar",
+      "skill": "Edilgen ve kip",
+      "difficulty": "orta-ileri",
+      "stem": "The supervisor feared that last week’s washing had destroyed the labels. They are still legible, so they ---- in the wash.",
+      "options": [
+        "should now be destroyed",
+        "cannot have destroyed",
+        "would rather destroy",
+        "cannot have been destroyed",
+        "must have been destroyed"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Şimdiki tavsiye, geçen haftaki olay hakkında çıkarım değildir.",
+        "Etken biçim etiketleri yok eden özne yapar. Korkulan şey etiketlerin yok edilmesiydi.",
+        "Tercih edecek ve yok edecek özne gerekir. Etiketler bunu yapamaz.",
+        "Hâlâ okunabiliyor olmaları geçmişte yok edilmiş olmalarıyla bağdaşmaz. İşlemi gören nesne labels olduğundan edilgen gerekir.",
+        "Geçmişe ilişkin zorunlu çıkarım, bugün okunabilir olmalarıyla çelişir."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B13",
+      "type": "grammar",
+      "skill": "Devrik yapı",
+      "difficulty": "orta-ileri",
+      "stem": "Only after the clerk unfolded the map ---- that the two roads shared a name.",
+      "options": [
+        "we did realised",
+        "had we realising",
+        "did we realise",
+        "were we realise",
+        "we realised"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Did ardından fiilin yalın biçimi gerekir; sıra da devrik değildir.",
+        "Had ile -ing tek başına bu yüklemi kuramaz.",
+        "Only after ile öne alınan zaman öbeği ana cümlede yardımcı fiil devriğini tetikler.",
+        "Were ardından yalın realise böyle kullanılmaz.",
+        "Normal sıra, baştaki kısıtlayıcı Only after yapısıyla uyuşmaz."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B14",
+      "type": "grammar",
+      "skill": "Mastar ve anlam",
+      "difficulty": "orta-ileri",
+      "stem": "The engineers were checking the rails when they first noticed a loose bolt. They interrupted the inspection and stopped ---- the bolt before moving on.",
+      "options": [
+        "tightening",
+        "to tighten",
+        "tighten",
+        "had tightened",
+        "tightened"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Stop tightening, sıkma işini bırakmak demektir. Henüz fark edilen cıvataya müdahale etmek için incelemeye ara veriliyor.",
+        "İncelemeye ara verip başka bir işi yapmak amaçtır. Stop to do bu ilişkiyi verir.",
+        "Stop sonrası yalın mastar amaç bildiremez.",
+        "İkinci çekimli yüklemi bağlayacak unsur yok.",
+        "Geçmiş ortaç bu konumda amacı kurmaz."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B15",
+      "type": "grammar",
+      "skill": "Önce ve sonra",
+      "difficulty": "orta-ileri",
+      "stem": "No replacement parts will be ordered ---- the mechanic has confirmed which valve is faulty.",
+      "options": [
+        "due to",
+        "in spite of",
+        "during",
+        "throughout",
+        "until"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Due to isim öbeği ister. Cümlede ayrıca sıra ilişkisi aranıyor.",
+        "In spite of ardından bu biçimde çekimli cümle gelmez.",
+        "During isim ister. The mechanic has confirmed çekimli cümledir.",
+        "Throughout ardından dönem adı gelebilir. Burada çekimli yan cümle var.",
+        "Siparişin verilmeyeceği dönem doğrulama anına kadar sürüyor."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B16",
+      "type": "grammar",
+      "skill": "Karşılaştırma",
+      "difficulty": "orta-ileri",
+      "stem": "The less space a label leaves for context, ---- it becomes to tell whether a word names a place or a person.",
+      "options": [
+        "more hardly",
+        "the hardest",
+        "as hard",
+        "so hard",
+        "the harder"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Hardly neredeyse hiç demektir. Zor sıfatının karşılaştırması harder.",
+        "Üstünlük derecesi, birlikte değişen iki dereceyi göstermez.",
+        "As hard için as ile kurulan denkliğin diğer tarafı gerekir.",
+        "So hard bu ikili karşılaştırma çerçevesini tamamlamaz.",
+        "The less ... the harder bir boyut azalırken diğerinin arttığını bildirir."
+      ],
+      "rationale": "Boşluğu çevreleyen yapıyı işaretle. Yan cümleyi geçici olarak kapatıp seçeneği ana cümlede dene.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B17",
+      "type": "cloze",
+      "skill": "Yöntem edatı",
+      "difficulty": "orta-ileri",
+      "stem": "(17)",
+      "options": [
+        "apart from",
+        "despite",
+        "instead of",
+        "towards",
+        "by"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Apart from istisna veya ek bir unsur getirir. Gerekli ilişki yöntemdir.",
+        "Despite yürümeyle listeleme arasında zıtlık kurardı. Yürümek listeyi hazırlama yoludur.",
+        "Instead of yürüyüşün yapılmadığını ima eder. Denetim bu yürüyüşe dayanıyor.",
+        "Towards bir yön gösterir. Yürüyüş burada hedef değil araçtır.",
+        "By + walking yapılan işin yöntemini verir. Liste güzergâh yürünerek çıkarıldı."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c1",
+      "form": "B"
+    },
+    {
+      "id": "B18",
+      "type": "cloze",
+      "skill": "Bilgi sınırı",
+      "difficulty": "orta-ileri",
+      "stem": "(18)",
+      "options": [
+        "once",
+        "because",
+        "but",
+        "so",
+        "unless"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Sonraki zaman sınırını anlatır. Burada iki bilgi türü karşılaştırılıyor.",
+        "Kullanım sayısının eksikliği bütün durakların listelenme nedeni olarak sunulmuyor.",
+        "Tam durak listesine rağmen kullanım sayıları eksik. İki bağımsız yargı arasında karşıtlık var.",
+        "Sonuç bağlacı, tüm durakların listelenmesinin sayıları neden engellediğini varsayar.",
+        "Sayıların gösterilmemesi listenin kapsamı için koşul değil."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c1",
+      "form": "B"
+    },
+    {
+      "id": "B19",
+      "type": "cloze",
+      "skill": "İlgi zamiri",
+      "difficulty": "orta-ileri",
+      "stem": "(19)",
+      "options": [
+        "that",
+        "whom",
+        "what",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "explanations": [
+        "That, stop sözcüğüne bağlanıp served fiilinin öznesi olur.",
+        "Stop kişi değildir ve boşluk özne görevindedir.",
+        "What kendi öncülünü içerir. A stop zaten öncüldür.",
+        "Whose sonrası bir ad ister. Regularly served yüklemdir.",
+        "Where bir yer zarfıdır. Served için ayrıca özne gerekirdi."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c1",
+      "form": "B"
+    },
+    {
+      "id": "B20",
+      "type": "cloze",
+      "skill": "Belirsiz sayımlar",
+      "difficulty": "orta-ileri",
+      "stem": "(20)",
+      "options": [
+        "fabricated",
+        "irrelevant",
+        "identical",
+        "provisional",
+        "conclusive"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Tatil yanlılığı uydurma anlamına gelmez. Sürücüler sayım yaptı.",
+        "Sayımlar öncelik sıralamasında kullanıldı. Tümüyle ilgisiz değiller.",
+        "İki sayım henüz karşılaştırılmadı. Özdeşlik sonucu yok.",
+        "Tatil haftası olağan kullanımı yansıtmayabilir. Yeniden kontrol kararı ilk sayıların geçiciliğini gösterir.",
+        "Kesin sayılar varsayımı yeni sayım gereğinin tersine işler."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c1",
+      "form": "B"
+    },
+    {
+      "id": "B21",
+      "type": "cloze",
+      "skill": "Eşdizim ve biçim",
+      "difficulty": "orta-ileri",
+      "stem": "(21)",
+      "options": [
+        "commit",
+        "committing",
+        "to commit",
+        "commitment",
+        "committed"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Before burada yalın mastar alamaz.",
+        "Before + -ing ve commit money to a project kalıbı birlikte karşılanır.",
+        "Before to commit amaç yapısı değildir.",
+        "İsimle commitment of money gibi farklı bir yapı gerekirdi.",
+        "Özne olmadan before committed money yapısı kurulamaz."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c1",
+      "form": "B"
+    },
+    {
+      "id": "B22",
+      "type": "cloze",
+      "skill": "Ayrıntı ve görünüş",
+      "difficulty": "orta-ileri",
+      "stem": "(22)",
+      "options": [
+        "portable",
+        "deliberate",
+        "overdue",
+        "alike",
+        "illegible"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Taşınabilirlik küçük farkların incelenmesiyle bağlantı kurmaz.",
+        "Deliberate niyet bildirir. Burada ilk görsel izlenim aranır.",
+        "Bir teslim tarihi yok. Overdue gecikmeyi anlatır.",
+        "İlk bakıştaki benzerlik, yakından görülen küçük kesiklerin yarattığı ayrımı hazırlar.",
+        "Harflerin okunamadığı belirtilmiyor. Fark küçük izlerde."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c2",
+      "form": "B"
+    },
+    {
+      "id": "B23",
+      "type": "cloze",
+      "skill": "Sınıflama ölçütü",
+      "difficulty": "orta-ileri",
+      "stem": "(23)",
+      "options": [
+        "according to",
+        "in spite of",
+        "in place of",
+        "for fear of",
+        "at the expense of"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Harfler kesik biçimleri ölçüt alınarak kümeleniyor.",
+        "Kesiklerin biçimi karşılaşılan engel değil, sınıflama ölçütü.",
+        "Kümeler kesiklerin biçimlerinin yerini almıyor.",
+        "Küçük kesiklerden korkulduğuna ilişkin gerekçe yok.",
+        "Sınıflama biçimlere zarar vererek yapılmıyor."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c2",
+      "form": "B"
+    },
+    {
+      "id": "B24",
+      "type": "cloze",
+      "skill": "Ödünleme",
+      "difficulty": "orta-ileri",
+      "stem": "(24)",
+      "options": [
+        "Until",
+        "Although",
+        "So that",
+        "As soon as",
+        "Unless"
+      ],
+      "answer": 1,
+      "explanations": [
+        "İki açıklama için bir zaman sınırı kurulmuyor.",
+        "Yorum makul olsa bile başka açıklama mümkün. Although bu sınırlamayı taşır.",
+        "Yorumun makul olması kesiklerin onarımda oluşmasının amacı olamaz.",
+        "Bir olay diğerinin hemen ardından gerçekleşmiyor.",
+        "Yorumun makul olmaması onarım açıklamasının koşulu değildir."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c2",
+      "form": "B"
+    },
+    {
+      "id": "B25",
+      "type": "cloze",
+      "skill": "Fiil-edat kalıbı",
+      "difficulty": "orta-ileri",
+      "stem": "(25)",
+      "options": [
+        "beside",
+        "between",
+        "across",
+        "into",
+        "towards"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Beside konum belirtir. Soyut seçenekler arasında ayrım için uygun değildir.",
+        "Distinguish between possibilities iki açıklamayı ayırt etmek demektir.",
+        "Distinguish across these possibilities bu fiilin burada gerektirdiği kalıp değildir.",
+        "Into bölme ve dönüşümle kullanılır. Distinguish between gerekir.",
+        "Towards yön bildirir. Ayırma ilişkisini kurmaz."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c2",
+      "form": "B"
+    },
+    {
+      "id": "B26",
+      "type": "cloze",
+      "skill": "Kısaltılmış edilgen",
+      "difficulty": "orta-ileri",
+      "stem": "(26)",
+      "options": [
+        "produced",
+        "to have producing",
+        "producing",
+        "produce",
+        "were produced"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Samples that were produced ifadesi produced biçimine kısalır. Örnekler üretim işlemini görmüştür.",
+        "Bu mastar ve ortaç dizilimi İngilizcede kurulamaz.",
+        "Etken -ing biçimi örnekleri üreten özne yapardı.",
+        "İkinci çekimli yüklemi bağlayan bir unsur yok.",
+        "İkinci çekimli yapı için that bağlayıcısı eksik kalır."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": "B-c2",
+      "form": "B"
+    },
+    {
+      "id": "B27",
+      "type": "sentence",
+      "skill": "Karşıt sonucun nedeni",
+      "difficulty": "orta-ileri",
+      "stem": "Although the town printed twice as many timetables as before, passengers at outlying stops found them no easier to obtain, ----.",
+      "options": [
+        "since the new timetable contained a page for every outlying stop",
+        "so the rise in the print run must have reduced the number of copies produced",
+        "as the additional copies were kept at the central depot",
+        "because each additional copy had already been handed to a passenger at an outlying stop",
+        "which proves that nobody at those stops wanted a timetable"
+      ],
+      "answer": 2,
+      "explanations": [
+        "İçerikte her durak için sayfa bulunması basılı kopyaya erişimin niçin artmadığını açıklamaz.",
+        "Baskı sayısı artmışken üretilen kopya sayısının azaldığını ileri sürüyor.",
+        "İki kat baskıya rağmen dış duraklarda erişim artmadı. Ek kopyaların merkezde kalması bu karşıt sonucun mekanizmasıdır.",
+        "Her yeni kopyanın dış duraklara ulaşmasını, bu duraklarda erişimin kolaylaşmamasının nedeni yapıyor.",
+        "Zor erişim, hiç kimsenin istemediğine kanıt değildir."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B28",
+      "type": "sentence",
+      "skill": "Koşulun kapsamı",
+      "difficulty": "orta-ileri",
+      "stem": "Unless the dates on the envelopes can be checked independently, ----.",
+      "options": [
+        "they can count as independently verified dates",
+        "no one could ever verify any historical date",
+        "lack of confirmation proves that every date was forged",
+        "the sequence has already been independently confirmed by those dates",
+        "their apparent sequence should be treated with caution"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Koşul doğrulamanın yapılamadığı durum. Seçenek doğrulamayı gerçekleşmiş sayıyor.",
+        "Bu zarflara ilişkin koşulu bütün tarihi tarihlere genelliyor.",
+        "Doğrulanamama sahteciliği kanıtlamaz; every de kapsamı genişletir.",
+        "Aynı tarihlerin kendisi bağımsız doğrulama sağlayamaz.",
+        "Tarih doğrulaması yoksa olay sırasına ihtiyatla yaklaşılır. Unless olumsuz koşulu kurar."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B29",
+      "type": "sentence",
+      "skill": "Karşılaştırılan düzenleme ölçütü",
+      "difficulty": "orta-ileri",
+      "stem": "Whereas the first catalogue made an owner easy to find but listed neighbouring properties separately whenever their owners differed, the second began with a street plan, ----.",
+      "options": [
+        "which ensured that every property owned by one person appeared on the same street",
+        "so that adjacent properties could be found together even when their owners differed",
+        "because ownership and street location could never be recorded for the same property",
+        "thereby confirming that adjacent properties necessarily had the same owner",
+        "even though the plan showed the owners but gave no indication of where any street lay"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Katalog düzeni birinin mülklerinin fiziksel konumunu değiştirmez.",
+        "Sokak planına dayanan sıralama komşu yerleri sahiplerinden bağımsız olarak bir arada buldurur.",
+        "İki ölçütün ikisi de kaydedilebilir. Fark sıralama yönteminde.",
+        "Sokak komşuluğu mülkiyet birliği gerektirmez.",
+        "Konum bilgisi vermeyen bir sokak planı yeni düzenlemenin sağladığı karşılaştırmayı kuramaz."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B30",
+      "type": "sentence",
+      "skill": "Gerekçe ve yöntem",
+      "difficulty": "orta-ileri",
+      "stem": "Each visitor received exactly one dated ticket. Because the stamps showed only the day and not the hour, ----.",
+      "options": [
+        "the auditor knew exactly how long each visit lasted",
+        "the auditor could count visits per day but could not use the stamps alone to put visits within a day in order",
+        "every visitor must have arrived at midday",
+        "the auditor could tell which of two visits on the same day came first from their stamps alone",
+        "no visit could be assigned to a calendar day"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Giriş ve çıkış saatleri verilmediği için süre belirlenemez.",
+        "Ziyaret başına tek bilet ve tarih bilgisi gün bazında sayım sağlar. Saat yokluğu damgalardan gün içi sırayı çıkarmayı engeller.",
+        "Saatin yazılmaması belirli bir varış saatine kanıt değildir.",
+        "Damgalarda gerekli saat bilgisi yok.",
+        "Gün bilgisi var. Eksiklik yalnızca saat düzeyinde."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B31",
+      "type": "sentence",
+      "skill": "Araç ve amaç",
+      "difficulty": "orta-ileri",
+      "stem": "To avoid mistaking a faded digit for a missing payment, ----.",
+      "options": [
+        "the clerk compared doubtful entries with the bank’s duplicate receipts",
+        "only entries that were already clear were ever checked",
+        "the clerk defined a missing payment as any digit she could not read",
+        "every faded digit was entered as a zero without further checks",
+        "the clerk discarded every receipt that could clarify an entry"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Bağımsız kayıtla karşılaştırma, solmuş rakam ile ödeme yokluğunu ayırt etmeye yarar.",
+        "Belirsiz girdiler incelenmediği için amaç karşılanmaz.",
+        "Okunamayan rakamı ödeme yokluğuyla eşitliyor.",
+        "Sıfır yazmak önlenmek istenen yanlışı doğrudan üretir.",
+        "Açıklama sağlayacak kaynağı atmak amacı bozar."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B32",
+      "type": "sentence",
+      "skill": "Sınırlandırma",
+      "difficulty": "orta-ileri",
+      "stem": "The plan tells us where lamps were intended to stand, ----.",
+      "options": [
+        "so every planned lamp must already have been installed",
+        "which proves the installers never saw it",
+        "but does not establish that they were installed there",
+        "because no plan can contain information about locations",
+        "and therefore shows the exact dates on which they were repaired"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Planı tamamlanmış uygulamanın kanıtı sayıyor.",
+        "Çalışanların planı görüp görmediği bilinmiyor.",
+        "Tasarlanan konum ile fiilen yerleştirilen konum ayrılır.",
+        "İlk bölüm tam da konum bilgisinden söz ediyor.",
+        "Konum niyetinden onarım tarihi çıkarılamaz."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B33",
+      "type": "sentence",
+      "skill": "Zaman koşulu",
+      "difficulty": "orta-ileri",
+      "stem": "The spots might have come from the original negatives or from a fault during printing. Once the museum had located the negatives, ----.",
+      "options": [
+        "it could check whether the spots were already present before the prints were made",
+        "finding them was sufficient to show that the fault had occurred during printing",
+        "the mere survival of the negatives established that the spots were caused by the camera",
+        "it could date each spot precisely without examining either the negatives or the prints",
+        "matching spots on the negatives and prints would prove that the marks arose only during printing"
+      ],
+      "answer": 0,
+      "explanations": [
+        "İki olası kaynağı ayıran inceleme, baskılardaki noktaların daha önce negatiflerde bulunup bulunmadığıdır.",
+        "Negatiflerin bulunması yalnız incelemeyi mümkün kılar; üzerlerinde iz olup olmadığını göstermez.",
+        "Negatifin korunmuş olması lekenin kamera kaynaklı olduğunu kanıtlamaz.",
+        "Bulma eylemi, inceleme yapılmaksızın izin kesin tarihini vermez.",
+        "Negatifte de bulunan izin yalnız baskı sırasında oluştuğu söylenemez."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B34",
+      "type": "sentence",
+      "skill": "Gerekli koşul",
+      "difficulty": "orta-ileri",
+      "stem": "A household’s bills show only the final amount charged for electricity. Before using a lower bill as evidence of lower average daily consumption, an auditor needs to check ----.",
+      "options": [
+        "whether the unit price or the length of the billing period changed",
+        "whether the customer paid each bill in one instalment or two",
+        "only whether both statements were posted to the same address",
+        "only whether the current payment was made before its deadline",
+        "whether the two amounts were copied correctly, without comparing the periods covered"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Daha ucuz birim fiyat veya daha kısa dönem, günlük tüketim değişmeden toplam faturayı düşürebilir. Bu nedenle iki koşul karşılaştırılmalıdır.",
+        "Taksit sayısı belirtilen toplam ücreti günlük tüketime dönüştürmez.",
+        "Aynı adres, birim fiyat ile fatura dönemi uzunluğunun eşitliğini garanti etmez.",
+        "Ödeme zamanında yapılmış olsa da düşük toplamın fiyat ve dönem kaynaklı olup olmadığı bilinmez.",
+        "Aktarım hatasını elemek yetmez. İki doğru toplam farklı dönemleri veya fiyatları temsil edebilir."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B35",
+      "type": "sentence",
+      "skill": "Tek gün ile alışkanlık",
+      "difficulty": "orta-ileri",
+      "stem": "The survey asked people to name their usual stop rather than the stop they had used that morning, ----.",
+      "options": [
+        "so its answers could describe habits without recording that day’s trips accurately",
+        "allowing the researchers to treat every reported habit as a verified trip that morning",
+        "which meant that any difference between the answers and that morning’s trips must be a recording error",
+        "because no one who changes stops occasionally can have a usual stop",
+        "so the replies established how often each person departed from their usual route"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Usual alışkanlığı sorar. O sabahki yolculuk alışkanlıktan farklı olabilir.",
+        "Alışkanlık bir günün yolculuğu için doğrudan doğrulama değildir.",
+        "O güne özgü rota değişikliği gerçek olabilir. Her fark kayıt hatası değildir.",
+        "Genellikle kullanılan durak bulunması bazen başka durağa gitmeyi dışlamaz.",
+        "Tek bir alışılmış durak adı sapma sıklığını ölçmez."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B36",
+      "type": "sentence",
+      "skill": "Olasılık ve gider kapsamı",
+      "difficulty": "orta-ileri",
+      "stem": "Even if the donation covers the scanner’s entire purchase price, the archive cannot promise free scans indefinitely, ----.",
+      "options": [
+        "provided that the donation is also assumed to cover every foreseeable operating expense",
+        "because covering the purchase price means that future running costs have already been paid",
+        "unless the initial price happens to equal the amount of the donation that pays it in full",
+        "since a scanner bought with a donation must never be used to provide a free service",
+        "since the cost of running the machine will continue after it has been bought"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Bu ek koşul süresiz ücretsiz taramanın önündeki engeli açıklamak yerine azaltır.",
+        "Satın alım gideri ile kullanım giderini aynı sayar; bu gerekçe sonucu desteklemez.",
+        "Fiyatın bağışla karşılanması zaten kabul edilmiş olasılıktır. Sürdürülebilirlik hakkında yeni sınır getirmez.",
+        "Bağışın kullanımına ilişkin kategorik bir yasak belirtilmiyor.",
+        "Bedelsiz satın alım gelecekteki işletme giderini karşılamaz. Since, ücretsiz hizmete neden süresiz söz verilemediğini açıklar."
+      ],
+      "rationale": "Yarım cümlenin açtığı beklentiyi adlandır. Tamamlanan cümlede zamanın, öznenin ve mantık yönünün korunup korunmadığını kontrol et.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B37",
+      "type": "translation",
+      "skill": "Only after",
+      "difficulty": "orta-ileri",
+      "stem": "Only after the smaller hall had been measured did the organisers realise that both tables would fit.",
+      "options": [
+        "Düzenleyiciler ancak iki masa sığarsa küçük salonu ölçeceklerini fark ettiler.",
+        "Düzenleyiciler iki masanın da sığacağını ancak küçük salon ölçüldükten sonra fark ettiler.",
+        "Düzenleyiciler küçük salonun yalnızca iki masaya göre ölçüldüğünü fark ettiler.",
+        "Her iki masa ölçüldükten sonra düzenleyiciler küçük salonun sığacağını anladılar.",
+        "Küçük salon ölçülmeden önce düzenleyiciler her iki masanın da sığdığını biliyordu."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Gerçekleşmiş ölçümü gelecekteki bir koşula çeviriyor.",
+        "Only after fark etmenin zamanını sınırlar. Both tables iki masayı birlikte kapsar.",
+        "Only, masa sayısını veya ölçüm amacını değil zamanı sınırlar.",
+        "Ölçülen salon ile sığacak olan masaların rolleri değişiyor.",
+        "Olay sırası tersine döner ve realise yerine önceden bilme gelir."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B38",
+      "type": "translation",
+      "skill": "Olasılık ve kapsam",
+      "difficulty": "orta-ileri",
+      "stem": "The ink may have faded during storage, but this need not mean that the label was originally hard to read.",
+      "options": [
+        "Etiketin okunması başlangıçta zor olduğundan mürekkep saklama sırasında solmuş olabilir.",
+        "Mürekkep saklama sırasında solamaz, çünkü etiket eskiden kolay okunuyordu.",
+        "Etiket saklandıktan sonra mürekkebin bir daha solmasına gerek kalmadı.",
+        "Mürekkep saklama sırasında mutlaka solmuştur, bu nedenle etiket ilk başta da zor okunuyordu.",
+        "Mürekkep saklama sırasında solmuş olabilir, ancak bu durum etiketin başlangıçta zor okunduğu anlamına gelmek zorunda değildir."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Etiketin ilk durumunu gerekçe olarak ekliyor.",
+        "Olasılığı olanaksızlığa çeviriyor ve kesin bir neden ekliyor.",
+        "Need not mean çıkarım hakkındadır; solmanın gerekliliğini anlatmaz.",
+        "Olasılığı ve zorunlu olmayan çıkarımı kesinleştirir.",
+        "May have geçmişe dönük olasılık, need not mean zorunlu çıkarımın yokluğudur."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B39",
+      "type": "translation",
+      "skill": "Who ve whose",
+      "difficulty": "orta-ileri",
+      "stem": "The tenants whose receipts were missing were asked to send copies, even though their names were already on the list.",
+      "options": [
+        "Makbuzları eksik olan kiracılardan, adları listede zaten yer almasına rağmen kopya göndermeleri istendi.",
+        "Kiracılar, adları listeye alındıktan sonra kayıp makbuzları istemek üzere gönderildiler.",
+        "Kiracıların adları listede yer alıyorsa, kayıp makbuzları göndermeleri istenmeyecekti.",
+        "Makbuzları bulunan kiracılardan, adları listede olmadığı için kopya istendi.",
+        "Adları listede olmayan bütün kiracılardan eksik makbuzların asıllarını göndermeleri istendi."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Whose receipts hangi kiracıların seçildiğini belirler. Even though adların listede oluşuyla karşıtlık kurar.",
+        "Talebi alan kiracıları talebi yapan kişiler hâline getirir.",
+        "Gerçekleşmiş talebi ortadan kaldıran koşul ekliyor.",
+        "Hem hangi kiracıların seçildiğini hem bağlacı değiştirir.",
+        "Adların listede olmasını tersine çevirir ve copies yerine asılları koyar."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B40",
+      "type": "translation",
+      "skill": "Olumsuzluk ve zaman",
+      "difficulty": "orta-ileri",
+      "stem": "Kurul, ek belgeler gelene kadar başvuruyu reddetmemeye karar verdi.",
+      "options": [
+        "The board did not decide to accept the application because the additional documents had arrived.",
+        "The board decided to reject the application unless the additional documents had already arrived.",
+        "The board rejected the additional documents before deciding on the application.",
+        "The additional documents arrived because the board had rejected the application.",
+        "The board decided not to reject the application until the additional documents arrived."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Olumsuzluk karar fiiline kayıyor ve until yerini nedene bırakıyor.",
+        "Belgeler gelene kadar ret vermeme yerine koşullu ret getiriyor.",
+        "Reddedilen nesneyi değiştiriyor ve gerçekleşmiş ret ekliyor.",
+        "Belgelerin gelişi için nedensellik ve gerçekleşmiş ret ekliyor.",
+        "Not, reject fiiline bağlanır. Until zaman sınırını korur; belgeler geldiğinde kesin ret bildirilmiyor."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B41",
+      "type": "translation",
+      "skill": "Yerine ve edilgen",
+      "difficulty": "orta-ileri",
+      "stem": "Boş kalan koltuklar tek tek sayılmak yerine, toplam koltuk sayısından satılan bilet sayısı çıkarıldı.",
+      "options": [
+        "The number of empty seats was subtracted from the tickets sold after every seat had been counted.",
+        "Before selling tickets, the staff counted all the empty seats separately.",
+        "Instead of the empty seats being counted individually, the number of tickets sold was subtracted from the total number of seats.",
+        "Tickets for the empty seats were sold rather than counted individually.",
+        "The staff subtracted the total number of seats from the number of tickets sold instead of counting empty seats."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Çıkarılan nicelik ile işlem sırası değişiyor.",
+        "Metnin tercih etmediği yöntem uygulanmış gibi aktarılıyor.",
+        "Her iki eylem de edilgen. Çıkarma sırası toplam koltuk eksi satılan bilet. Kaynak cümle işlemi yapan kişiyi belirtmiyor.",
+        "Boş koltuklara yeni bilet satıldığı bilgisi kaynakta yok.",
+        "Subtract X from Y kalıbında işlem Y−X. İki niceliğin yeri ters."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B42",
+      "type": "translation",
+      "skill": "Ancak ve koşul",
+      "difficulty": "orta-ileri",
+      "stem": "Kopyalardan biri tarihlendirilmedikçe hangisinin daha eski olduğunu söylemek güçtür.",
+      "options": [
+        "Neither copy is old enough to be dated accurately.",
+        "Once either copy is dated, it is impossible to say which is older.",
+        "The older copy must have been dated because the other is difficult to identify.",
+        "Unless one of the copies is dated, it is difficult to say which is older.",
+        "Only the older copy can be dated, although both are difficult to read."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Yaş eşiği ve doğruluk sorunu kaynakta yok.",
+        "Koşulun yönü ters, güçlük olanaksızlığa dönüşmüş.",
+        "Koşul yerine gerçekleşmiş olaya nedensel çıkarım getiriyor.",
+        "Unless olumsuz koşulu, difficult ise söylemenin güçlüğünü korur.",
+        "Tarihlendirilebilirlik ve okunabilirlik için yeni iddialar ekliyor."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B43",
+      "type": "reading",
+      "skill": "Ana sav",
+      "difficulty": "orta-ileri",
+      "stem": "The passage chiefly illustrates how ----.",
+      "options": [
+        "the wording of complaints led to a response aimed at uncertainty about boarding",
+        "passengers persuaded the office to add a winter sailing",
+        "a shorter crossing made it unnecessary to repair a harbour",
+        "relocating the departure point reduced the number of passengers who missed their boat",
+        "a new signal was shown to be the sole cause of fewer complaints"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Şikâyetlerin ayrıntıları tarifeye sefer eklemekten farklı bir çözüm olan ışığı düşündürdü.",
+        "Ek sefer ilk öneriydi. Denenen değişiklik ışık oldu.",
+        "Geçişin kısaldığı gösterilmiyor. Onarımlar zaten yer değişikliğine yol açmıştı.",
+        "Metin şikâyetlerde kaçırılan seferlerden pek söz edilmediğini bildirir. Taşınma öncesi ve sonrası kaçırma sayıları verilmez.",
+        "İlk kışa göre havanın ılımanlaşması da olası açıklamadır. Sole cause kanıtın sınırını aşar."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r1",
+      "form": "B"
+    },
+    {
+      "id": "B44",
+      "type": "reading",
+      "skill": "Ayrıntı",
+      "difficulty": "orta-ileri",
+      "stem": "What did the relocation change most directly for waiting passengers?",
+      "options": [
+        "They had fewer sailings available during their waiting period.",
+        "They could board only during market hours.",
+        "They were no longer allowed to use the shelter.",
+        "They could no longer see the ferry from their shelter.",
+        "They had less shelter from the weather while they stayed in the waiting area."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Bekleme deneyimi değişti. Taşınmanın sefer sayısını azalttığı bilgisi yok.",
+        "Pazar yerinin adı var. Saatlerine bağlanan bir kural yok.",
+        "Yolcuların sığınaktan kontrol için çıkması onu kullanmaya devam ettiklerini gösterir.",
+        "Yeni kalkış noktası köşe arkasındaydı. Önceki konumun belirgin özelliği sığınaktan görülebilmesiydi.",
+        "Sığınağın korumasının değiştiği belirtilmiyor. Yolcular gemiyi görmek için sığınaktan çıkmak zorunda kalıyordu."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r1",
+      "form": "B"
+    },
+    {
+      "id": "B45",
+      "type": "reading",
+      "skill": "Gönderim",
+      "difficulty": "orta-ileri",
+      "stem": "The expression “a cheaper change” refers to ----.",
+      "options": [
+        "moving the market closer to the existing pier",
+        "cancelling repairs to restore the old departure point",
+        "a light in the shelter signalling when passengers could board the ferry",
+        "putting another ferry on the winter timetable",
+        "charging less for crossings in mild weather"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Pazarın taşınması önerilmiyor.",
+        "Onarımları iptal kararı belirtilmiyor.",
+        "İki noktadan sonraki açıklama değişikliği tanımlar. Işık bekleme yerinde yanar; binişin başladığını bildirir.",
+        "Bu ilk ve daha pahalı öneriydi.",
+        "Ucuzluk çözümün maliyetini anlatır, yolcu ücretini değil."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r1",
+      "form": "B"
+    },
+    {
+      "id": "B46",
+      "type": "reading",
+      "skill": "Çıkarım sınırı",
+      "difficulty": "orta-ileri",
+      "stem": "Which conclusion would the clerk most likely accept?",
+      "options": [
+        "The light addressed a difficulty that passengers had described, although the fall in complaints has more than one possible explanation.",
+        "A fall in complaints is sufficient to show that the ferry spent less time at sea.",
+        "Most complainants had missed their boat before seeing the clerk.",
+        "The unchanged timetable shows that passengers could not have experienced waiting differently.",
+        "A milder winter proves that the light contributed nothing."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Işık görüş sorununu hedefledi. Ilıman kış da şikâyet azalmasına katkı yapmış olabilir.",
+        "Şikâyet sayısı denizde geçen süreyi ölçmez.",
+        "Few mentioned missed departures ifadesi bunun tersine işaret eder.",
+        "Tarife aynıyken biniş bilgisinin değişmesi bekleme deneyimini değiştirebilir. Denizde geçen süre ayrı bir ölçüdür.",
+        "Alternatif açıklamanın varlığı ışığın katkısını sıfırlamaz."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r1",
+      "form": "B"
+    },
+    {
+      "id": "B47",
+      "type": "reading",
+      "skill": "Ana düşünce",
+      "difficulty": "orta-ileri",
+      "stem": "Which title best captures the passage?",
+      "options": [
+        "Why Pottery Gauges Give False Readings",
+        "When to Consult the Gauge",
+        "The Disappearance of Tapping from the School",
+        "When Precise Readings Make Student Predictions Unnecessary",
+        "How to Obtain the Thinnest Bowl at the First Attempt"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ekranın doğruluğu özellikle korunuyor.",
+        "Öğretmenin değiştirdiği moment tahminden önce veya sonra ekrana bakılmasıdır.",
+        "Vurma alıştırması sonunda geri getiriliyor.",
+        "Son düzenleme, ölçümden önce tahmini özellikle geri getirir. Ekran tahminin yerine geçmez.",
+        "Belirli bir kalınlığa ulaşmak başlangıçtaki sonuçtur. Öğretim düzenlemesi, en ince kâseyi üretmeyi değil bağımsız karar vermeyi hedefler."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r2",
+      "form": "B"
+    },
+    {
+      "id": "B48",
+      "type": "reading",
+      "skill": "İşlev",
+      "difficulty": "orta-ileri",
+      "stem": "Why does the author mention the task away from the gauge?",
+      "options": [
+        "It established that the gauge was more accurate after a prediction than before one.",
+        "It revealed a difficulty that successful work with the gauge had concealed.",
+        "It showed that a correct result obtained with the gauge guaranteed a correct judgement without it.",
+        "It forced the teacher to replace an inaccurate instrument.",
+        "It established that the requested thickness was impossible to achieve."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Değişen ölçüm zamanıydı. Cihazın doğruluğu değişmedi.",
+        "Ölçerle doğru sonuca ulaşılması, cihaz yokken karar verebilme becerisini göstermiyordu.",
+        "Ölçerle ulaşılan sonuç, cihaz olmadan karar vermeyi garanti etmedi. Görevin açığa çıkardığı ayrım budur.",
+        "Cihazın ölçüm doğruluğuna itiraz edilmiyor.",
+        "İstenen kalınlığa cihazla daha sık ulaşıldığı belirtiliyor."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r2",
+      "form": "B"
+    },
+    {
+      "id": "B49",
+      "type": "reading",
+      "skill": "Sözcüğün bağlamsal anlamı",
+      "difficulty": "orta-ileri",
+      "stem": "In the final sentence, “expose” is closest in meaning to ----.",
+      "options": [
+        "give rise to",
+        "protect from",
+        "excuse",
+        "bring to light",
+        "reduce to a number"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Ölçüm hatayı doğuran değil açığa çıkaran şeydir.",
+        "Protect korur. Burada hata saklanmayıp belirginleşir.",
+        "Hatayı mazur gösterme anlamı yok.",
+        "Tahminden sonra gelen ölçüm, yargıdaki hatayı görünür kılar.",
+        "Tahminin yanlışlığı ortaya çıkar; expose tek başına sayıya çevirme demek değildir."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r2",
+      "form": "B"
+    },
+    {
+      "id": "B50",
+      "type": "reading",
+      "skill": "Yazarın çıkarımı",
+      "difficulty": "orta-ileri",
+      "stem": "Which practice best follows the teacher’s revised approach?",
+      "options": [
+        "Use the gauge only to replace bowls that sound wrong.",
+        "Estimate a bowl’s thickness from its sound, then use the display to check the estimate.",
+        "Keep the display visible and copy each reading before touching the bowl.",
+        "Ask an expert to make the prediction while the apprentice records it.",
+        "Discard the display once the first prediction proves correct."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Ayırıcı adım öngörüyü sayısal sonuçla karşılaştırmak. Kâse değiştirme yok.",
+        "Önce kendi kararını oluşturma, sonra ölçüme karşı sınama düzeni korunur.",
+        "Ekran karardan önce kullanılınca tahmin gereği ortadan kalkar.",
+        "Öğrenmesi gereken kişinin kendi yargısını kurma adımı kaybolur.",
+        "Öğretmen ölçeri bırakmıyor. Tek isabet kalıcı beceriyi göstermez."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r2",
+      "form": "B"
+    },
+    {
+      "id": "B51",
+      "type": "reading",
+      "skill": "Ana düşünce",
+      "difficulty": "orta-ileri",
+      "stem": "What is the main point of the passage?",
+      "options": [
+        "Two winds with different compass origins were accidentally given the same local name.",
+        "Every visitor must learn every local wind name before reaching the coast.",
+        "The editor advised sailors never to use compass points in the open bay.",
+        "A distinction that disappears in a broad translation can matter for a particular local task.",
+        "Giving the two winds different names created a difference in the way air moved around the wall."
+      ],
+      "answer": 3,
+      "explanations": [
+        "İki ad var ve ikisi de doğudan gelen rüzgarla ilgili.",
+        "Metin, göreve bağlı gereksinimden söz ediyor. Evrensel zorunluluk kurmuyor.",
+        "Açık körfezde genel ifade yeterli olabiliyordu.",
+        "East wind iki ayrı yerel etkiyi birleştiriyor. Tekne bağlama işinde fark önem kazanıyor.",
+        "Yerel adlar fiziksel farkı tarif eder. Adların rüzgâr hareketine neden olduğu söylenmiyor."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r3",
+      "form": "B"
+    },
+    {
+      "id": "B52",
+      "type": "reading",
+      "skill": "Mekânsal ayrım",
+      "difficulty": "orta-ileri",
+      "stem": "What distinguished the second named wind from the first?",
+      "options": [
+        "The risk of approaching the open bay before reaching the coast",
+        "Its distant origin on the western side of the bay",
+        "Its movement after it met the wall",
+        "The fact that it could never reach a tied boat",
+        "Its appearance only on a different day"
+      ],
+      "answer": 2,
+      "explanations": [
+        "İkinci ad, açık körfezdeki riskten değil rüzgârın duvara çarptıktan sonraki hareketinden gelir.",
+        "Her iki ad bağlamda doğudan gelen rüzgâra ait.",
+        "İkinci ad duvara çarptıktan sonra geri kıvrılan esintiyi belirtir.",
+        "Tekne bağlayan kişinin ayrıma ihtiyaç duyması bunun tersini destekler.",
+        "Zaman farkı tanımlanmamış."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r3",
+      "form": "B"
+    },
+    {
+      "id": "B53",
+      "type": "reading",
+      "skill": "Örnek işlevi",
+      "difficulty": "orta-ileri",
+      "stem": "The sailor approaching from the open bay is mentioned in order to ----.",
+      "options": [
+        "identify the visitor who kept the notebook",
+        "claim that the broad wording was sufficient wherever a sailor happened to be",
+        "explain why the village abandoned both of its names",
+        "provide a witness who proved the editor’s drawing inaccurate",
+        "show a situation in which the broader wording could be adequate"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Yaklaşan denizci örnek bir kişi. Ziyaretçiyle özdeşleştirilmiyor.",
+        "Örnek yalnız açık körfez içindir. İskelede küçük tekne bağlarken aynı genel ifadenin yetersiz kalabileceği belirtiliyor.",
+        "Rehber iki adı da korudu.",
+        "Denizci bir çizim tanığı olarak anılmıyor.",
+        "Açık körfezde duvarın yarattığı yerel etki aynı ölçüde gerekli ayrıntı değil."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r3",
+      "form": "B"
+    },
+    {
+      "id": "B54",
+      "type": "reading",
+      "skill": "Görsel-metinsel ilişki",
+      "difficulty": "orta-ileri",
+      "stem": "Why did the drawing help?",
+      "options": [
+        "It replaced the local names with symbols.",
+        "It established that the two winds came from different points of the compass.",
+        "It identified which name was older.",
+        "It translated every harbour term into a single compass direction.",
+        "It connected the two wind patterns to a physical feature of the quay."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Editör yerel adları koruyup çizim ekledi.",
+        "Fark başlangıçtaki pusula yönünde değil duvarın yanındaki hareket örüntüsünde.",
+        "Açıklanan fark kronoloji değil rüzgâr hareketidir.",
+        "Ayırımı tek yöne indirgemek, çizimin giderdiği eksiklikti.",
+        "Çizim duvarın akış yönünü nasıl ayırdığını göstererek sözcüklere mekânsal bağlam sağlar."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r3",
+      "form": "B"
+    },
+    {
+      "id": "B55",
+      "type": "reading",
+      "skill": "Sorun ve çözüm",
+      "difficulty": "orta-ileri",
+      "stem": "Why did the manager change the original discount arrangement?",
+      "options": [
+        "Customers’ decision to wait appeared to be undermining advance sales.",
+        "Advance customers were being forced to accept random seats.",
+        "Former queue members had complained about the price of entering the draw.",
+        "The manager had established that customers valued their seat location more than their money.",
+        "The draw had already made it impossible to sell ordinary tickets."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Düzenli müşteriler ucuz son dakika koltuklarını bekleyince ön satış geriledi.",
+        "Mevcut koltuklardan seçimsiz alma koşulu çekilişi kazananlara ait.",
+        "Çekilişe katılmak ücretsizdi. Değişiklik öncesinde çekiliş yoktu.",
+        "Koltuk konumu tercihi, düzen değiştikten sonra toparlanma için öne sürülen olası açıklamalardan biri. Değişiklik öncesinde kanıtlanmış gerekçe değildi.",
+        "Çekiliş değişiklikten sonra geldi ve ön satış toparlandı."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r4",
+      "form": "B"
+    },
+    {
+      "id": "B56",
+      "type": "reading",
+      "skill": "Koşul",
+      "difficulty": "orta-ileri",
+      "stem": "Under the new arrangement, winners ----.",
+      "options": [
+        "were required to wait outside until the queue disappeared",
+        "were given priority over all ordinary bookings",
+        "had to enter the draw five minutes before the performance",
+        "could not insist on a particular seat",
+        "paid a fee merely to enter the draw"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Yeni düzende eski kuyruğun ortadan kalktığı belirtilir.",
+        "Normal rezervasyonlar koltuk dağılımında önce gelir.",
+        "Beş dakika eski teklifin zamanıdır. Yeni çekiliş iki gün önce.",
+        "Kazananlar normal rezervasyonlardan sonra kalan koltukları kabul etmek zorundaydı.",
+        "Entry was free ifadesi doğrudan tersini söyler."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r4",
+      "form": "B"
+    },
+    {
+      "id": "B57",
+      "type": "reading",
+      "skill": "Kanıt ayırt etme",
+      "difficulty": "orta-ileri",
+      "stem": "Which finding would most directly support the first explanation given?",
+      "options": [
+        "The draw is always held exactly two days in advance.",
+        "Most former queue members have stopped attending because they miss the queue.",
+        "Advance sales rose, but no information was collected on the choices of former queue members.",
+        "Many former queue members say they now pay the ordinary fare so that they can choose their seats.",
+        "Several people who never used the last-minute offer say they like choosing their seats."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Uygulama zamanı biliniyor. İlk açıklamanın nedenini göstermiyor.",
+        "Bu bulgu ikinci açıklamayı destekler.",
+        "Yalnız satış toplamları iki açıklamayı ayırmaya yetmez. Metin bu nedenle eski kuyruk üyelerine soru sormayı önerir.",
+        "Koltuk seçimi için yüksek ücreti seçmek, konum belirsizliğinden kaçınma açıklamasını doğrudan destekler.",
+        "Koltuk tercihi konuya ilgili görünse de bu kişiler eski kuyruğun üyeleri değildir. İlgili grubun kendi değişen davranışı daha doğrudan kanıttır."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r4",
+      "form": "B"
+    },
+    {
+      "id": "B58",
+      "type": "reading",
+      "skill": "Gönderim ve kıyas",
+      "difficulty": "orta-ileri",
+      "stem": "“These accounts” refers to two explanations concerning ----.",
+      "options": [
+        "which remaining seats offered the best view",
+        "why advance sales had fallen before the draw was introduced",
+        "what former customers did after the offer changed",
+        "how the manager should choose the remaining seats for the winners of the draw",
+        "how much the theatre spent on printing tickets"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Koltukların görüş kalitesi karşılaştırılmıyor.",
+        "İlk düşüş ucuz bileti beklemeyle açıklanıyor. These accounts ise değişiklikten sonraki toparlanmayla ilgili iki yoruma döner.",
+        "İki açıklama eski bekleyenlerin normal bilete geçmesi veya tiyatroyu bırakmasıyla ilgili.",
+        "İki açıklama koltuk dağıtım kuralının nasıl tasarlanacağını değil satışlar toparlanırken eski bekleyenlerin ne yapmış olabileceğini tartışır.",
+        "Accounts burada mali hesap değil, olası açıklamalar demektir."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r4",
+      "form": "B"
+    },
+    {
+      "id": "B59",
+      "type": "reading",
+      "skill": "Ana sav",
+      "difficulty": "orta-ileri",
+      "stem": "Which claim best expresses the guide’s point?",
+      "options": [
+        "Changing viewpoint can clarify relative position without giving an exact distance.",
+        "The stream changed its course while the trainees were walking.",
+        "A known scale is never useful when two viewpoints are available.",
+        "Approaching a building is the only way to improve a sketch of it.",
+        "Every feature that appears beside a hut must be at the same distance as the hut."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Yeni bakış açısı göreli konumu ayırdı. Kesin mesafe için ayrıca ölçek gerekir.",
+        "Akarsuyun gerçek yatağı değil, bakış alanındaki konumu değişti.",
+        "Kesin mesafe için ölçek gerektiği söyleniyor.",
+        "Çizim kulübeye yaklaşılmadan düzeltildi.",
+        "İlk çizimin düzeltilmesi tam bu varsayımı sorgular."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r5",
+      "form": "B"
+    },
+    {
+      "id": "B60",
+      "type": "reading",
+      "skill": "Ayrıntı",
+      "difficulty": "orta-ileri",
+      "stem": "What did the trainees do between their two observations?",
+      "options": [
+        "They replaced their sketch with a scaled map.",
+        "They asked the guide to move to the far slope.",
+        "They moved sideways along the ridge.",
+        "They followed the stream all the way to the hut.",
+        "They measured the width of the hut."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Aynı çizimi düzelttiler. Ölçekli harita kullanmadılar.",
+        "Gözlem yerini değiştiren öğrencilerdi.",
+        "Hareketin yönü walking sideways along the ridge ifadesiyle verilir.",
+        "Kulübeye yaklaşmadıkları özellikle belirtiliyor.",
+        "Ölçek sonradan gerekebilecek bilgi olarak anılıyor; ölçüm yapılmadı."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r5",
+      "form": "B"
+    },
+    {
+      "id": "B61",
+      "type": "reading",
+      "skill": "İfadenin bağlamsal anlamı",
+      "difficulty": "orta-ileri",
+      "stem": "The guide’s point is described as “modest” because it ----.",
+      "options": [
+        "required the guide to deny the value of all sketches",
+        "was based on the measured length of the stream",
+        "treated the precise number of metres as already known to the trainees",
+        "was limited to a claim about relative distance",
+        "claimed only that the sketch was inaccurate without identifying which kind of error the new view revealed"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Bir çizimdeki hata düzeltiliyor; tüm çizimler reddedilmiyor.",
+        "Akarsuyun uzunluğu ölçülmemiştir.",
+        "Rehber kesin uzaklığı bilinen bir değer saymıyor. Ölçek olmadan yalnız göreli konum yorumu yapıyor.",
+        "Modest burada savın kapsamının sınırlı olduğunu anlatır. Kesin mesafe iddiası yok.",
+        "Rehber hatanın türünü açıkça belirler: iki öğenin birbirine göre uzaklığı. Sınır, metre cinsinden kesin ölçüme geçilememesidir."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r5",
+      "form": "B"
+    },
+    {
+      "id": "B62",
+      "type": "reading",
+      "skill": "Kanıtın sınırı",
+      "difficulty": "orta-ileri",
+      "stem": "After revising the sketch, which question still required additional information?",
+      "options": [
+        "Had the initial sketch placed the two features at similar distances?",
+        "Had the stream shifted within their field of view?",
+        "Had the trainees changed their viewpoint?",
+        "Had they moved closer to the hut before revising the sketch?",
+        "How many metres separated the trainees from the hut?"
+      ],
+      "answer": 4,
+      "explanations": [
+        "İlk çizim için roughly the same distance ifadesi veriliyor.",
+        "İkinci gözlem bu kaymayı açıkça gösterdi.",
+        "Yanal hareket anlatıldığı için bu bilgi mevcut.",
+        "Without moving any closer ifadesi yanıtı metinde sağlıyor.",
+        "Metre cinsinden kesin uzaklık için bilinen uzunluk veya başka bir ölçek gerekli."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "B-r5",
+      "form": "B"
+    },
+    {
+      "id": "B63",
+      "type": "dialogue",
+      "skill": "Sonraki tepkinin önvarsayımı",
+      "difficulty": "orta-ileri",
+      "stem": "Mina: We have three prints of the same harbour. Shall we label this the earliest because its paper is darkest?\nLeo: ----\nMina: I see. I’ll look for a dated invoice before putting them in order.",
+      "options": [
+        "Darkening may reflect storage conditions, so I would want independent evidence of the date.",
+        "Only the price of a modern copy can establish the name of the harbour.",
+        "Yes. The darkest paper is enough to settle the order without checking any dates.",
+        "I would put all three in different rooms so that visitors cannot compare them.",
+        "The lightest print has already been proven the oldest by a signed certificate."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Sonraki dated invoice arayışı, kararmanın tek başına tarih kanıtı olmadığı yanıtına bağlanır.",
+        "Tartışma limanın adı hakkında değil, baskıların sırası hakkında.",
+        "Tarihli fatura aramayı gereksiz sayar; Mina’nın sonraki tepkisini hazırlamaz.",
+        "Sergileme yeri, tarihli belgeye geçişi açıklamaz.",
+        "Yeni ve kesin bir belge ekliyor; diyalogda böyle bir kanıt yok."
+      ],
+      "rationale": "Boşluğa verdiğin yanıtı iki komşu konuşmayla birlikte oku. Sonraki konuşmacının hangi bilgiyi kabul ettiği veya düzelttiği belirleyicidir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B64",
+      "type": "dialogue",
+      "skill": "Uygun soru",
+      "difficulty": "orta-ileri",
+      "stem": "Rana: ----\nOmar: Only on the outward journey. On the return trip we came back empty.\nRana: Then we should not double the number of boxes when we estimate the load carried that day.",
+      "options": [
+        "Were the boxes marked with the outward date?",
+        "How much did each empty box weigh?",
+        "Who arranged for the boxes to be collected?",
+        "Why was the return journey slower?",
+        "Did the van carry boxes in both directions?"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Tarih işaretlemesine yanıt verilmemiş.",
+        "Yanıt kutu ağırlığına sayı vermiyor.",
+        "Kişi sorusuna yön bilgisi karşılık değildir.",
+        "Cevap hızın nedenini değil yükün hangi yönde taşındığını belirtiyor.",
+        "Only on the outward journey iki yönü karşılaştıran sorunun doğrudan yanıtıdır. Kutuları ikiyle çarpmama sonucu buradan gelir."
+      ],
+      "rationale": "Boşluğa verdiğin yanıtı iki komşu konuşmayla birlikte oku. Sonraki konuşmacının hangi bilgiyi kabul ettiği veya düzelttiği belirleyicidir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B65",
+      "type": "dialogue",
+      "skill": "Öneriyi düzeltme",
+      "difficulty": "orta-ileri",
+      "stem": "Ada: The new map takes up half the space. Can we simply print it at twice the size?\nNico: ----\nAda: Right, enlarging the sheet would not make the missing side streets reappear.",
+      "options": [
+        "The only issue is that the old sheet used thicker paper.",
+        "Yes, because every street must still be on it in exactly the same detail.",
+        "Doubling its size would necessarily halve the number of copies sold.",
+        "That would enlarge the features it contains, but it would not restore details that were left out.",
+        "A larger sheet would make the printed streets physically narrower."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Kâğıt kalınlığı, eksik ayrıntıya ilişkin tepkiyi hazırlamaz.",
+        "Sonraki cümle bazı sokakların eksik olduğunu kabul eder.",
+        "Satış adedi hakkında çıkarım yok.",
+        "Son cümle ölçeği büyütme ile çıkarılmış ayrıntıyı geri getirme arasındaki ayrımı tekrar eder.",
+        "Boyut değişiminin yönünü ters verir ve eksik sokakları açıklamaz."
+      ],
+      "rationale": "Boşluğa verdiğin yanıtı iki komşu konuşmayla birlikte oku. Sonraki konuşmacının hangi bilgiyi kabul ettiği veya düzelttiği belirleyicidir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B66",
+      "type": "dialogue",
+      "skill": "Ölçütü netleştirme",
+      "difficulty": "orta-ileri",
+      "stem": "Kaya: Which translation won the readers’ vote?\nIris: That depends on what you mean by won.\nKaya: ----\nIris: In that case, version C. It had the highest average rating, although version A received more first-place votes.",
+      "options": [
+        "I was asking whether the voters knew the translators personally.",
+        "I mean the one named as the favourite by the largest number of people.",
+        "I mean the one with the best mean score across all the ratings.",
+        "I only want to know which translation appeared in print first.",
+        "I mean the shortest translation on the page."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Tanışıklık sorusu C’nin ortalamasıyla yanıtlanmıyor.",
+        "Birincilik oyu daha çok olan sürüm A olarak adlandırılıyor. Son yanıt C olduğuna göre seçilen ölçüt birincilik oyu sayısı olamaz.",
+        "Son yanıt C’yi en yüksek ortalamaya göre seçtiğini belirtiyor.",
+        "Yayın sırası ortalama puandan çıkmaz.",
+        "Uzunluk bilgisi son yanıtta yok."
+      ],
+      "rationale": "Boşluğa verdiğin yanıtı iki komşu konuşmayla birlikte oku. Sonraki konuşmacının hangi bilgiyi kabul ettiği veya düzelttiği belirleyicidir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B67",
+      "type": "dialogue",
+      "skill": "İtiraza yanıt",
+      "difficulty": "orta-ileri",
+      "stem": "Ben: The path is marked as accessible on the council map.\nSera: It was, when the survey was done. The gate has since been replaced.\nBen: ----\nSera: Exactly. A current measurement would settle that better than the old symbol.",
+      "options": [
+        "Then the old survey must already contain the width of the new gate.",
+        "So it must be the path’s name, rather than the entrance, that matters.",
+        "Then the map symbol tells us the present width exactly.",
+        "So no path in the district has ever been accessible.",
+        "So we need to check the width of the new entrance before relying on the map."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Yeni kapı ölçümden sonra kondu. Eski harita onu içeremez.",
+        "Ölçüm gerektiren sorun isim değil geçiş genişliği.",
+        "Son yanıt eski sembol yerine güncel ölçüm istiyor.",
+        "Tek kapıdaki değişikliği tüm bölgeye ve geçmişe yayıyor.",
+        "Yeni kapının genişliği, sonraki güncel ölçüm önerisinin somut karşılığıdır."
+      ],
+      "rationale": "Boşluğa verdiğin yanıtı iki komşu konuşmayla birlikte oku. Sonraki konuşmacının hangi bilgiyi kabul ettiği veya düzelttiği belirleyicidir.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B68",
+      "type": "restatement",
+      "skill": "Only if ve yeterlilik",
+      "difficulty": "orta-ileri",
+      "stem": "Visitors may handle the models only if a member of staff is present.",
+      "options": [
+        "Visitors may handle the models regardless of staff presence if they have already seen them.",
+        "A member of staff may handle a model only while a visitor is present.",
+        "Only visitors who are members of staff may handle the models.",
+        "Having a staff member present is a requirement for visitors to handle the models.",
+        "Whenever a member of staff is present, every visitor must handle the models."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Kaynakta olmayan bir istisna yaratır.",
+        "Ziyaretçi ve personelin rollerini tersine çevirir.",
+        "Koşulu personelin hazır bulunmasından ziyaretçinin personel olmasına kaydırır.",
+        "Only if gerekli koşuldur. Personel varlığının tek başına izin garantisi olduğu söylenmez.",
+        "Gerekli koşulu yeterli koşula, izni zorunluluğa çevirir."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B69",
+      "type": "restatement",
+      "skill": "Karşılaştırma ile eşik",
+      "difficulty": "orta-ileri",
+      "stem": "The revised guide is easier to follow than the old one, but it still assumes some familiarity with the route.",
+      "options": [
+        "Familiar readers found the new guide more difficult than the old guide.",
+        "Readers who know nothing about the route will necessarily find the revised guide easy.",
+        "Despite being clearer than its predecessor, the new guide still expects readers to know something about the route.",
+        "The two guides are now equally clear to every reader who knows the route.",
+        "The old guide was easier to use because it assumed no previous knowledge."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Verilen kolaylık yönünün tersi.",
+        "Eskisinden kolay olmak mutlak kolaylığı garanti etmez.",
+        "Göreli kolaylık ile devam eden önbilgi beklentisinin ikisi de korunuyor.",
+        "Eşitlik ve tüm okurlar iddiası ekleniyor.",
+        "Karşılaştırmayı tersine çevirir ve eski rehbere yeni bir özellik yükler."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B70",
+      "type": "restatement",
+      "skill": "Not until",
+      "difficulty": "orta-ileri",
+      "stem": "The defect was not noticed until the final copy had been folded.",
+      "options": [
+        "The defect was corrected before anyone folded the final copy.",
+        "Everyone had noticed the defect by the time folding began.",
+        "Only after the final copy had been folded was the defect noticed.",
+        "As soon as the defect was noticed, the final copy was folded.",
+        "Folding the final copy necessarily caused the defect."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Fark etme yerine düzeltme getiriyor ve sırayı tersine çeviriyor.",
+        "Not until ile kurulan önce fark edilmemiş olma sınırı bozuluyor.",
+        "İki cümle de kusurun fark edilmesini katlamadan sonraya yerleştirir; kusurun ortaya çıkış zamanı belirtilmez.",
+        "Fark etme katlamadan önceye taşınıyor.",
+        "Öncelik-sonralık nedenselliğe dönüştürülüyor."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B71",
+      "type": "restatement",
+      "skill": "Nicelik ve belirsizlik",
+      "difficulty": "orta-ileri",
+      "stem": "Some applications were returned because a signature was missing; the records do not tell us how the others were dealt with.",
+      "options": [
+        "All the applications that lacked signatures were returned, and every other application was approved.",
+        "A missing signature explains the return of at least some applications, while the fate of the rest is unspecified.",
+        "None of the returned applications had any identifiable problem.",
+        "Every applicant whose signature was missing withdrew the application voluntarily.",
+        "The remaining applications were rejected for a different reason."
+      ],
+      "answer": 1,
+      "explanations": [
+        "Some ifadesinden tüm eksikler ve kalanların onayı çıkarılamaz.",
+        "Neden yalnız bir alt küme için belirli. Kalanların işlemi kayıttan bilinmiyor.",
+        "Eksik imza bilinen bir iade nedenidir.",
+        "İadeyi başvuru sahibinin gönüllü geri çekmesine dönüştürür.",
+        "Bilinmeyen sonucu kesin ret olarak dolduruyor."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B72",
+      "type": "paragraph",
+      "skill": "Gönderim ve hazırlama",
+      "difficulty": "orta-ileri",
+      "stem": "The repair team kept the worn key after cutting its replacement. A new key might open the lock smoothly without showing where the old one had rubbed. ----. Those traces later helped the team explain why several earlier keys had failed at the same point.",
+      "options": [
+        "The team therefore concluded that a key which still opened the lock could never show signs of wear.",
+        "A lock can be sold with more than one new key.",
+        "The old key, however, still bore fine scratches along one edge.",
+        "Smooth operation was the only information the repair team wanted to preserve.",
+        "The replacement was delivered a day before the original invoice arrived."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Sonraki these traces fiziksel izlere döner. İşlev gören anahtarın hiç aşınmayacağı iddiası bu kanıtı dışlar.",
+        "Yeni anahtar sayısı eski anahtardaki izleri adlandırmıyor.",
+        "Those traces için somut öncül scratches. Eski anahtarı saklama gerekçesi de açıklanır.",
+        "Ekip eski anahtarı, yeni anahtarın sağlayamadığı aşınma izleri için saklıyor. Only bu gerekçeyi ortadan kaldırır.",
+        "Tarihler, those traces için iz bırakmaz."
+      ],
+      "rationale": "Seçeneği yerleştirip ortadaki cümleye hem önceki cümleden hem sonraki cümleden bir bağlantı göster.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B73",
+      "type": "paragraph",
+      "skill": "Zıtlık ve kapsam",
+      "difficulty": "orta-ileri",
+      "stem": "A street name printed in large letters is easier to spot. Size alone, however, cannot show a walker which turn to take when two corners carry the same name. ----. The arrows on the revised signs supplied just that missing information.",
+      "options": [
+        "In that situation, the walker also needs an indication of direction.",
+        "The only missing information was whether the name could be read from farther away.",
+        "The walker therefore has no need for any sign at either corner.",
+        "Every letter must instead be enlarged until it fills the whole sign.",
+        "Giving each corner another copy of the same name would by itself distinguish the two turns."
+      ],
+      "answer": 0,
+      "explanations": [
+        "That missing information yön bilgisini geri çağırır. Ok işaretleri aynı adı taşıyan iki köşeyi ayırabilir.",
+        "Oklar okunma mesafesini değil yönü gösterir. Sonraki just that missing information ile uyuşmaz.",
+        "Son cümlede düzeltilmiş tabelaların faydası anlatılıyor.",
+        "Sorun boyutu büyütmekle çözülemeyen yön farkı.",
+        "Aynı adı yeniden yazmak iki dönüşü ayırmaz. Son cümlede okların sağladığı eksik bilgi yöndür."
+      ],
+      "rationale": "Seçeneği yerleştirip ortadaki cümleye hem önceki cümleden hem sonraki cümleden bir bağlantı göster.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B74",
+      "type": "paragraph",
+      "skill": "Örnekten çıkarım",
+      "difficulty": "orta-ileri",
+      "stem": "A theatre’s sound desk stored the same balance for every performance. The balance worked well when the hall was full. At an almost empty rehearsal, however, a listener in the back row could barely hear the spoken lines at that setting. ----. The engineer therefore kept two settings and chose between them according to attendance.",
+      "options": [
+        "A setting that worked for an occupied hall was evidently a poor guide to what an almost empty one required.",
+        "The actors had all forgotten their lines before rehearsal began.",
+        "The single stored balance was evidently suitable for every performance and rehearsal alike.",
+        "The engineer inferred that attendance made no difference once the same setting had been stored.",
+        "Since the equipment retained its settings, the rehearsal and the performance must have sounded alike throughout the room."
+      ],
+      "answer": 0,
+      "explanations": [
+        "İki ortamı ayıran cümle hem rehearsal gözlemini hem katılıma göre iki ayarı hazırlar.",
+        "Sorun duyma, ezber değil. Katılıma göre ayar gerekçesini oluşturmaz.",
+        "Prova gözlemini ve iki ayar sonucunu geçersiz kılar.",
+        "Sonraki cümlede ayar katılıma göre seçiliyor. Bu çıkarım çözümün gerekçesini tersine çevirir.",
+        "Aynı ayarın saklanması iki ortamda aynı işitme sonucunu garanti etmedi. Arka sıra örneği farkı gösteriyor."
+      ],
+      "rationale": "Seçeneği yerleştirip ortadaki cümleye hem önceki cümleden hem sonraki cümleden bir bağlantı göster.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B75",
+      "type": "paragraph",
+      "skill": "Karşı örnek",
+      "difficulty": "orta-ileri",
+      "stem": "For years the collection catalogue listed no object smaller than a coin. Visitors sometimes concluded that the craftspeople had never made anything smaller. ----. A later search of the old drawers revealed tiny beads that the catalogue’s size rule had excluded.",
+      "options": [
+        "The drawers were later painted in the same colour as the catalogue cover.",
+        "The staff had listed the tiny beads from these drawers in a separate appendix to that same catalogue.",
+        "The policy required an entry for every item smaller than a coin but made entries for larger objects optional.",
+        "Yet the catalogue staff had once been told to omit objects below a certain size.",
+        "The staff had in fact included every object from the drawers in the catalogue, whatever its size."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Boya, küçük nesnelerin listede niçin olmadığını açıklamaz.",
+        "Aynı katalogda ek olarak listeleme, küçük boncukların boyut kuralıyla katalog dışında kaldığını söyleyen son cümleyle bağdaşmaz.",
+        "Kuralın yönü ters. Son cümlede küçük boncukların tam da boyutları nedeniyle kapsam dışında kaldığı belirtiliyor.",
+        "Bulunmayan kayıt ile üretilmeyen nesneyi ayıran açıklamayı verir. Son cümledeki size rule böyle tanıtılır.",
+        "Boncukların boyut kuralı gereği katalog dışında kaldığı son cümlede belirtiliyor. Tüm nesnelerin kaydedildiği iddiası bu bulguyla çelişir."
+      ],
+      "rationale": "Seçeneği yerleştirip ortadaki cümleye hem önceki cümleden hem sonraki cümleden bir bağlantı göster.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B76",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) A guidebook marked each drinking fountain with a blue circle. (II) On the printed map, the circles were large enough to cover two nearby lanes. (III) Blue ink for printing the cover was ordered in tins of five litres. (IV) Walkers therefore sometimes turned into the wrong lane when looking for water. (V) In the next edition a small line connected each circle to the exact site of the fountain.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I harita işaretini tanıtır.",
+        "II yanlış sokağa dönüşün mekânsal nedenini verir.",
+        "III kapak mürekkebinin siparişine geçiyor. Çıkarıldığında büyük dairelerden wrong lane sonucuna doğrudan geçilir.",
+        "IV işaret boyutunun kullanıcı üzerindeki sonucudur.",
+        "V önceki soruna yeni baskıda verilen çözüm."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B77",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) A weaver wanted to know whether a new knot would survive repeated washing. (II) Before washing her sample, she marked each knot with a short red thread. (III) The marks let her find exactly the same points after each wash. (IV) Without them, a loose knot might have been overlooked among the tight ones. (V) In her village red thread was traditionally sold on the first market day of spring.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 4,
+      "explanations": [
+        "I sınanacak soruyu kurar.",
+        "II aynı düğümleri izleme yöntemidir.",
+        "III işaretlerin işlevini açıklar.",
+        "IV işaret yokluğunda oluşacak gözlem hatasını gösterir.",
+        "V kırmızı ipten hareketle pazar geleneğine geçiyor. Bu bilgi düğümlerin takibine katkıda bulunmuyor."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B78",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) Before publishing the new bus timetable, the printer tested the choice of typeface. (II) Some of the buses on this route were fitted with new tyres that same month. (III) She printed one departure column in each of two fonts of equal size. (IV) Readers then tried to distinguish similar digits in both columns. (V) Their errors helped her choose the typeface that would be easier to read.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 1,
+      "explanations": [
+        "I yazı karakteri seçimini tanıtır.",
+        "II otobüs lastiklerine geçer. I ile III doğrudan test amacını ve yöntemi kurar.",
+        "III testin baskı düzeni.",
+        "IV yolcuların iki yazı tipini nasıl karşılaştırdığını anlatır.",
+        "V hata sayılarının kararı nasıl etkilediği."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B79",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) A bookbinder sometimes used a pencil line to align two sheets before gluing them. (II) The line ran beyond the intended edge of the finished page. (III) Once the glue had dried, the binder trimmed away this extra strip. (IV) Old books on the history of pencils are often displayed in a separate room. (V) As a result, the finished book could contain no visible sign of the line used to assemble it.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "explanations": [
+        "I hizalama çizgisini tanıtır.",
+        "II görünmeyecek çizginin konumunu verir.",
+        "III çizgiyi taşıyan parçanın nasıl kaldırıldığını açıklar.",
+        "IV sözcük düzeyinde pencil bağlantısı kurar ama hizalama sürecini keser. III’teki kesim V’teki sonucu hazırlar.",
+        "V üretim aşamasındaki izin bitmiş kitaptaki yokluğunu açıklar."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "B80",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) The inn changed the colour of its menu cover at the beginning of each season. (II) A cook preparing a double batch of soup began with twice the usual quantity of water. (III) She did not immediately double the salt, however. (IV) Because the soup would reduce during cooking, she reserved part of the salt until the end. (V) This allowed her to taste the final volume before adjusting the seasoning.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 0,
+      "explanations": [
+        "I mevsimlik menü kapağına ilişkin ayrı bir konu. II–V tarifte miktar ayarlama zinciri oluşturur.",
+        "II miktarı artırılan tarifi tanıtır.",
+        "III su ile tuzu karşılaştırır.",
+        "IV tuzu ayırmanın nedenini verir.",
+        "V sona bırakmanın ne sağladığını açıklar."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": "B"
+    },
+    {
+      "id": "P01",
+      "type": "vocab",
+      "skill": "İddia ve geri adım",
+      "difficulty": "orta-ileri",
+      "stem": "The editor did not withdraw the claim entirely. Instead, she ---- it by restricting it to books printed after 1900.",
+      "options": [
+        "verified",
+        "exaggerated",
+        "anticipated",
+        "qualified",
+        "restored"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Verify doğrulamak demektir. Tarih kapsamını daraltmak tek başına kanıt sağlamaz.",
+        "Exaggerate abartır. Kapsamı sınırlama bunun tersine işler.",
+        "Anticipate önceden beklemek veya öngörmektir. Var olan iddia değiştiriliyor.",
+        "Qualify a claim, kapsamını veya kesinliğini sınırlamaktır. Entirely geri çekme ile kapsam daraltma ayrımını kurar.",
+        "Restore eski hâline getirmektir. Burada iddianın yeni kapsamı daha dar."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P02",
+      "type": "vocab",
+      "skill": "Hacim ve miktar",
+      "difficulty": "orta-ileri",
+      "stem": "The report was ----: its forty pages repeated the same few observations in slightly different words.",
+      "options": [
+        "tentative",
+        "unprecedented",
+        "inconclusive",
+        "inaccessible",
+        "repetitive"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Çekingen ya da geçici savın izi yok. Sorun az miktarda gözlemin tekrarlanması.",
+        "Eşi görülmemiş olma durumu kırk sayfadan veya tekrardan çıkmaz.",
+        "Rapor sonuçsuz olabilir ama tekrar yapması kendi başına sonuçsuzluk göstermez.",
+        "Okurun metne ulaşamadığı veya onu anlayamadığı belirtilmiyor.",
+        "Aynı gözlemlerin farklı sözlerle dönmesi doğrudan repetitive anlamını kurar."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P03",
+      "type": "vocab",
+      "skill": "Bağlamda fiil",
+      "difficulty": "orta-ileri",
+      "stem": "The extra arch did not merely decorate the bridge. When the wooden support was removed, the arch ---- the weight of the central span.",
+      "options": [
+        "accounted for",
+        "bore",
+        "owed",
+        "drew up",
+        "yielded to"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Account for açıklamak veya bir pay oluşturmak demektir. Burada vurgu fiziksel destekte.",
+        "Bear the weight yük taşımak demektir. Bore burada bear fiilinin geçmiş biçimi.",
+        "Owe borçlu olmaktır. Fiziksel yük taşıma eylemine uymaz.",
+        "Draw up bir belge hazırlamak veya yaklaşarak durmaktır. Ağırlığı taşımaz.",
+        "Yield to ağırlığa boyun eğmek veya çökmek anlamına gelebilir. Taşıyıcı kemerin işlevini tersine çevirir."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P04",
+      "type": "vocab",
+      "skill": "Sözcükten söylem işlevine",
+      "difficulty": "orta-ileri",
+      "stem": "The notice was easily overlooked because it was printed in a ---- corner of the form, far from the signature line.",
+      "options": [
+        "precise",
+        "remote",
+        "temporary",
+        "compulsory",
+        "prominent"
+      ],
+      "answer": 1,
+      "explanations": [
+        "Kesinlik ifadesi notice ile ilişkili olabilirdi. Burada corner ile fiziksel konum aranır.",
+        "Köşenin imza satırından uzaklığı açıkça remote anlamını destekler.",
+        "Geçicilik uzaklıkla aynı özellik değil. Bildirimin ne kadar kaldığı söylenmiyor.",
+        "İmza zorunlu olabilir ama bir köşenin konumunu compulsory tanımlamaz.",
+        "Prominent göze çarpan demektir. Kolayca gözden kaçma gerekçesinin tersidir."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P05",
+      "type": "translation",
+      "skill": "Anlama göre zaman seçimi",
+      "difficulty": "orta-ileri",
+      "stem": "By the time the replacement key arrived, the caretaker had already arranged another way into the building.",
+      "options": [
+        "Anahtar geldiği sırada görevli başka bir giriş yolu aramaya yeni başlıyordu.",
+        "Görevli binaya girmeden önce yedek anahtarın başka bir adrese teslim edilmesini sağladı.",
+        "Yedek anahtar gelince görevli başka bir binaya girmenin yolunu ayarladı.",
+        "Yedek anahtar geldiğinde görevli binaya girmek için başka bir yolu çoktan ayarlamıştı.",
+        "Görevli başka bir giriş ayarlamasaydı yedek anahtar zamanında gelmiş olacaktı."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Already arranged tamamlanmış eylemdir. Yeni başlama zıt zamansal sınır.",
+        "Another way ifadesini başka adres yapıyor; teslimi görevli ayarlamadı.",
+        "Eşzamanlılık/sonralık getiriyor ve başka olan binaymış gibi aktarıyor.",
+        "Giriş yolu önce, anahtarın gelişi sonra. Had already arranged önce tamamlanan işi verir.",
+        "Metinde karşıolgusal veya nedensel koşul yok."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P06",
+      "type": "translation",
+      "skill": "Devrik koşul",
+      "difficulty": "orta-ileri",
+      "stem": "Kenar payı daha geniş olsaydı, sayfaları yeniden basmak gerekmeyebilirdi.",
+      "options": [
+        "Had the margin been wider, it might not have been necessary to reprint the pages.",
+        "It was impossible to reprint the pages unless the margin became wider.",
+        "The margin must have been wider because no page had to be reprinted.",
+        "The pages might have been reprinted in order to make a wide margin unnecessary.",
+        "A wider margin will make it unnecessary to reprint any pages in the future."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Geçmiş karşıolgusal koşul ve gerekliliğin olmayabileceği olasılığı korunuyor.",
+        "Gerekmeyebilirdi ifadesini olanaksızlığa dönüştürür.",
+        "Koşulu gerçekle ilgili çıkarım ve gerekçe hâline getiriyor.",
+        "Yeniden baskıyı amaca çevirip ilişkiyi tersine kuruyor.",
+        "Geçmişteki varsayımı kesin gelecek yargısına dönüştürüyor."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P07",
+      "type": "translation",
+      "skill": "Yalnızca ve hemen hemen",
+      "difficulty": "orta-ileri",
+      "stem": "Although almost all the stalls reopened, only a few resumed trading at their former locations.",
+      "options": [
+        "Bütün tezgâhlar eski yerlerine dönünce yalnızca birkaçının yeniden açılmasına izin verildi.",
+        "Yalnızca birkaç tezgâh yeniden açıldı, fakat bunların hemen hepsi eski yerindeydi.",
+        "Tezgâhların neredeyse tamamı yeniden açılmış olsa da yalnızca birkaçı eski yerinde satışa başladı.",
+        "Eski yerinde yeniden açılmayan tezgâhların hiçbiri satışa dönmedi.",
+        "Bir zamanlar az sayıda tezgâh vardı, ancak sonradan hepsi yeniden açıldı."
+      ],
+      "answer": 2,
+      "explanations": [
+        "İzin ve önce-sonra ekliyor; neredeyse hepsini bütün yapıyor.",
+        "İki nicelik belirtecinin kapsamını değiştiriyor.",
+        "Almost all yeniden açılmayı, only a few ise eski konuma dönmeyi niteler.",
+        "Başka yerde satışa dönüş olasılığını kapatıyor.",
+        "Eski tezgâh sayısı hakkında bilgi ekleyip iki eylemi karıştırıyor."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P08",
+      "type": "restatement",
+      "skill": "Almost ve all",
+      "difficulty": "orta-ileri",
+      "stem": "Almost every route became shorter after the change, but the northern route remained as long as before.",
+      "options": [
+        "Few routes became shorter because the northern route was unchanged.",
+        "All routes other than the northern one definitely became shorter.",
+        "The change shortened nearly all routes; the northern one was among those it did not shorten.",
+        "The northern route became longer when every other route became shorter.",
+        "Only the northern route remained in operation after the others were shortened."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Almost every ifadesini tersine çevirir ve neden ilişkisi ekler.",
+        "Almost every diğer tüm rotalar demek değildir. Başka istisna olabilir.",
+        "Almost every bir istisna olanağı bırakır; kuzey güzergâhı açıkça kısalmayanlar arasındadır.",
+        "Remained as long as before uzama değil aynı kalma.",
+        "Uzunluk ile işletimde olmayı karıştırıyor."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P09",
+      "type": "restatement",
+      "skill": "Bağıntı ve yön",
+      "difficulty": "orta-ileri",
+      "stem": "The inspector accepted that the leak could explain the stain, without claiming that it was the only possible cause.",
+      "options": [
+        "The leak was the sole cause the inspector considered possible.",
+        "The inspector ruled out the leak because another cause was conceivable.",
+        "According to the inspector, there had been no real stain.",
+        "The inspector regarded the leak as one possible explanation for the stain.",
+        "The inspector confirmed that the stain had caused a leak."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Only possible cause özellikle ileri sürülmedi.",
+        "Başka neden olasılığı sızıntıyı dışlamaz.",
+        "Lekenin varlığını reddeden bir ifade yok.",
+        "Olabilirlik ve başka nedenlere açıklık birlikte korunur.",
+        "Neden yönü tersine dönmüş ve kesinlik artmış."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P10",
+      "type": "restatement",
+      "skill": "Tavsiye ve zorunluluk",
+      "difficulty": "orta-ileri",
+      "stem": "Customers are advised to retain the receipt, although a bank statement may also be accepted.",
+      "options": [
+        "The bank advises customers never to request a receipt.",
+        "A bank statement is always accepted in preference to a receipt.",
+        "Customers should discard the receipt whenever a bank statement is available.",
+        "Keeping both a receipt and a bank statement is compulsory for every customer.",
+        "Keeping the receipt is recommended, and a bank statement is another document that might be accepted."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Tavsiyenin kaynağını ve içeriğini değiştiriyor.",
+        "May ifadesini always yapıp tercih sırası ekler.",
+        "Alternatif sunmak makbuzu atma önerisi değildir.",
+        "Tavsiyeyi zorunluluğa, alternatifi çift belge şartına çevirir.",
+        "Tavsiye zorunluluk değildir. May also be accepted alternatif için garanti vermez."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P11",
+      "type": "reading",
+      "skill": "Ölçüm birimi",
+      "difficulty": "orta-ileri",
+      "stem": "Which detail weakens the conclusion that the long spade was used for fewer periods?",
+      "options": [
+        "Every borrower was limited to one period under all circumstances.",
+        "Fewer members used the long spade than used the short one during the trial week.",
+        "A single row for the long spade could represent several periods of use.",
+        "Every member who used the long spade also used the short one.",
+        "Each row at the two-hour club necessarily covered one period and no more."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Birden fazla ardışık dönem açıkça mümkün.",
+        "Bu bilgi satır sayısını tekrar eder. Kişi başına kullanım süresi bilinmeden dönem sayısını karşılaştırmaya yetmez.",
+        "Kayıt sayısı kişi sayısını gösterir. Tek satır birden çok dönemi kapsayabildiği için kişi sayısından toplam kullanım dönemi çıkarılamaz.",
+        "İki aracı ödünç alanların ne ölçüde aynı kişiler olduğu belirtilmiyor. Bu bilgi de kullanım süresini vermez.",
+        "İki saat bir dönemin süresidir. Aynı üyenin birden çok dönemi aynı satırda tutulmuştur."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "P-r1",
+      "form": null
+    },
+    {
+      "id": "P12",
+      "type": "reading",
+      "skill": "Metinsel dayanak",
+      "difficulty": "orta-ileri",
+      "stem": "Before deciding on replacement, the club wanted to know ----.",
+      "options": [
+        "why gardeners had stopped borrowing any tools",
+        "whether charging different fees would prevent renewals",
+        "how many periods each tool was in use as well as how many borrowers used it",
+        "which borrower had first suggested buying the short spade",
+        "whether borrowers of the two tools were identical in number on each day"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Tüm ödünç almaların durduğu söylenmiyor.",
+        "Ücret düzeni önerilmiyor.",
+        "Son cümle iki ayrı ölçüyü birlikte istiyor: kullanıcı ve dolu dönem sayısı.",
+        "Öneriyi kimin yaptığı istenen ölçüm değil.",
+        "Kurulun önerdiği ölçüm her gün kullanıcıların eşitliğini sınamak değil, toplam kullanım dönemiyle kullanıcı sayısını ayırmaktır."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "P-r1",
+      "form": null
+    },
+    {
+      "id": "P13",
+      "type": "cloze",
+      "skill": "Karşılaştırma için referans",
+      "difficulty": "orta-ileri",
+      "stem": "A gardener weighed a pot each morning to estimate how much water it had lost. One day she added fresh soil before weighing it. The reading that day was therefore difficult to compare with earlier ones, ---- the weight now included something that had not been present before.",
+      "options": [
+        "unless",
+        "as if",
+        "even though",
+        "whereas",
+        "since"
+      ],
+      "answer": 4,
+      "explanations": [
+        "Yeni ekin varlığı varsayımsal koşul değil açıklanmış gerçek.",
+        "As if görünüm/varsayım verir. Toprak gerçekten eklendi.",
+        "Yeni ağırlık bileşeni güçlüğe rağmen olan değil, güçlüğü açıklayan etken.",
+        "İki ağırlık karşılaştırılıyor olsa da boşluktaki cümle karşıt yargı değil, güçlüğün gerekçesi.",
+        "Eklenen toprak, karşılaştırma güçlüğünün nedenini açıklar. Since burada çünkü anlamında."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P14",
+      "type": "cloze",
+      "skill": "Kısıtlı kanıt",
+      "difficulty": "orta-ileri",
+      "stem": "Every sample in the display came from the front room of the house. The arrangement could show what survived there; it could ---- reveal how objects had once been distributed throughout the building.",
+      "options": [
+        "inevitably",
+        "reliably",
+        "fully",
+        "hardly",
+        "without question"
+      ],
+      "answer": 3,
+      "explanations": [
+        "Kaçınılmaz çıkarım iddiası örnekleme sınırına ters.",
+        "Tek odadan hareketle bütün binadaki dağılımı güvenilir biçimde çıkaracak dayanak yok.",
+        "Tek odadan tam dağılımı bilmek için kanıt yok.",
+        "Yalnız ön odadan gelen örneklerle bütün binadaki eski dağılımı çıkarmak güçtür. Hardly bu sınırı kurar.",
+        "Sorgusuz kesinlik geçerli kapsamı aşar."
+      ],
+      "rationale": "Önce boşlukta gereken sözcük türünü, sonra cümleler arasındaki ilişkiyi belirle. Seçimini paragrafın tamamına geri koy.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P15",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) A baker marked the height of the dough on a glass jar. (II) The mark let her compare its height before and after resting. (III) Some jars are made with decorative handles instead of plain ones. (IV) She judged the dough ready when its top had risen well above the mark. (V) She could therefore use a change in height rather than a fixed number of minutes.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "explanations": [
+        "I işaretleme yöntemini tanıtır.",
+        "II işaretin karşılaştırma işlevini gösterir.",
+        "III kavanoz saplarına geçiştir. II ve IV işaretin okunmasına ilişkin kesintisiz açıklama sunar.",
+        "IV karşılaştırmanın hazır olma kararına uygulanmasıdır.",
+        "V yükseklik ölçütünün zaman yerine kullanılabileceği sonucudur."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P16",
+      "type": "irrelevant",
+      "skill": "Paragraf zinciri",
+      "difficulty": "orta-ileri",
+      "stem": "(I) A station announced delays only over a loudspeaker. (II) People waiting on the windy end of the platform often missed the message. (III) The station therefore installed a screen at that end. (IV) The screen’s supplier also sold clocks for private houses. (V) Passengers there could then read the same update that others had heard.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "explanations": [
+        "I mevcut duyuru yöntemidir.",
+        "II yöntemin aksadığı yeri tanımlar.",
+        "III sorunun çözümü olan ekranı tanıtır.",
+        "IV tedarikçinin başka ürünlerine geçer. III ile V doğrudan çözüm ve sonuç olarak bağlanır.",
+        "V ekranın sağladığı erişimi açıklar."
+      ],
+      "rationale": "Adayı çıkar ve kalan dört cümleyi sırayla oku. Ortak bir isim kullanılması, cümlenin aynı açıklama zincirine katkıda bulunduğunu göstermeye yetmez.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P17",
+      "type": "vocab",
+      "skill": "Bağlamsal yakın fiiller",
+      "difficulty": "orta-ileri",
+      "stem": "The second interview did not establish the date by itself, but its account of the storm ---- the date suggested by the harbour log: both placed the damage on the first night after the ship arrived.",
+      "options": [
+        "corroborated",
+        "reconciled",
+        "superseded",
+        "undermined",
+        "qualified"
+      ],
+      "answer": 0,
+      "explanations": [
+        "Bağımsız iki anlatının aynı zamana işaret etmesi destekleyici doğrulama sağlar. Tek başına kesin kanıt değildir.",
+        "Reconcile iki uyuşmayan tarihi veya anlatıyı uzlaştırabilirdi. Burada çatışma yok ve nesne tek tarih.",
+        "Supersede öncekinin yerini almak demektir. Görüşme kaydı ortadan kaldırmıyor, onunla uyuşuyor.",
+        "Undermine desteği zayıflatır. Fırtına anlatıları aynı geceye işaret ediyor.",
+        "Qualify bir savı sınırlamayı anlatır. İkinci görüşme tarihe bir sınır veya istisna getirmiyor."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P18",
+      "type": "vocab",
+      "skill": "Geçiş ifadesinin işlevi",
+      "difficulty": "orta-ileri",
+      "stem": "The mural was often described as unfinished. ----, the unpainted strip at its edge may have been deliberately reserved for a frame; absence of paint is not decisive here.",
+      "options": [
+        "That said",
+        "By the same token",
+        "For that reason alone",
+        "Accordingly",
+        "More specifically"
+      ],
+      "answer": 0,
+      "explanations": [
+        "İlk yargının yaygınlığını reddetmeden ona bir sınırlama getiriliyor. That said bu söylem dönüşünü kurar.",
+        "Aynı gerekçeyle paralel sonuca geçmek yerine farklı bir olasılık sunuluyor.",
+        "İkinci cümle ilk tanımlamanın sonucu değil, o tanımlama için bir alternatif açıklamadır.",
+        "Accordingly ilk cümleden sonuç çıkarır. Burada o çıkarımın kesinliği sorgulanır.",
+        "İkinci cümle unfinished iddiasının daha ayrıntılı biçimi değil, onunla yarışan yorumdur."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P19",
+      "type": "vocab",
+      "skill": "Edimsel sınır",
+      "difficulty": "orta-ileri",
+      "stem": "The report called the contrast between the two routes “noticeable but not ----”: without knowing what the travellers valued, the reviewer could not say which route was preferable.",
+      "options": [
+        "observable",
+        "detectable",
+        "decisive",
+        "perceptible",
+        "discernible"
+      ],
+      "answer": 2,
+      "explanations": [
+        "Observable gözlenebilirliktir. Sorun gözlemde değil tercih ölçütünde.",
+        "Detectable saptanabilir demektir. İkinci cümle saptama değil değerlendirme sınırı getiriyor.",
+        "Fark görünür, fakat tercih kararını tek başına belirlemiyor. Decisive bu karar eşiğini anlatır.",
+        "Perceptible de algılanabilir demektir; farkın görülmesi zaten kabul edilmiş.",
+        "Discernible fark edilebilir demektir. Noticeable ile çelişki yaratır."
+      ],
+      "rationale": "Önce cümlede hangi ayrımın gerekli olduğunu Türkçe söyle. Sonra seçeneklerin bu ayrımın yönünü, derecesini ve eşdizimini koruyup korumadığını denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P20",
+      "type": "translation",
+      "skill": "Scope of not necessarily",
+      "difficulty": "orta-ileri",
+      "stem": "Bir adresin yeni rehberde yer almaması, o adresteki dükkânın kapanmış olduğunu zorunlu olarak göstermez.",
+      "options": [
+        "If the shop at that address has closed, its address will not necessarily appear in the new directory.",
+        "The absence of an address cannot be evidence that the shop at that address has closed.",
+        "The absence of an address necessarily shows that the shop at that address has not closed.",
+        "The absence of an address from the new directory does not necessarily show that the shop at that address has closed.",
+        "The shop at that address cannot have closed unless its address was absent from the new directory."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Koşul ile çıkarılan sonucun yönü tersine çevrilmiş.",
+        "Cannot be evidence her tür kanıt değerini dışlar. Kaynak yalnız zorunlu sonucu sınırlar.",
+        "Not, çıkarımın zorunluluğundan dükkânın kapanmasına kaymış; bu kez açıklık kesinleşiyor.",
+        "Zorunlu olmayan, dükkânın kapanması değil listede yokluktan kapanma çıkarımıdır.",
+        "Rehberde yokluk kapanmanın gerekli koşulu hâline getiriliyor."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P21",
+      "type": "translation",
+      "skill": "Özne ve istisnanın kapsamı",
+      "difficulty": "orta-ileri",
+      "stem": "Except for those sent back for a signature, the forms were checked before the copies were filed.",
+      "options": [
+        "Formlar imzaya gönderilmeden kontrol edildi, ancak kopyaların dosyalanması bunun dışındaydı.",
+        "İmza için geri gönderilen formlar, diğerlerinin kopyaları dosyalanmadan önce kontrol edildi.",
+        "İmza için geri gönderilenler dışında formlar, kopyalar dosyalanmadan önce kontrol edildi.",
+        "Kopyaları dosyalananlar dışında tüm formlar kontrol edilmek üzere imzadan önce geri gönderildi.",
+        "İmza için geri gönderilenler dışında kopyalar, formlar kontrol edilmeden önce dosyalandı."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Except for those ile ayrılan belge kümesi yerini bir işlem istisnasına bırakıyor.",
+        "İstisna olan küme ana yargının öznesine dönüştürülmüş.",
+        "İstisna formların kontrol edilmesine, before ise kontrol ile dosyalamanın sırasına bağlıdır.",
+        "İstisna bu kez dosyalanmış formlara bağlanıyor; geri gönderimin kendisi genelleştiriliyor.",
+        "İstisna korunmuş görünse de iki işlemin sırası ters."
+      ],
+      "rationale": "Kaynaktaki özne, zaman, kiplik ve kapsam işaretlerini hedefte ayrı ayrı bul. En yakın çeldiriciyi kaynak dile geri çevir.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P22",
+      "type": "restatement",
+      "skill": "Çifte kapsam",
+      "difficulty": "orta-ileri",
+      "stem": "No applicant was rejected solely for missing the optional interview.",
+      "options": [
+        "Missing the optional interview played no part in any rejection.",
+        "At least one applicant was rejected partly because of the missed interview.",
+        "Every applicant who missed the optional interview was admitted.",
+        "For every rejected applicant, missing the optional interview was not the sole reason for rejection.",
+        "Only applicants who missed the optional interview could have been rejected."
+      ],
+      "answer": 3,
+      "explanations": [
+        "Tek neden olmama, hiçbir rol oynamama demek değildir.",
+        "Böyle bir vaka mümkün, ama no ... solely varlığını garanti etmez.",
+        "Başka nedenle ret mümkündür.",
+        "No ... solely tek başına bu gerekçenin hiçbir ret için yeterli olmadığını söyler. Devamsızlığın katkısı dışlanmaz.",
+        "Görüşmeyi kaçırmayı ret için gerekli koşul hâline getiriyor."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P23",
+      "type": "restatement",
+      "skill": "Belirsiz fail ve sıralama",
+      "difficulty": "orta-ileri",
+      "stem": "The fold must have been made before the sheet was numbered, although the numbers give no clue as to who folded it.",
+      "options": [
+        "The numbering must have followed the fold, yet the numbers provide no clue as to who made the fold.",
+        "Whoever numbered the sheet must also have folded it beforehand.",
+        "The sheet may have been folded after numbering, because the person who folded it is unknown.",
+        "Before making the fold, someone numbered the sheet without identifying the person responsible.",
+        "The person who folded the sheet cannot be identified from any available evidence."
+      ],
+      "answer": 0,
+      "explanations": [
+        "Must have olay sırasına ilişkin güçlü çıkarımı korur. Katlayan kişinin kimliğini açıklamayan kanıt yalnızca numaralardır.",
+        "Aynı kişinin iki işi yaptığı çıkarımı yok.",
+        "Failin belirsizliğinden sıra belirsizliği çıkarıyor.",
+        "Numaralama ve katlama sırası ters.",
+        "Yalnız sayıların ipucu vermemesi tüm kanıt kaynaklarına genelleniyor."
+      ],
+      "rationale": "Kaynak doğruyken adayın yanlış olabileceği bir örnek ara. Varsa olumsuzluğun yerini, koşulun yönünü veya niceleyiciyi yeniden denetle.",
+      "groupId": null,
+      "form": null
+    },
+    {
+      "id": "P24",
+      "type": "reading",
+      "skill": "Alternatif açıklamaları ayırma",
+      "difficulty": "orta-ileri",
+      "stem": "Which change would most directly help the librarian examine the effect of the printed list separately from the way readers reached each desk?",
+      "options": [
+        "Compare the largest and smallest lists from the smaller desk without recording how many readers used it.",
+        "Continue directing undecided readers to the smaller desk, but compare only days with equal request totals.",
+        "Give both desks the same printed list while retaining the existing routing rule, then attribute any remaining difference to list format.",
+        "Ask only users who already know a title whether the printed list looks short.",
+        "Assign readers to desks independently of whether they already have a title in mind, keeping the two request formats."
+      ],
+      "answer": 4,
+      "explanations": [
+        "Aynı masa içinde seçim ve kullanıcı sayısı farkları ayrıştırılamaz.",
+        "Eşit toplam zaten gözlenmiş. Kimin hangi masaya gittiği yine farklı.",
+        "İki masada aynı biçim olduğundan kalan farkı biçime bağlamak mümkün değil.",
+        "Görünüş hakkında görüş, talep davranışını veya yönlendirme etkisini ölçmez.",
+        "Yönlendirme farkı kaldırılırken seçme biçimi farkı korunur. Böylece liste etkisi daha doğrudan incelenebilir."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "P-r2",
+      "form": null
+    },
+    {
+      "id": "P25",
+      "type": "reading",
+      "skill": "Niceleyicinin kapsamı",
+      "difficulty": "orta-ileri",
+      "stem": "Which statement is specifically supported by the passage?",
+      "options": [
+        "The number of titles on the printed list was equal to the number actually requested.",
+        "Readers without a title in mind had narrower interests than readers who already knew a title.",
+        "Equal numbers of requests did not always lead to equal numbers of distinct titles.",
+        "Each user at the smaller desk requested fewer books than each user at the larger desk.",
+        "Every title requested at the smaller desk was requested at the larger desk on the same day."
+      ],
+      "answer": 2,
+      "explanations": [
+        "Listedeki tüm başlıkların seçildiğine ilişkin veri yok.",
+        "Ne istediğini henüz seçmemek dar ilgi demek değildir. İlk yorum doğrulanmamış.",
+        "Eşit başvuru sayılı günlerde küçük masada daha az farklı başlık görülmüş.",
+        "Masa toplamlarından her kullanıcı için karşılaştırma yapılamaz.",
+        "Çeşitlilik sayılarından başlık kümelerinin örtüşmesi çıkmaz."
+      ],
+      "rationale": "Yanıtına dayanak olan ifadeyi pasajda göster. Pasajın açık bıraktığı noktaları yeni olgularla dolduran seçenekleri ele.",
+      "groupId": "P-r2",
+      "form": null
+    }
+  ]
+}
