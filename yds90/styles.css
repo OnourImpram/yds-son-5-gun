@@ -2295,3 +2295,10 @@ summary {
 
 .baseline-table th:first-child { text-align: left; }
 .baseline-table tbody th { font-weight: 500; }
+
+
+/* Private baseline answer-sheet details */
+.answer-sheet{margin:16px 0;border-top:1px solid var(--line,#dce5df);padding-top:12px}
+.answer-sheet>summary{cursor:pointer;font-weight:700;color:var(--ink,#183a3b);padding:8px 0}
+.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-scroll .baseline-table{min-width:360px}
