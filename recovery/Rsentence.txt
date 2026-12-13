@@ -1,0 +1,77 @@
+-Ödünleme ve giriş koşulu|Although admission to the sculpture garden is free, ----.|Ücretsiz girişin hangi ek koşulu ortadan kaldırması beklenebilir?^Although ile ilk bilgi kabul ediliyor. Devamında, ücret bulunmasa da geçerli kalan bir kısıtlama olmalı.
+visitors must still reserve a time slot before they arrive|Ücret alınmıyor ama gelmeden önce saat seçilmesi zorunlu. Still devam eden koşulu belirtiyor.
+visitors can enter without buying even the cheapest kind of ticket|Bilet almadan girebilmek ücretsiz olmanın doğal sonucudur. Although ile beklenen sınırlamayı getirmez.
+the garden charges everyone a compulsory fee at the main entrance|Herkesin ödemek zorunda olduğu giriş ücreti ilk bölümdeki bilgiyi doğrudan geçersiz kılar.
+families pay nothing at the gate regardless of the size of their group|Ailelerin de ücretsiz girmesi ilk bölümü örneklendirir. Yeni bir karşıtlık oluşmaz.
+the price of admission depends entirely on how long visitors stay|Giriş fiyatının ziyaret süresiyle değişmesi, girişin ücretsiz olmasıyla bağdaşmaz.
+
+Sonucu koşula bağlama|Provided that a claim is submitted within thirty days of the purchase, ----.|Koşulun hangi işleme ait olduğunu ve otuz günlük sürenin hangi tarihte başladığını işaretle.^Zamanında yapılan bir başvurunun hangi sonucu mümkün kıldığını ara. Başvuru tarihi satın alma tarihinden sonra olmalı.
+the shop will consider a refund even if the item was bought in a sale|Zamanında talep iletilmesi, indirimli üründe bile para iadesinin değerlendirilmesini mümkün kılıyor.
+the shop will reject it for arriving more than thirty days after the purchase|Koşul başvurunun otuz gün içinde yapıldığını söylüyor. Bu nedenle geç kaldığı gerekçesiyle reddedilemez.
+the customer must have filed it before buying the item in question|Satın almayı izleyen süre içindeki başvuruyu, alışveriş öncesine yerleştiriyor.
+the earliest date on which it may be submitted is the thirty-first day|Otuz birinci gün en erken tarihse baştaki koşul hiçbir başvuru için yerine getirilemez.
+no request made in the first month can be examined under any circumstances|Belirtilen süre içinde gerçekleşen başvurulara bir sonuç tanımak yerine aynı dönemin tümünü dışlıyor.
+
++Olay sırasını belirleme|----, the organisers could no longer tell which entries the judges had assessed before seeing the contestants’ names.|No longer tell, daha önce yapılabilen bir ayrımın sonradan kaybolduğunu anlatıyor. Hangi bilgi bu ayrımı mümkün kılardı?^Organizatörlerin değerlendirme ile isimlerin görülmesi arasındaki sırayı belirleyememesini açıklayan bir olay aranıyor.
+Once the time stamps on the score sheets had been erased|Puanlama zamanlarının silinmesi, değerlendirmeyi isimlerin açıklanma anıyla karşılaştırma olanağını ortadan kaldırır.
+As every score sheet still showed when the entry had been assessed and the name revealed|İki işlemin zamanı hâlâ görünüyorsa hangisinin önce gerçekleştiği doğrudan belirlenebilir.
+Since the judges had marked each entry they assessed before any names were shown|İsimler açıklanmadan puanlananlar tek tek işaretlenmiş. Aranan bilgi korunuyor.
+When the organisers received a complete list of all entries assessed anonymously beforehand|Önceden anonim olarak değerlendirilenlerin eksiksiz listesi, kaybolduğu söylenen ayrımı sağlar.
+Because each judge had recorded whether the name was visible at the time of scoring|Puanlama sırasında adın görünüp görünmediği kaydedilmişse ayrım için gereken bilgi zaten var.
+
++Tek değişkeni ayırma|To find out whether the colour of a price label influenced shoppers’ choices independently of the price itself, ----.|Bağımsız etkisi araştırılan özellik ile sabit tutulması gereken özelliği ayır.^İki renk karşılaştırılırken ürünün ve tutarın aynı kalması, gözlenen farkın doğrudan fiyat değişiminden kaynaklanması olasılığını sınırlar.
+the retailer alternated two label colours on the same product without changing its price|Renk değişirken ürün ve fiyat sabit kalıyor. Böylece amaçlanan karşılaştırma yapılabiliyor.
+the retailer gave a discount every time a blue label replaced a white one|Mavi etiketle indirim her defasında birlikte geliyor. Alışverişteki farkın hangi etkenden kaynaklandığı ayrılamaz.
+the retailer raised and lowered the price of the product while retaining the same label colour|Renk hep aynı tutulup fiyat değiştiriliyor. Bu tasarım rengin etkisini karşılaştırmıyor.
+the retailer used red labels only for expensive goods and green ones only for cheap goods|Etiket rengi doğrudan fiyat sınıfına bağlı. Ucuz ve pahalı ürün farkı renk etkisiyle karışıyor.
+the retailer asked shoppers to compare two prices printed in black on identical white labels|Karşılaştırılan etiketlerin ikisi de aynı renk. Değişen tek özellik fiyat.
+
+Eşzamanlı gözlemin gerekçesi|It was only after the second telescope was brought into use that the team could observe both stars at exactly the same moment, ----.|Özellikle at exactly the same moment ifadesinin ikinci teleskop gereksinimiyle bağını kur.^Tek teleskopla iki yıldızın aynı anda gözlenememesini açıklayan mekânsal bir sınırlama arıyoruz.
+since the stars lay too far apart to fit within a single field of view|İki yıldız tek görüş alanına sığmıyorsa eşzamanlı gözlem için iki teleskoba ihtiyaç duyulması anlaşılır.
+because the first telescope had always shown both stars together in a single image|İlk teleskop zaten iki yıldızı tek görüntüde veriyorsa ikinci teleskop eşzamanlı gözlemi ilk kez mümkün kılmış olamaz.
+although the team had taken simultaneous pictures of both stars with the first telescope alone|Önceden tek teleskopla eşzamanlı fotoğraf çekilmiş olması only after ile belirtilen ilk olanağı geçersiz kılar.
+as neither telescope could be used while the other was in operation|Teleskopların birlikte kullanılamaması, iki ayrı araçla aynı anda gözlem yapılmasını engeller.
+given that the second instrument could be used only after the first had been permanently removed|İlk araç kalıcı olarak kaldırıldığında iki aracı bir arada kullanmanın getireceği avantaj açıklanamaz.
+
++Oran ile sayı ayrımı|Although the proportion of households renting their homes fell from one half to one third, ----.|Kesrin paydasını sabit kabul etme. Örneğin başlangıçta 300 hane olduğunu varsay.^Oran düşerken kiracı hane sayısı artabilir. Bunun için toplam hane sayısının ne ölçüde değiştiğini kontrol et.
+the number of renting households rose because the total number of households doubled|300 hanenin yarısı 150, 600 hanenin üçte biri 200 eder. Oran düşerken sayı artar.
+the number of renting households stayed the same because the total number of households halved|Toplam yarıya düşerse yeni kiracı sayısı ilk toplamın altıda biridir. Eski yarıya eşit olamaz.
+the number of renting households rose even though the total number of households remained unchanged|Toplam değişmeden oran düşerse kiracı sayısı da düşer. Artış mümkün değildir.
+the share of renting households actually increased by one sixth of the total|Yarımdan üçte bire geçişte pay altıda bir azalır. Seçenek değişimin yönünü ters çeviriyor.
+there were fewer renting households because the total number of households had tripled|300 haneden 900 haneye geçildiğinde kiracı sayısı 150’den 300’e çıkar. Azalma olmaz.
+
+-Beklentinin boşa çıkması|The new library has twice as many desks as the old one. Even so, ----.|Masa sayısı iki katına çıkınca yer bulma konusunda ne beklenir?^Even so önceki bilginin geçerli olduğunu kabul ederken olağan beklentinin gerçekleşmediğini bildirir.
+the closure of nearby study halls has left some students queuing for seats|Başka salonların kapanması talebi artırmış. Masa sayısı artmasına rağmen bazı öğrenciler hâlâ sıra bekliyor.
+twice as many readers can now sit at individual desks at the same time|Oturabilecek kişi sayısının artması daha fazla masa bulunmasının beklenen sonucudur.
+students now find it easier to get a seat even during the examination period|Artan masa sayısının beklenen yararını anlatır. Even so ile başlayan cümlede ters yönde bir gelişme gerekiyor.
+the number of desks has remained exactly the same in both buildings|İki kütüphanedeki masa sayısının eşit olması ilk cümleyle çelişir.
+the old library had only half as many desks as its replacement|İlk cümledeki oranı diğer yönden tekrar eder. Yeni bir sınırlama ya da beklenmedik sonuç yok.
+
+Genellemenin sınırı|No matter how accurately a sensor measures the temperature inside a single greenhouse, ----.|Ölçümün hassasiyeti ile ölçüm yapılan alanın kapsamını birbirinden ayır.^No matter how accurately, ölçüm ne kadar iyi olursa olsun sürecek bir sınırlama gerektirir. Verinin yalnızca tek bir seraya ait olması önemli.
+its readings alone cannot tell us if a second greenhouse is as warm|Bir seradaki sıcaklığın kesin bilinmesi başka bir seranın sıcaklığını vermez. İkinci bir ölçüm gerekir.
+the more accurate the sensor is, the more reliable its measurements become|Kendi içinde karşılaştırmalı başka bir yapı başlatıyor. Doğruluk düzeyinden bağımsız kalacak sınırı vermiyor.
+the sensor will measure the temperature precisely only if it measures it accurately|Aynı niteliği koşul ve sonuç olarak tekrarlıyor. Tek sera olmasının getirdiği bilgi sınırını açıklamıyor.
+its accuracy guarantees that every other greenhouse is kept at the same temperature|Bir ölçümün doğruluğu başka seraların aynı sıcaklıkta tutulmasını sağlayamaz.
+we can infer the exact temperature outside simply by reading its indoor display|İç sıcaklıkla dış sıcaklık arasında kesin bir dönüşüm kuralı verilmedi. Tek bir iç ölçüm yeterli olmaz.
+
+Ortak özne ve yöntem|By replacing the solid doors of the kitchen cabinets with clear glass ones, ----.|By replacing eylemini kim yapabilir? Yeni kapaklar hangi işi doğrudan kolaylaştırır?^Başlangıç öbeğinin örtük öznesi ana cümlenin öznesi olmalı. Saydam kapaklar, dolabın içindekileri kapağı açmadan görmeyi sağlar.
+the chef helped new staff find dishes without opening every cabinet|Kapakları değiştiren kişi şef. Görünür hâle gelen tabakları yeni çalışanların daha kolay bulması bu yöntemin uygun bir sonucu.
+the contents of each cabinet became visible to the new kitchen staff|Sonuç anlamlı görünse de girişteki değiştirme eyleminin öznesi dolapların içindekiler olamaz.
+the location of the dishes became easier for the new staff to remember|Tabakların konumu kapakları değiştiren özne olamaz. Girişteki eylem öznesiz kalıyor.
+the chef prevented anyone from seeing the dishes through the closed doors|Kapakları değiştirecek kişi uygun ama saydam cam, kapalıyken içeriyi görmeyi engellemez.
+the time spent looking for dishes was reduced during the busiest shifts|Azalan süre istenen sonuç olabilir. Sürenin kendisi kapak değiştirme işlemini yapamaz.
+
+Geçmişte son tarih|The invitation reached the pianist on 12 May, by which time ----.|By which time ifadesini by 12 May ile değiştir. Hangi son tarih o gün gelmeden önce geçmiş olabilir?^Davetin ulaştığı gün geçmişte bir referans noktası. Daha önce tamamlanmış bir eylemi hem tarihi hem fiil biçimiyle kontrol et.
+the deadline for confirming her attendance had already passed on 10 May|10 Mayıs, 12 Mayıs’tan öncedir. Had already passed, süre davet ulaşmadan dolmuştu anlamını verir.
+the deadline for confirming her attendance had already passed on 14 May|Geçmiş zaman yapısı uygun görünür ama 14 Mayıs, davetin ulaştığı tarihten sonradır.
+she had already received her first and only copy of that invitation on 15 May|İlk ve tek nüshanın üç gün sonra gelmesi davetin 12 Mayıs’ta ulaştığı bilgisiyle uyuşmaz.
+she was still waiting for the same invitation to arrive for the first time on 20 May|Davetin ulaştığı noktada aynı davetin ilk kez gelmesini hâlâ bekliyor olması çelişki yaratır.
+the concert scheduled for 25 May had taken place as planned on that date|25 Mayıs’taki gerçekleşmiş olayı 12 Mayıs’tan önce tamamlanmış gösteriyor.
+
+Tanımı uygulama|For the purposes of the survey, a home office was defined as a room used exclusively for paid work. Under this definition, ----.|Exclusively ve paid ayrı koşullar getiriyor. Seçeneklerde ikisini de denetle.^Ücretli iş için kullanılması tek başına yetmiyor. Odanın başka amaçlarla kullanılmaması da gerekiyor.
+a dining room used for paid work and family meals would not qualify|Ücretli iş koşulu sağlansa da ailece yemek yenmesi başka bir kullanımdır. Oda tanımın dışında kalır.
+a bedroom used for paid work in the evenings would qualify even if someone slept there|Aynı odada uyumak ek bir kullanım oluşturur. Akşamları ücretli iş yapılması yeterli değildir.
+a room used solely for unpaid voluntary work would qualify as a home office|Tek amaç koşulunu sağlar ama yapılan iş ücretsiz olduğundan ücretli iş koşulu karşılanmaz.
+a room reserved entirely for paid translation work would be excluded from the survey|Yalnızca ücretli çeviri yapılan oda her iki ölçütü sağlar. Çeviri için bir istisna verilmemiş.
+any room containing a computer would qualify regardless of how the room was used|Tanım donanımı değil kullanım amacını temel alır. Bilgisayar bulunması yeterli bir koşul değildir.
+
