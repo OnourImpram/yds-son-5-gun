@@ -27,3 +27,30 @@ const paths = {
 export function icon(name, size = 20) {
  return '<svg class="icon" aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">'+(paths[name] || paths.circle)+'</svg>';
 }
+
+// A small, decorative open notebook. All shapes are local so the first screen
+// and the offline screen render identically without fetching any artwork.
+export const studyMark = `<svg aria-hidden="true" focusable="false" class="study-mark" viewBox="0 0 280 280" fill="none">
+  <circle cx="141" cy="142" r="114" stroke="#bee4cd" stroke-opacity=".2"/>
+  <circle cx="141" cy="142" r="94" fill="#90d2b7" fill-opacity=".1"/>
+  <circle cx="141" cy="142" r="132" stroke="#bee4cd" stroke-opacity=".23" stroke-dasharray="2 8"/>
+  <path d="M62 48v22M51 59h22M215 210v20m-10-10h20" stroke="#eac383" stroke-width="2" stroke-linecap="round"/>
+  <path d="M201 31q1 12 13 13-12 1-13 13-1-12-13-13 12-1 13-13ZM27 178q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10Z" fill="#bfe6c7"/>
+  <g transform="rotate(-10 141 144)" stroke-linejoin="round">
+    <path d="M39 93Q91 87 141 109Q183 87 243 93V207Q195 200 141 218Q97 199 39 207Z" fill="#0e3034"/>
+    <path d="M39 89Q91 83 141 105Q183 83 243 89V201Q195 194 141 212Q97 193 39 201Z" fill="#359084" stroke="#5db29b" stroke-width="2"/>
+    <path d="M48 86Q96 75 141 101Q185 75 234 86V193Q183 184 141 205Q94 184 48 193Z" fill="#d8d8bf" stroke="#e7e5cd" stroke-width="3"/>
+    <path d="M52 79Q97 69 141 95V198Q95 177 52 186Z" fill="#f0eed7"/>
+    <path d="M230 79Q180 69 141 95V198Q184 177 230 186Z" fill="#fffaf0"/>
+    <path d="M65 100Q93 95 125 111M65 114Q93 109 125 125M65 128Q93 123 125 139M65 142Q93 137 125 153M65 156Q86 152 103 159M161 109Q189 94 219 99M161 123Q189 108 219 113M161 137Q189 122 219 127M161 151Q189 136 219 141" stroke="#a3b7a5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M66 114Q84 111 97 115" stroke="#ebbe77" stroke-width="7" stroke-linecap="round"/>
+    <path d="M118 191V225L125 219L132 228V196Z" fill="#e59e65"/>
+    <g transform="rotate(33 199 131)">
+      <path d="M192 57h14v111l-7 21-7-21Z" fill="#ebbf72"/>
+      <path d="M199 57h7v111h-7Z" fill="#b97943"/>
+      <path d="M192 70h14M192 165h14" stroke="#ffefc0" stroke-width="4"/>
+      <path d="M196 181h6l-3 8Z" fill="#29464c"/>
+      <path d="M192 57v-7a7 7 0 0 1 14 0v7Z" fill="#ecdfbf"/>
+    </g>
+  </g>
+</svg>`;
