@@ -20,6 +20,10 @@ Bu komut birim testlerini, statik derlemeyi ve ortaya çıkan paketin denetimini
 
 Önceki kitap `kitap.html` yolunda açılır. Özgün PDF yaklaşık 54,77 MiB olduğu için Cloudflare Pages’in 25 MiB tek dosya sınırını aşar. Derleme, bu dosyanın yoluna GitHub Pages’teki mevcut tam PDF’ye giden bir HTTP 302 yönlendirmesi ekler. Bu nedenle Cloudflare yayınında büyük PDF bağlantısı GitHub Pages’in erişilebilirliğine bağlıdır. [Özgün PDF](https://onourimpram.github.io/yds-son-5-gun/kitap/YDS_Son_5_Gun_Hazirlik_Kitabi.pdf)
 
+## Canlı tarayıcı kontrolü
+
+[Tarayıcı doğrulama iş akışı](../.github/workflows/browser-verify.yml), ana daldaki uygulama, içerik veya tarayıcı testi değişikliklerinde çalışır. Önce depodaki çevrimdışı paket kimliğinin yayında görünmesini bekler. Ardından temiz Chromium bağlamlarıyla [kullanıcı akışlarını](../scripts/browser-smoke.mjs) sınar. Gerçek hesap, parola veya özel kullanıcı verisi kullanmaz. Sonuç ve ekran görüntüleri GitHub Actions içinde 30 gün saklanır. İş akışı Actions ekranından elle de başlatılabilir. [Son doğrulama kaydı](dogrulama.md)
+
 ## Veritabanı ve tarayıcı bağlantısı
 
 Bu sürüm için ayrılmış Supabase projesinde hesap tabloları ve RPC işlevleri kurulmuştur. Yeni ve boş bir projeye kurulum yapılacaksa yetkili operatör önce temel şemayı, sonra profil ve ilerlemeyi aynı işlemde kaydeden işlevi uygular. Bu SQL dosyaları ilk kurulum içindir. [Temel hesap şeması](../backend/yds_accounts_v1.sql) · [Birlikte kaydetme işlevi](../backend/yds_save_pair_v1.sql)

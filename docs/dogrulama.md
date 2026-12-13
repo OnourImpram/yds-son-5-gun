@@ -37,6 +37,24 @@ Aşağıdaki koşularda bütün yanıtlar doğru verildi. Yalnızca planın üre
 
 Bu sayılar seçim kurallarına ilişkin teknik örneklerdir. Bir kişinin gerçekleştireceği çalışma miktarını, öğrenme kazanımını veya resmî sınav puanını tahmin etmez. Daha fazla serbest oturum açılması yeni soru havuzunu daha erken tüketebilir. [Programın kuralları](ogrenme-programi.md) · [İçerik incelemesi](content-review-v6.md)
 
+## Canlı Chromium doğrulaması
+
+[Yayımlanmış uygulamaya karşı çalışan test](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49058331020/job/150903728510) **9 senaryonun 9'unu geçti**. Tarayıcıda açılan paketin sürümü, depodaki `d2a9c1b16f39ec7da961f307` kimliğiyle eşleşti. JavaScript sayfa hatası veya beklenmeyen yerel iletişim kutusu görülmedi. [Makine tarafından okunabilir kayıt](browser-verification-v6.json)
+
+| Senaryo | Canlı sitede gözlenen sonuç |
+| --- | --- |
+| İlk açılış | 1.440 piksel masaüstünde 717 soru, dört deneme ve 176 kart gösterildi. |
+| Tarama ve devam | On dakikalık ayarda dört soru açıldı. Duraklatma ve yenileme sonrasında kontrol edilmiş cevap ile henüz kontrol edilmemiş seçim korundu. Bitirildiğinde iki cevap kaydedildi, iki soru atlanmış kaldı. |
+| JSON yedek | Dosya indirildi. Geçersiz sürüm reddedildi. Geçerli dosya onaydan önce uygulanmadı; geri yüklenen hedef ve iki yanıt yenilemeden sonra korundu. |
+| D formu | D01–D80 sırası, 180 dakikalık son süre ve ipucunun bulunmaması doğrulandı. Seksen boş toplam paydaya girdi; tek başına beceri hatası oluşturmadı. Açılmamış bir sorunun çözümü incelendiğinde görülme kaydı değişti. |
+| Ders ve kelime | On ders, yeni bağlama aktarma örneği, ders notu, kelime değerlendirmesi ve on becerinin raporu çalıştı. |
+| Mobil görünüm | 390 piksel genişlikte başlangıç, soru, geri bildirim, sonuç, plan ve günlük özet ekranlarında yatay taşma görülmedi. Dokunma ile yanıt seçildi. Masaüstü ve mobil ekran görüntüleri ayrıca incelendi. |
+| Çevrimdışı paket | 21 genel dosya, doğru sürüm kimliği ve uygulama kapsamıyla doğrulandı. |
+| Bağlantısız yenileme | Ağ kapalıyken hem `/yds90/` hem `/yds90/index.html` hizmet çalışanından açıldı. İki cevap ile 80 boş teslimden oluşan 82 geçmiş kaydı, ders notu ve kelime tekrarı korundu. |
+| Otomatik teslim | Ayrı tarayıcı bağlamında saat ilerletildi. Deneme 179. dakikada açıktı; 180 dakika geçince bir seçim ve 79 boşla kendiliğinden tamamlandı. |
+
+Süre testi üç saat gerçek zaman bekleyerek yapılmadı. Mobil kontrol fiziksel telefonda değil, Chromium'un dokunmatik mobil görünümünde yapıldı. Canlı testlerin tamamı geçici misafir bağlamlarındaydı; gerçek hesaplara giriş yapılmadı. E-posta teslimi ve özel bulut kaydına ilişkin açık adımlar aşağıda ayrıca belirtilmiştir.
+
 ## Kişisel kayıt ve hesap sınırları
 
 Hesap API'si testleri, yanıtı kaybolmuş bir kaydı yalnızca aynı hesapta, aynı içerikle ve tam sonraki revizyonda bulunduğunda başarılı kabul eder. Başka bir güncelleme aynı kabulü alamaz. Arayüz testleri gecikmiş isteklerin yeni hesaba taşınmadığını, ardışık kayıtların revizyon sırasını koruduğunu ve hesabın özel verisinin misafir kaydına yazılmadığını denetler.

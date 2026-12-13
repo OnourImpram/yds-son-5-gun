@@ -34,6 +34,10 @@ Destekleyen tarayıcılarda siteyi uygulama olarak ekleyebilirsin. **Profil ve a
 
 Doğrulanmış üyeyle giriş, buluta kayıt ve yönetici erişimi önceki sürümde sınandı. Yeni kayıt ve parola yenileme e-postaları için özel SMTP ile üretim dönüş adreslerinin yapılandırılması bekleniyor. E-posta teslimi ve hesap sahibinin ilk doğrulanmış girişi henüz doğrulanmadı. [Yayınlama ve hesap kurulumu](docs/yayinlama.md) · [Doğrulama kapsamı](docs/dogrulama.md)
 
+## Doğrulama
+
+48 otomatik test ve canlı sitede dokuz Chromium senaryosu geçti. Soru oturumu, yedek aktarımı, dört deneme, mobil görünüm ve çevrimdışı yenileme kontrollerinin kapsamı [doğrulama kaydında](docs/dogrulama.md) açıklanır. Uygulama veya içerik değiştiğinde GitHub Actions, beklenen paket yayına geldikten sonra canlı misafir akışlarını yeniden sınar. Hesap e-postalarının üretim kurulumu bu kontrollerden ayrı olarak tamamlanmayı bekler.
+
 ## Beş günlük çalışma kitabı
 
 Önceki **YDS Son 5 Gün** kitabı ayrı bir çalışma alanı olarak korunur. Etkileşimli kitapta beş günlük dersler, ses kayıtları ve sınav provası bulunur. [Etkileşimli kitap](https://onourimpram.github.io/yds-son-5-gun/kitap.html) · [347 sayfalık PDF](kitap/YDS_Son_5_Gun_Hazirlik_Kitabi.pdf)

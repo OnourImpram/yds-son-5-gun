@@ -1,0 +1,137 @@
+{
+  "verifiedAt": "2026-12-13T02:50:19.3722831Z",
+  "sourceCommit": "3e682b93dcf6ff9cddf3be4c98d2a17b832defcc",
+  "run": "https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49058331020",
+  "job": "https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49058331020/job/150903728510",
+  "ok": true,
+  "steps": 9,
+  "errors": 0,
+  "revision": "d2a9c1b16f39ec7da961f307",
+  "personalAccountsUsed": false,
+  "errorScope": [
+    "pageerror",
+    "unexpected-native-dialog"
+  ],
+  "checks": [
+    {
+      "name": "fresh-desktop",
+      "ok": true,
+      "detail": {
+        "revision": "d2a9c1b16f39ec7da961f307",
+        "questions": 717,
+        "forms": 4,
+        "cards": 176,
+        "width": 1440
+      },
+      "ms": 582
+    },
+    {
+      "name": "diagnostic-pause-and-reload",
+      "ok": true,
+      "detail": {
+        "minutes": 10,
+        "questions": 4,
+        "pausedReload": true,
+        "checked": 1,
+        "previouslyUnchecked": 1,
+        "skips": 2
+      },
+      "ms": 475
+    },
+    {
+      "name": "download-and-restore-guest-backup",
+      "ok": true,
+      "detail": {
+        "download": true,
+        "rejectedInvalidVersion": true,
+        "confirmRequired": true,
+        "persistedAfterReload": true,
+        "retainedAttempts": 2
+      },
+      "ms": 367
+    },
+    {
+      "name": "mock-D-timing-and-blank-disclosure",
+      "ok": true,
+      "detail": {
+        "form": "D",
+        "questions": 80,
+        "deadlineMinutes": 180,
+        "clockAdvanced": true,
+        "deadlineSurvivedReload": true,
+        "hints": 0,
+        "denominator": 80,
+        "blanks": 80,
+        "skillMisses": 0,
+        "seenAfterOpeningOneUnvisitedSolution": 2
+      },
+      "ms": 2100
+    },
+    {
+      "name": "lessons-cards-and-progress",
+      "ok": true,
+      "detail": {
+        "lessonCount": 10,
+        "transfer": true,
+        "reflection": true,
+        "gradedCards": 1,
+        "skills": 10
+      },
+      "ms": 445
+    },
+    {
+      "name": "mobile-390-onboarding-and-touch",
+      "ok": true,
+      "detail": {
+        "width": 390,
+        "overflowPx": 0,
+        "answerTargetHeight": 100,
+        "screens": [
+          "onboarding",
+          "question",
+          "feedback",
+          "result",
+          "plan",
+          "dashboard"
+        ]
+      },
+      "ms": 697
+    },
+    {
+      "name": "verified-public-bundle",
+      "ok": true,
+      "detail": {
+        "ready": true,
+        "revision": "d2a9c1b16f39ec7da961f307",
+        "publicAssets": 21
+      },
+      "ms": 52
+    },
+    {
+      "name": "offline-directory-and-index-reloads",
+      "ok": true,
+      "detail": {
+        "paths": [
+          "directory",
+          "index.html"
+        ],
+        "fromServiceWorker": true,
+        "preservedAttempts": 82,
+        "online": false
+      },
+      "ms": 346
+    },
+    {
+      "name": "isolated-180-minute-auto-submit",
+      "ok": true,
+      "detail": {
+        "simulatedClock": true,
+        "openAtMinute179": true,
+        "automaticSubmission": true,
+        "selected": 1,
+        "blanks": 79
+      },
+      "ms": 409
+    }
+  ]
+}
