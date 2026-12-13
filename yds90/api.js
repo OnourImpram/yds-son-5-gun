@@ -70,21 +70,65 @@ function validDocument(data,revision) {
   return Number.isSafeInteger(revision) && revision >= 0 && data !== null && typeof data === 'object' && !Array.isArray(data);
 }
 
-function save(kind,data,revision) {
-  if (!validDocument(data,revision)) return Promise.reject(new AccountError('VALIDATION'));
-  return rpc('yds_save_v1',{p_kind:kind,p_data:data,p_revision:revision});
+function wireDocument(data,revision) {
+  if (!validDocument(data,revision)) throw new AccountError('VALIDATION');
+  try {
+    const snapshot = JSON.parse(JSON.stringify(data));
+    if (!validDocument(snapshot,revision)) throw new Error();
+    return snapshot;
+  } catch { throw new AccountError('VALIDATION'); }
+}
+
+function equalJSON(a,b) {
+  if (a === b) return true;
+  if (!a || !b || typeof a !== 'object' || typeof b !== 'object' || Array.isArray(a) !== Array.isArray(b)) return false;
+  const keys = Object.keys(a);
+  return keys.length === Object.keys(b).length && keys.every(key => Object.hasOwn(b,key) && equalJSON(a[key],b[key]));
+}
+
+async function recoverAcknowledgment(error, expectedId, load, matches) {
+  if (!['UNAVAILABLE','CONFLICT'].includes(error.code)) throw error;
+  try {
+    const snapshot = await load(expectedId);
+    if (matches(snapshot)) return snapshot;
+  } catch (readError) {
+    if (readError.code === 'AUTH_REQUIRED') throw readError;
+  }
+  throw error;
+}
+
+async function save(kind,data,revision) {
+  const snapshot = wireDocument(data,revision), expectedId = boundUser();
+  try { return await rpc('yds_save_v1',{p_kind:kind,p_data:snapshot,p_revision:revision},expectedId); }
+  catch (error) {
+    // A response can disappear after the database has committed. Confirm the
+    // exact next revision and payload rather than retrying a write or treating
+    // a different user's/concurrent update as our successful save.
+    return recoverAcknowledgment(error,expectedId,
+      id => rpc('yds_load_v1',{p_kind:kind},id),
+      saved => saved?.revision === revision + 1 && equalJSON(saved.data,snapshot));
+  }
 }
 export const saveProfile = (data,expectedRevision) => save('profile',data,expectedRevision);
 export const saveProgress = (data,expectedRevision) => save('progress',data,expectedRevision);
 
 export async function saveAccount(profile,progress,profileRevision,progressRevision) {
-  if (!validDocument(profile,profileRevision) || !validDocument(progress,progressRevision)) {
-    throw new AccountError('VALIDATION');
+  const p = wireDocument(profile,profileRevision), s = wireDocument(progress,progressRevision), expectedId = boundUser();
+  try {
+    return await rpc('yds_save_pair_v1',{
+      p_profile:p, p_progress:s,
+      p_profile_revision:profileRevision, p_progress_revision:progressRevision
+    },expectedId);
+  } catch (error) {
+    return recoverAcknowledgment(error,expectedId,async id => {
+      const [profile,progress] = await Promise.all([
+        rpc('yds_load_v1',{p_kind:'profile'},id),rpc('yds_load_v1',{p_kind:'progress'},id)
+      ]);
+      return {profile,progress};
+    },saved => saved?.profile?.revision === profileRevision + 1
+      && saved?.progress?.revision === progressRevision + 1
+      && equalJSON(saved.profile.data,p) && equalJSON(saved.progress.data,s));
   }
-  return rpc('yds_save_pair_v1',{
-    p_profile:profile, p_progress:progress,
-    p_profile_revision:profileRevision, p_progress_revision:progressRevision
-  });
 }
 
 export async function adminList() {
