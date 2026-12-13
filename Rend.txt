@@ -221,3 +221,59 @@ Visitors are free to use a flash when photographing items in the permanent colle
 Visitors may photograph items in temporary exhibitions but never those on permanent display.|Sürekli sergilenen öğelere mutlak yasak getirir ve başka bir sergi için izin ekler.
 Photography without a flash is permitted throughout the building, including areas closed to visitors.|Belirli koleksiyona verilen izni bütün binaya yayar.
 Visitors have to obtain written approval before photographing objects in the permanent collection without a flash.|Flaşsız çekim için metinde bulunmayan yazılı izin koşulu ekler.
+
+Çıkarımın sınırı|The findings do not necessarily imply that students who read faster understand more of what they read.|Not necessarily hangi çıkarıma sınır koyuyor?^Bulgular, hızlı okuyanların daha iyi anladığı sonucunu zorunlu kılmıyor. Bu ilişkinin olmadığını da kanıtlamıyor.
+These findings need not mean that quicker readers comprehend the text better.|Olasılığı açık bırakır ve zorunlu çıkarımı reddeder.
+The findings suggest that students with a good grasp of a text always read it more quickly.|Yönü ters çevirir ve her zaman geçerli bir kural kurar.
+The findings rule out any link between a student's reading speed and comprehension.|Bir sonucu zorunlu görmemeyi ilişkiyi kesinlikle dışlamakla karıştırır.
+According to these results, the slower students read a passage, the better they grasp it.|Metnin desteklemediği ters yönlü bir ilişki öne sürer.
+For students to understand a passage fully, these findings show they must first learn to read faster.|Hızı tam anlamanın ön koşulu sayar.
+
+Gelecekte zaman sınırı|By the time the new terminal opens, the airport will have completed work on both access roads.|By the time ile çizilen sınırdan önce hangi iş bitecek?^Terminalin açılışı son sınırdır. O sırada iki bağlantı yolunun da işi bitmiş olacaktır.
+Work on the two access roads will be finished by the opening of the new terminal.|İki yolu da kapsar ve açılışa kadar tamamlanma anlamını korur.
+The airport will begin work on both access roads as soon as the new terminal opens.|Açılışa kadar bitmesi gereken çalışmayı açılışta başlatır.
+The new terminal will have opened before work on either of its two access roads is completed.|İki yolun bitişini de terminalin açılışından sonraya taşır.
+Only one of the two roads leading to the new terminal is due to be ready on opening day.|Her iki yol yerine yalnız birini hazır kabul eder.
+Work on the two access roads and construction of the new terminal must end on the same day.|Aynı gün bitirme zorunluluğu ekler. Yollar daha erken de bitebilir.
+
+İstisna ve beklenti|Barring any further objections from residents, the council expects to approve the plans next week.|Barring yapısını unless ile kurarken olayın kesinlik derecesini izle.^Yeni bir itiraz gelmemesi koşulunda belediye meclisi gelecek hafta onay vermeyi bekliyor. Henüz karar alınmadı.
+Unless residents object again, the council expects to endorse the plans next week.|Koşul, karar mercii, beklenti ve zaman korunur.
+Even if local residents raise fresh objections, the council will approve the plans next week.|İtirazları etkisiz sayarak koşulu ve belirsizliği kaldırır.
+The council hopes residents will approve its plans next week and withdraw all their earlier objections.|Onay verecek tarafı değiştirir ve eski itirazların çekilmesini ister.
+The council has resolved to postpone its decision until all residents agree to the plans.|Yeni itiraz gelmemesini tam uzlaşı koşuluna dönüştürür ve erteleme ekler.
+Residents are expected to challenge the plans once more when the council meets next week.|Meclisin onay beklentisini yeni bir itiraz beklentisiyle değiştirir.
+
+Amaç ve sonuç|The committee released the figures early in an effort to prevent unfounded rumours from spreading.|In an effort to eylemin sonucunu mu, amacını mı bildiriyor?^Komite dayanaksız söylentilerin yayılmasını engellemek için verileri erken açıkladı. Ne kadar başarılı olduğu bilinmiyor.
+Hoping to stop baseless rumours from circulating, the committee made the figures public ahead of schedule.|Erken açıklama eylemini ve bunu yönlendiren amacı korur.
+By publishing the figures early, the committee succeeded in putting an end to every rumour under discussion.|Çabadan kesin başarı çıkarır ve bütün söylentileri kapsar.
+The committee delayed the release of the figures until the rumours circulating about them had died down.|Erken açıklamayı, söylentilerin dinmesini bekleyen bir ertelemeye çevirir.
+In order to establish whether the rumours had any foundation, the committee asked for the figures in advance.|Yayımlamayı talep etmeyle değiştirir ve amaç olarak doğrulama sunar.
+The figures were made public earlier than expected because the committee feared that they might be inaccurate.|Komitenin kaygısını verilerin doğruluğuna bağlar.
+
+Ettirgen yapı|The publisher had the illustrations redrawn by a local artist after the author objected to the originals.|İşi yaptıran, resmi çizen ve ilk hâline itiraz eden kim?^Yazar ilk resimlere itiraz eder. Bunun ardından yayıncı yerel bir sanatçıya resimleri yeniden çizdirir.
+When the author objected to the artwork, the publisher got a local artist to redo it.|Üç tarafın rollerini ve eylem sırasını korur.
+After the publisher objected to the drawings, the author hired a local artist to replace them.|İtiraz edenle yeni işi sipariş edenin rollerini değiştirir.
+The author rejected the second set of illustrations the publisher had commissioned from a local artist.|İtirazın ilk çizimlere değil, ikinci çizimlere yöneldiğini söyler.
+A local artist asked the publisher to revise the illustrations before showing them to the writer.|Çizimi yapacak kişiyle siparişi verecek kişiyi tersine çevirir.
+The publisher asked the writer to redraw the illustrations that a local artist had complained about.|Yeniden çizme görevini yazara, itirazı sanatçıya yükler.
+
++İstisnadan bütüne|Of the four proposals considered by the panel, only the one submitted last made no provision for staff training.|Önce eğitim içermeyenleri say, sonra kalan tekliflerin hangi özelliği taşıdığını bul.^Dört teklif içinde son sunulan tek istisnadır. Diğer üçünde personel eğitimine yer verilmiştir.
+Of the four plans the panel considered, all but the last submitted provided for staff training.|All but the last ifadesi aynı üç teklifi eğitim içeren gruba alır.
+The panel considered four proposals, but staff training featured only in the last one to be submitted.|Eğitim içermeyen son teklifi eğitim içeren tek teklif yapar.
+The last of the proposals submitted to the panel was the only one to specify how much staff training would cost.|Eğitimin bulunmasıyla maliyetinin belirtilmesi farklı ölçütlerdir.
+Of the four proposals that reached the panel, none made any allowance for staff training at all.|Tek istisnayı dört teklife yayar.
+The panel rejected the last of the four submissions because it included no plan for further staff training.|Panelin aldığı karara ve gerekçesine ilişkin bilgi ekler.
+
+Henüz gerçekleşmeyen eylem|Despite repeated requests from readers, the newspaper has yet to restore its weekly science column.|Has yet to ifadesini zaman ve olumsuzluk bakımından çöz.^Okurların defalarca istemesine rağmen haftalık bilim köşesi hâlâ geri gelmedi. Geleceğe ilişkin bir karar belirtilmiyor.
+The paper has still not reinstated its weekly science column in spite of readers’ repeated appeals.|Tekrarlanan talebi ve bugün de süren yokluğu verir.
+The newspaper has finally brought back its weekly science column in response to pressure from its readers.|Köşenin geri gelmiş olduğunu söyler.
+After several appeals from readers, the newspaper has decided against ever publishing a science column again.|Henüz gerçekleşmemiş bir eylemden kalıcı ret kararı çıkarır.
+Readers have repeatedly urged the newspaper to replace the science column it currently runs every week.|Köşeyi hâlen yayımlanıyor sayar ve okurların isteğini değiştirir.
+The newspaper intends to resume its science column next week even though very few readers have asked for it.|Gelecek haftaya ilişkin bir yayın kararı ekler.
+
++Birlikte değişim|The more closely the two manuscripts were examined, the less convincing the claim that they had been copied by the same person became.|İnceleme derinleştikçe hangi sav inandırıcılığını yitiriyor?^İki metni aynı kişinin kopyaladığı savı ayrıntılı incelemeyle zayıflıyor. Ortak yazarlık ya da kesin bir çürütme söz konusu değil.
+The closer the inspection of the two texts, the less credible the theory of a common copyist became.|İncelemenin yoğunlaşmasıyla aynı kopyacı savının zayıflamasını eşleştirir.
+A more thorough study of the manuscripts made it increasingly likely that one person had copied them both.|İnandırıcılıktaki değişimin yönünü tersine çevirir.
+It was only when the two manuscripts were inspected side by side that scholars proved they had different authors.|Kopyacıyı yazarla karıştırır ve kesin ispat iddiası ekler.
+The less plausible the idea of a common copyist became, the less attention scholars paid to the manuscripts.|Daha dikkatli inceleme yerine giderek azalan ilgiden söz eder.
+The claim that one copyist produced both manuscripts was accepted without question after a detailed examination.|İncelemenin sonucuna tartışmasız kabul anlamı verir.
