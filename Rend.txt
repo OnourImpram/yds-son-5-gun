@@ -109,3 +109,115 @@ They’ve guaranteed that it will reach this address by Wednesday morning.|Tesli
 That means the carrier has exactly two days to deliver it once it leaves the warehouse.|İki günlük süreyi tedarikçinin sevkinden taşıyıcının teslimine kaydırır.
 The part has already been delivered to the workshop next door.|Teslim gerçekleşmişse yolda geçecek süreye göre plan yapma ihtiyacı kalmaz.
 The supplier said we would have to collect it ourselves in person.|Ürünü alıcı alacaksa taşıyıcının yolculuk süresi belirleyici olmaz.
+
++Gerekli koşulun yönü|Only after the final passenger had left did the crew begin to inspect the cabin.|Devrik söz dizimini düz sıraya getir. Hangi olayın bitmesi beklenmiş?^Only after, son yolcunun çıkışını denetime başlamanın önüne koyar. İki olay arasında ne kadar süre geçtiğini bildirmez.
+The crew did not start checking the cabin until the last passenger had gone.|Denetim son yolcu ayrılana dek başlamaz. Başlangıç sırası korunur.
+The crew had finished checking the cabin by the time the last passenger got off.|Son yolcu ayrıldığında denetimin çoktan bittiğini söyler.
+The final passenger had to wait for the crew to inspect the cabin before leaving.|Denetimi yolcunun çıkışı için önkoşul hâline getirir.
+As the last passenger was leaving, the crew were already carrying out the inspection.|Yolcu hâlâ çıkarken denetimi sürüyor gösterir.
+The crew checked the cabin again after all but one of the passengers had left.|Bir yolcuyu içeride bırakır ve önceki bir denetim ekler.
+
+-Olasılık ve olumsuzluk|The playwright may not have seen the review before she rewrote the ending.|May not have ile geçmişte gerçekleşmemiş olabilecek eylemi bul.^Belirsizlik, eleştirinin yeniden yazımdan önce okunup okunmadığına ilişkindir. Eleştirinin değişiklikte etkili olması ayrıca iddia edilmez.
+It is possible that the playwright revised the ending without having seen the review.|Eleştiriyi görmeden sonu değiştirmiş olma olasılığını korur.
+The playwright could not have seen the review until after she had revised the ending.|Görmemiş olma olasılığını daha önce görmenin imkânsızlığına yükseltir.
+The playwright probably rewrote the ending because of what the reviewer had said.|Eleştirinin okunduğunu ve değişikliği doğurduğunu varsayar.
+The reviewer may not have noticed that the playwright had altered the ending.|Belirsizliği yazardan eleştirmene ve farklı bir eyleme taşır.
+The playwright decided not to read any reviews until she had rewritten the ending.|Bilinçli bir karar ekler ve belirli bir eleştiriden tüm eleştirilere geçer.
+
++Azami miktar|Participants are entitled to claim no more than half the cost of their accommodation, regardless of how long they stay.|No more than ifadesinin bir üst sınır mı, garanti edilmiş miktar mı verdiğini belirle.^Geri istenebilecek tutar konaklama bedelinin en çok yarısıdır. Kalış süresi bu oranı değiştirmez.
+For any length of stay, participants may claim up to half their lodging costs.|Konaklama gideri, talep hakkı, üst sınır ve süreden bağımsızlık korunur.
+Participants will receive half the cost of their accommodation if they stay for the entire event.|Üst sınırı kesin ödemeye çevirir ve etkinlik boyunca kalma şartı ekler.
+The longer participants stay, the less likely they are to recover half of what they spend on accommodation.|Kalış süresini geri ödeme olasılığıyla ilişkilendirir. Böyle bir eğilim verilmemiş.
+At least half of all travel and accommodation expenses can be claimed by every participant.|Üst sınırı alt sınıra dönüştürür ve yol masrafını ekler.
+Participants may claim the full cost of accommodation for up to half the nights of their stay.|Tutar sınırını gece sayısı sınırıyla değiştirir. Gecelik fiyatlar aynı olmak zorunda değildir.
+
+Ödünleme ve sonuç|Much as the editors admired the originality of the essay, they declined to publish it on account of its excessive length.|Beğenilen özelliği, kararı ve kararın gerekçesini ayrı ayrı işaretle.^Much as ile övgü teslim edilir. Ret kararı ve uzunluk gerekçesi bu övgüye rağmen geçerlidir.
+Although the editors greatly appreciated how original the essay was, they rejected it because it was too long.|Özgünlüğe duyulan takdir ile uzunluk nedeniyle verilen ret kararını birlikte korur.
+The editors were willing to publish the unusually long essay precisely because it was so original.|Ret kararını kabul kararına çevirir.
+The editors asked for a shorter version before they could decide whether the essay was original.|Özgünlük değerlendirmesini henüz yapılmamış sayar ve kısaltma talebi ekler.
+What the editors disliked most about the long essay was its lack of original ideas.|Özgünlüğü takdir etmek yerine fikirlerin özgün olmadığını söyler.
+The editors considered the essay original enough to publish, provided its length remained unchanged.|Uzunluğu ret gerekçesi olmaktan çıkarıp koruma koşulu yapar.
+
++Beklentiden sapma|The restoration turned out to be less costly than had been feared, though it still exceeded the original budget.|İki karşılaştırma noktasını maliyetin iki yanına yerleştir.^Gerçek gider ilk bütçenin üzerindedir. Korkulan tutar ise gerçekleşen giderden daha yüksektir.
+The work cost more than was originally budgeted for, but not as much as people had worried it might.|Bütçe aşımını ve korkulanın altında kalan maliyeti birlikte aktarır.
+The work cost less than the original budget allowed, despite fears that it would go over budget.|Gerçek gideri yanlışlıkla ilk bütçenin altına indirir.
+The original budget was increased as soon as the cost proved higher than anyone had feared.|Korkulan tutarın aşıldığını söyler ve bir bütçe artışı ekler.
+The final bill was just as high as had been feared, even though the budget had been cut.|Korkulan tutar ile gerçekleşen tutarı eşitler. Bütçe kesintisi de verilmemiş.
+The restoration would have cost less had the planners stuck to their original estimate.|İki gerçek karşılaştırma yerine planlayıcıların davranışına bağlı varsayımsal bir neden kurar.
+
+Süreklilik ve sonlanma|It was not until local shops began selling the tickets that the theatre stopped taking bookings by post.|Not until kalıbını çözerken hangi hizmetin başladığını ve hangisinin sona erdiğini ayır.^Biletlerin dükkânlarda satılmaya başlamasına kadar posta yoluyla rezervasyon kabulü sürmüştür.
+The theatre continued to accept postal bookings until tickets went on sale in local shops.|Postayla rezervasyonun sürdüğü dönemi ve bu dönemi bitiren zaman sınırını verir.
+The theatre began accepting bookings by post when local shops stopped selling tickets.|Başlayan ve sona eren iki uygulamayı tersine çevirir.
+Tickets became available in local shops long after the theatre had ended postal bookings.|Posta hizmetinin çok daha önce bittiğini ileri sürer.
+Local shops started selling tickets by post as soon as the theatre agreed to handle bookings.|Posta hizmetini tiyatrodan dükkânlara taşır ve yeni bir anlaşma ekler.
+The theatre took no bookings of any kind until tickets could be bought in local shops.|Daha önce devam eden posta hizmetini reddeder ve kapsamı bütün rezervasyonlara genişletir.
+
++Bildirim ve fail|The missing pages are believed to have been removed before the diary was acquired by the museum.|Edilgen bildirimde kimin eylemi yaptığı ile olayların sırasını ayrı değerlendir.^Sayfaların alınması müzenin günlüğü edinmesinden önceye yerleştiriliyor. Sayfaları çıkaran kişi belirtilmiyor.
+The pages are thought to have been taken out before the museum obtained the diary.|Düşünce aktarımı, belirtilmeyen fail ve müzeye geçişten önceki zaman korunur.
+The museum is known to have removed several pages when it acquired the diary.|Belirsiz faili müze yapar. Ayrıca inancı bilgiye çevirir ve zamanı değiştirir.
+The museum suspected that the missing pages had been returned before it bought the diary.|Sayfaların çıkarılması yerine geri konulması anlatılır.
+It is generally agreed that the diary was complete when it entered the museum’s collection.|Günlük müzeye geçtiğinde sayfaların yerinde olduğu iddia edilir.
+The owner admitted removing the pages before offering the diary to the museum.|Kimliği belirsiz fail yerine önceki sahibin itirafını ekler.
+
+-İstek ve gerçekleşme|Rather than cancel the walk altogether, the guide suggested shortening the route.|Hangi seçeneğin önerildiğini ve bir kararın uygulanıp uygulanmadığını ayır.^Suggest öneri sunar. Grubun bu öneriyi kabul ettiğini ya da yürüyüşü tamamladığını söylemez.
+The guide proposed a shorter route as an alternative to calling off the walk entirely.|Yürüyüşü tümüyle iptal etmek yerine kısa güzergâh önerildiğini bildirir.
+The guide called off the walk because no shorter route could be found.|İptalin gerçekleştiğini ve kısa güzergâh bulunmadığını ekler.
+The group completed a shorter walk after rejecting the guide’s suggestion to cancel it.|İptali önerenin rehber olduğunu söyler ve grubun sonunda ne yaptığını ekler.
+The guide refused to shorten the route even though the group wanted to cancel the walk.|Kısaltma önerisini reddedişe dönüştürür. Gruba dayanağı olmayan bir tercih yükler.
+The guide recommended postponing the walk until the entire route was open.|Kısaltma yerine ileri bir tarihe erteleme önerir.
+
++Kapsam ve istisna|With the exception of two letters addressed to her brother, all the correspondence in the volume was written after the novelist moved abroad.|İstisna sayısının bütün mektupları mı, belirli bir tarihin dışında kalanları mı saydığını belirle.^Taşınma sonrasına ait olmayan iki mektubun ikisi de kardeşe yazılmıştır. Sonraki mektupların alıcıları belirtilmez.
+All but two items in the volume were written after the move abroad. Both exceptions were letters to her brother.|İki istisnanın sayısını, alıcısını ve zaman sınırını korur.
+The novelist wrote just two letters to her brother after moving abroad, both of which appear in the volume.|İki mektubu taşınmadan sonraya alır. Kitabın diğer yazışmalarına ilişkin bilgiyi kaybeder.
+Apart from two letters, all the items in the volume were sent to the novelist’s brother from abroad.|İstisnayı yazım tarihinden alıcıya taşır ve gönderim yeri ekler.
+The collection contains every letter the novelist wrote abroad except two she sent to her brother.|İki mektubu kitabın dışına çıkarır. Ayrıca bütün yazışmaların derlendiğini ileri sürer.
+The novelist’s brother wrote the only two letters in the collection that predate her move abroad.|Kardeşi mektupların alıcısı yerine yazarı yapar.
+
+Olası neden ve sınırlama|A shortage of skilled staff may partly account for the drop in output, but the manager has ruled out a lack of orders.|İki nedenin aynı kesinlik düzeyiyle ele alınıp alınmadığına bak.^Nitelikli çalışan eksikliği olası ve kısmi bir etkendir. Yönetici sipariş yetersizliğini olasılıklar arasından çıkarmıştır.
+A lack of skilled workers might partly explain lower output. The manager discounts a shortage of orders.|İşgücü eksikliğini muhtemel nedenlerden biri, sipariş yetersizliğini ise yöneticinin reddettiği açıklama olarak verir.
+The manager believes that the fall in production was entirely due to a shortage of qualified workers and too few orders.|Kısmi ihtimali tüm nedenlere ilişkin kesin bir yargıya çevirir. Reddedilen nedeni geri getirir.
+The manager has denied that either staff shortages or a decline in orders could have affected production.|Yalnız siparişlere ilişkin reddi çalışan sayısına da yayar.
+Fewer orders may explain some of the decline in output, but the manager sees no shortage of skilled workers.|İki açıklamaya verilen rolleri değiştirir.
+A shortage of skilled staff led the manager to turn down orders, which in turn reduced output.|Siparişlerin geri çevrildiği yeni bir nedensellik zinciri kurar.
+
++Geçmişe yönelik eleştiri|The organisers need not have hired a second hall, as the audience would have fitted comfortably into the first.|Need not have done kalıbının geçmişteki eylem hakkında neyi varsaydığını belirle.^İkinci salon kiralanmıştır. İlk salonun yeterli olacağı sonradan değerlendirildiği için bu işlem gereksiz bulunur.
+The organisers needlessly hired an extra hall. The first could easily seat the whole audience.|Kiralamanın gerçekleştiğini ve ilk salonun yeterli oluşu nedeniyle gereksiz bulunduğunu aktarır.
+The organisers avoided renting a second hall once they realised the audience would fit into the first.|Gereksiz bulunduğu hâlde yapılmış işlemi hiç yapılmamış sayar.
+The organisers should have hired a second hall because the first was uncomfortably crowded.|Salonun yeterliliğini ve kiralama değerlendirmesini tersine çevirir.
+The organisers could not rent the other hall, so the whole audience had to squeeze into the first.|İmkânsızlık ve sıkışıklık ekler. İlk salonun rahatça yeteceği bilgisine aykırıdır.
+The organisers would have saved space by moving everyone from the first hall to the second.|Eleştirinin gerekçesini ilk salondaki yeterli kapasiteden başka bir salona taşınmaya kaydırır.
+
+Nicelik ve karşılaştırma|The southern branch handles twice as many enquiries as the northern one with only half as many staff.|Çalışan sayısı ile başvuru sayısı için iki karşılaştırmayı ayrı kur.^Özne güneydir. Kuzeye göre başvurular iki kat, çalışan sayısı yarıdır. Bakış açısı kuzeye geçince iki oran da ters çevrilir.
+The northern branch has twice the workforce of the southern branch but deals with only half the number of enquiries.|Kuzeyi özne yaparken çalışan sayısını iki katına, başvuruyu yarıya çevirir.
+The northern branch employs half as many people as the southern one and receives twice as many enquiries.|Güneyin iki özelliğini kuzeye verir.
+Both branches have the same number of staff, but the southern branch receives twice as many enquiries.|Başvuru farkını korurken personel farkını kaldırır.
+The southern branch has twice as many employees as the northern one, yet handles only half as many enquiries per employee.|Güneyde daha çok personel olduğunu söyler. Ayrıca toplam başvuruyu kişi başına başvuruyla değiştirir.
+Although the southern branch employs only half as many people, it handles just as many enquiries as the northern branch.|Personel oranı doğru kalır. Başvuru sayıları yanlışlıkla eşitlenir.
+
++Gerçekleşmemiş koşul|Had the harbour remained closed for another day, the cargo would have missed its onward connection.|Had ile başlayan koşulu if biçimine getir. Ek bir günün gerçekte yaşanıp yaşanmadığını düşün.^Kapanmanın bir gün daha sürmesi varsayılıyor. Bu varsayım altında yükün sonraki taşıma bağlantısı kaçırılacaktı.
+The shipment would have failed to make its next connection if the port had stayed shut for one more day.|Bir günlük varsayımsal uzatma ile sonraki bağlantının kaçırılması arasındaki koşulu korur.
+The port remained shut an extra day, causing the shipment to miss its next connection.|Varsayımsal koşulu ve sonucu gerçekten yaşanmış olaylar olarak verir.
+The shipment would have made its next connection only if the port had stayed closed for another day.|Aynı koşulu bağlantıyı kaçırmanın değil yakalamanın gereği yapar.
+If the cargo had arrived a day earlier, the harbour would not have had to close.|Limanın kapanmasını yükün varış zamanına bağlayan yeni bir neden ekler.
+The harbour had to reopen for a single day so that the shipment could be unloaded.|Kapanmanın uzaması yerine bir günlük açılışı ve boşaltma amacını anlatır.
+
+-Zaman ve alışkanlık|The curator used to give a talk at the start of every tour, but visitors now listen to a recording instead.|Used to ile belirtilen eski alışkanlığın bugünkü karşılığını bul.^Canlı konuşmanın yerini ziyaretçilerin dinlediği kayıt almıştır. Kaydı kimin yaptığı söylenmiyor.
+A recording has replaced the introductory talk that the curator once gave on each tour.|Her tur başındaki eski konuşmayı ve onun yerini alan kaydı korur.
+The curator now opens each tour with a talk about a recording visitors used to hear.|Geçmişteki ve şimdiki uygulamaları ters çevirir.
+Visitors listen to a recording before the curator delivers the usual introduction.|Eski konuşmayı sürdürür ve kaydı ona ekler. Instead yer değiştirmeyi bildirir.
+The curator has started recording the talks that visitors give at the end of each tour.|Konuşmacıyı değiştirir ve konuşmayı tur sonuna taşır.
+Visitors can choose between a recorded introduction and a talk by the curator on every tour.|Bugün iki seçeneğin de sunulduğunu ileri sürer. Eski uygulamanın yerini yenisi almıştı.
+
++Karşılaştırmanın odak noktası|What delayed the publication of the atlas was not so much the drawing of the maps as the checking of place names.|Not so much X as Y kalıbında hangi etkenin daha belirleyici olduğunu saptamaya çalış.^Karşılaştırma iki işin toplam süresiyle değil yayının gecikmesine göreli katkılarıyla ilgilidir.
+Checking place names had more to do with the delay in publishing the atlas than preparing the maps did.|Yer adı denetiminin gecikmeye çizimden daha çok katkıda bulunduğunu belirtir.
+The atlas was delayed mainly because the maps took so long to draw, although the names were checked quickly.|Daha etkili nedeni harita çizimi olarak verir. Denetimin hızlı olduğunu da ekler.
+Checking place names took exactly as long as drawing the maps, so both contributed equally to the delay.|Eşit süre ve eşit etki iddiası ekler.
+The atlas was held up solely by errors in the place names, none of which had been checked.|Göreli önceliği tek nedene indirger ve yer adlarının hiç denetlenmediğini söyler.
+The cartographers began checking the place names only after the atlas had appeared in print.|Gecikmeye katkı yapan denetimi yayın sonrasına alır.
+
+İzin ve yasak|Visitors may photograph objects in the permanent collection provided they do not use a flash.|İzin koşulunun hangi nesneler ve hangi çekim biçimiyle sınırlı olduğunu bul.^Flaş kullanılmadığında sürekli koleksiyondaki eserlerin fotoğraflanmasına izin verilir. Geçici sergiler konusunda hüküm kurulmaz.
+Photography of items in the permanent collection is allowed as long as visitors refrain from using a flash.|İzin verilen nesneleri ve çekim koşulunu birlikte korur.
+Visitors are free to use a flash when photographing items in the permanent collection.|İzin için dışarıda bırakılan flaş kullanımını serbest sayar.
+Visitors may photograph items in temporary exhibitions but never those on permanent display.|Sürekli sergilenen öğelere mutlak yasak getirir ve başka bir sergi için izin ekler.
+Photography without a flash is permitted throughout the building, including areas closed to visitors.|Belirli koleksiyona verilen izni bütün binaya yayar.
+Visitors have to obtain written approval before photographing objects in the permanent collection without a flash.|Flaşsız çekim için metinde bulunmayan yazılı izin koşulu ekler.
