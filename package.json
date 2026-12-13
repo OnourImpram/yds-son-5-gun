@@ -1,10 +1,12 @@
 {
   "name": "yds-90-learning-platform",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "private": true,
   "type": "module",
   "description": "YDS için kişisel, 90 günlük öğrenme platformu",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test yds90/tests/*.test.mjs backend/tests/*.test.mjs",
