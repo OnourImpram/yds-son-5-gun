@@ -214,14 +214,15 @@ function navContent(){
 function renderShell(){
  $('sidebar').innerHTML=navContent();
  const name=profile.displayName || 'Hesabım';
- $('topbar').innerHTML=`<div class="crumb"><span>Çalışma alanı</span>${icon('right',13)}<strong>${routes[route]?.[0]||'Bugün'}</strong></div><div class="mobile-brand">${brand()}</div><div class="top-actions"><a class="save-status" href="#ayarlar" id="save-status" role="status" aria-live="polite">${esc(saveLabel())}</a><span class="topdate">${icon('calendar',16)} ${esc(dateText(new Date(),{day:'numeric',month:'long',year:'numeric'}))}</span><a class="account-chip" href="#hesap">${icon('user',17)}<span>${esc(identity?name:'Giriş yap')}</span></a></div>`;
+ $('topbar').innerHTML=`<div class="crumb"><span>Çalışma alanı</span>${icon('right',13)}<strong>${routes[route]?.[0]||'Bugün'}</strong></div><div class="mobile-brand">${brand()}</div><div class="top-actions"><span class="save-status ${storageProblem||!getOfflineState().online?'warn':''}" id="save-status" role="status" aria-live="polite">${esc(saveLabel())}</span><span class="topdate">${icon('calendar',16)} ${esc(dateText(new Date(),{day:'numeric',month:'long',year:'numeric'}))}</span><a class="account-chip" href="#hesap">${icon('user',17)}<span>${esc(identity?name:'Giriş yap')}</span></a></div>`;
  $('mobile-nav').innerHTML=[['bugun','Bugün'],['plan','Plan'],['pratik','Sorular'],['kelime','Kelime']].map(([k,l])=>`<a href="#${k}" ${route===k?'aria-current="page"':''} class="${route===k?'active':''}">${icon(routes[k][1])}<span>${l}</span></a>`).join('')+`<button data-action="menu" class="${!['bugun','plan','pratik','kelime'].includes(route)?'active':''}">${icon('menu')}<span>Menü</span></button>`;
 }
 function tasksOf(day){return engine.dayPlan(day,state,bank);}
 function isDone(day,id){
  const d=state.completed?.[day];
  if(Array.isArray(d))return d.includes(id);
- return Boolean(d?.[id] || state.completed?.[`${day}:${id}`]);
+ if(d&&Object.hasOwn(d,id))return Boolean(d[id]);
+ return Boolean(state.completed?.[`${day}:${id}`]);
 }
 function completeActivity(kind) {
  if(localDay()<state.config.startDate)return;
@@ -528,6 +529,12 @@ function finishRun(auto=false){
   captureTime();
   const r=state.run,exam=r.mode==='simulation';
   const finished=finalizeRun(r,questionMap,record);
+  for(const id of r.ids){
+    const a=finished.answers[id];
+    if(a?.hinted&&a.choice==null&&!a.submitted&&!(state.exposed?.[id])){
+      (state.exposed||={})[id]=finished.endedAt;
+    }
+  }
   state.lastRun=finished;state.run=null;resultsOpen=true;quizSummaryTab='all';
   if(finished.answered>0 && (exam?(auto||r.ids.every(id=>r.viewed[id])):finished.answered===r.ids.length)){
     if(r.origin)creditOrigin(r.origin);
@@ -694,7 +701,7 @@ function errorNotebook(){
     <label class="checkline"><input type="checkbox" id="history-confidence" ${historyConfidence?'checked':''}> Emin olduğum yanlışlar</label></div>`;
   const body=rows.slice(0,historyLimit).map(a=>{
     const q=questionMap.get(a.questionId);
-    return `<details class="error-item"><summary><div><strong>${esc(q.label||engine.TYPES[q.type])}</strong>
+    return `<details class="error-item" ${a.choice==null?`data-history-solution="${esc(q.id)}"`:''}><summary><div><strong>${esc(q.label||engine.TYPES[q.type])}</strong>
       <small>${esc(q.skill||q.id)} · ${esc(dateText(a.at,{day:'numeric',month:'short',year:'numeric'}))}</small></div>
       ${tag(a.choice==null?'Boş':a.correct?'Doğru':'Yanlış',a.correct?'':'warm')}${icon('down',15)}</summary>
       ${passage(q)}<p class="result-stem">${esc(q.stem)}</p>
@@ -1255,8 +1262,11 @@ document.addEventListener('change',e=>{
 // Native details elements dispatch a non-bubbling toggle event. Only opening a
 // solution discloses a skipped response. Merely viewing the result list does not.
 document.addEventListener('toggle',e=>{
-  const id=e.target.dataset?.solution,r=state?.lastRun;
-  if(!available()||restoreBusy||!id||!e.target.open||!e.target.isConnected||!r?.ids.includes(id)||r.answers[id]?.submitted||state.exposed?.[id])return;
+  const historyId=e.target.dataset?.historySolution,id=historyId||e.target.dataset?.solution,r=state?.lastRun;
+  if(!available()||restoreBusy||!id||!e.target.open||!e.target.isConnected||state.exposed?.[id])return;
+  if(historyId){
+    if(!state.attempts.some(a=>a.questionId===id&&a.choice==null))return;
+  }else if(!r?.ids.includes(id)||r.answers[id]?.choice!=null)return;
   state.exposed={...state.exposed,[id]:new Date().toISOString()};scheduleSave();
 },true);
 document.addEventListener('keydown',e=>{
