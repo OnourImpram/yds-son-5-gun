@@ -184,3 +184,115 @@ as long as|Altyazının kalmasını belli bir şartın sağlanmasına bağlar.
 so as to|Ardından yalın fiil beklenir. It challenged çekimli cümledir.
 without|Without doğrudan çekimli it challenged yapısını alamaz.
 
++Çıkarım ve karşı örnek|If the distinctive stitching had been confined to garments made for export, ----.|Confined to ifadesini bozan örneğin hangi grupta bulunacağını belirle.^Yalnız ihracat için kullanılan bir tekniğin yerel tüketim için dikilen giyside görülmesi beklenmez.
+we would not expect to find it on a coat sewn for the tailor’s own child|Terzinin çocuğu için dikilen palto varsayılan grubun dışında kalır.
+none of the garments made for overseas buyers could have displayed it|Tekniğin görülebileceği grubu tümüyle dışlar.
+every item shipped abroad would necessarily have been stitched that way|Yalnız ihraç ürünlerinde görülmeyi tüm ihraç ürünlerinde görülmekle karıştırır.
+its presence would tell us nothing at all about a garment’s intended market|Varsayım geçerliyse tekniğin bulunması hedef pazara dair ipucu verir.
+its absence would prove that an item had been made for the local market|İhraç edilen her ürünün bu dikişi taşıması gerekmiyor.
+
+Karşılaştırmalı bulgu|Whereas novices tended to read the whole instruction sheet before touching the equipment, ----.|Karşılaştırmanın iki tarafında da işe başlama sırasını ara.^Whereas, deneyim düzeylerine göre farklı okuma sıralarını eşleştirmeye elverişlidir.
+experienced operators tended to read each step as they worked|Deneyimliler yönergeyi çalışırken adım adım kontrol eder. Başlangıç sırası farklıdır.
+most beginners preferred to finish reading before they started work|Novices bilgisini yakın anlamla yineler.
+the printed instructions covered all the stages of assembly|Belge içeriği, davranışın karşıt örneğini sunmaz.
+no novice on the course was allowed to see any written material|İlk bölümde okudukları belgeyi görmedikleri söylenir.
+experienced operators likewise read every instruction before starting|İki grubun da aynı davranışı gösterdiğini belirtir.
+
++Matematiksel kapsam|Since the competition allowed each writer to submit up to three stories, ----.|Toplam öykü sayısının yazarlara nasıl bölünebileceğini düşün.^Up to three üst sınırdır. Bir yazar bir, iki veya üç öykü gönderebilir.
+a rise in entries need not imply that more writers took part|Aynı kişiler daha çok öykü yollarsa başvuru sayısı artabilir.
+there must have been exactly one writer for every three entries|Tüm yazarların üst sınıra ulaştığını varsayar.
+no writer was eligible unless all three stories were accepted|Gönderme hakkını kabul edilme zorunluluğuna çevirir.
+the number of writers had to exceed the number of submitted stories|Her katılımcının en az bir öyküsü varsa yazar sayısı öykülerden fazla olamaz.
+an increase in the number of stories proves that fewer people competed|Artıştan tek bir katılımcı sayısı yönü çıkarılamaz.
+
+Amaç ve işlem|To determine whether a change in the script affected the audience’s interpretation of the ending, ----.|Senaryo dışında neyin aynı kalması gerektiğini düşün.^Sonu yorumlama verisi alınmalı ve iki sürümün karşılaştırılması mümkün olmalıdır.
+the director had two comparable audiences watch otherwise identical cuts and describe the final scene|Senaryo dışındaki farklar sınırlandırılır ve izleyicilerin yorumları alınır.
+the director replaced both the script and the cast and recorded only ticket sales|İkinci değişken ekler. Ölçülen sonuç yorum değil satıştır.
+a critic counted the number of words omitted from the opening credits|Jenerik uzunluğu son sahne yorumunu ölçmez.
+each actor was asked to predict how many people would attend the premiere|Oyuncuların tahmini seyirci yorumunun yerine geçer.
+the new script was distributed exclusively to lighting technicians|Teknisyenlere dağıtımda izleyici tepkisi karşılaştırılamaz.
+
++Olumsuz kapsam|Little can be inferred about the popularity of the original serial from the number of bound copies that survive, ----.|Surviving copies ile ilk okur kitlesi arasındaki bağlantıyı nelerin bozabileceğini bul.^Kopyaların korunma olasılığı okur sayısına bağlı değilse günümüze ulaşan adet yanıltıcı olabilir.
+as libraries selected only a few issues to bind, based on their illustrations|Korunma ölçütü ilgi düzeyinden farklıdır. Seçim görsellere göre yapılmıştır.
+because every reader was required to deposit a permanent bound copy and all of these survive|Eksiksiz bir okur kaydı, bilgi sınırlılığını açıklamaz.
+so the precise number of original readers is now beyond dispute|Sınırlı kanıttan kesin bir okur sayısı çıkarır.
+since the surviving volumes contain a complete list of all subscribers and other readers|Bütün okurların listesi mevcutsa verinin yetersizliğine gerekçe oluşturmaz.
+given that the number of such copies is known to match the original readership exactly|Eşleşmenin bilindiğini söylemek ana yargıyla çelişir.
+
+Ödünleme ve yükümlülük|However convincing the estimate may appear, ----.|However sözcüğünden hemen sonraki sıfatın işlevine dikkat et.^However + sıfat ... may yapısı, değerlendirmeyi kabul edip yine de süren bir çekince getirir.
+the finance committee will still want those costs itemised|Tahmin ikna edici görünse bile ayrıntı şartı sürer.
+its apparent persuasiveness is precisely what makes it convincing|İkna ediciliği kendisiyle açıklar. Karşı beklenti yoktur.
+it must therefore be exempt from any further scrutiny|İkna ediciliği nedensel bağla muafiyete çevirir.
+the stronger its appeal, the more convincing it may appear|İlk ifadeyi yeniden kurar ve ödünleme ilişkisini tamamlamaz.
+the committee has already established that no estimate was ever submitted|Mevcut tahminin sunulmadığı iddiası ek denetimle ilgili bir sonuç vermez.
+
+Sebep ve zaman|Once the publishers began to issue the unfinished novel in monthly instalments, ----.|Once sonrasındaki olayın okur erişimini zaman içinde nasıl değiştirdiğine bak.^Instalments bölümler hâlinde yayındır. Bu yöntem tamamlanmayı beklemeden geri bildirim almayı mümkün kılar.
+readers could discuss early chapters before the ending was written|Başlangıç yayımlandığında son bölüm henüz yazılıyor olabilir.
+the entire work had to have appeared in a single volume before any part could be read|Bölümler hâlinde yayımlanmanın olanağını tersine çevirir.
+no part of the text could ever be published separately|İlk bölümün bildirdiği uygulanmaya başlamış yöntemi reddeder.
+any criticism of the early chapters had to wait until the completed book was on sale|Okurlar ilk bölümlere eriştiğinden geri bildirim için son kitabı bekleme zorunluluğu çıkmaz.
+it followed that no changes could be made to the chapters the author had yet to write|Yazılmamış bölümlerin değişemeyeceği sonucu yayın biçiminden çıkmaz.
+
++İki ölçütün ayrımı|A city can reduce the distance between homes and bus stops without reducing the time passengers spend getting to work, ----.|Eve yakın bir durak hangi yolculuk bileşenini kısaltır, hangilerini değiştirmeyebilir?^Yürüyüş süresindeki kazancın bekleme ya da araç içi süreyle dengelenebildiği durumu ara.
+particularly if the new stops are served less frequently than the old ones|Daha az sefer, kısa yürüyüşün zaman kazancını bekleme yoluyla silebilir.
+provided that waiting times and travel times on board fall by the same amount as walking times|Bekleme, araç içi süre ve yürüyüş birlikte azalırsa toplam değişmeden kalmaz.
+since a shorter walk necessarily makes every journey quicker overall|Ana cümledeki imkânın tersini zorunlu sayar.
+because the time spent on a journey consists entirely of the walk to the stop|Bekleme ve araçta geçen süreyi dışarıda bırakır.
+as long as every stage of every journey is completed in less time|Her aşama kısalırsa toplam sürenin değişmemesi açıklanamaz.
+
+Yöntem ile iddia|The researchers can tell which fields were planted in spring from the dated photographs, ----.|Görüntüde doğrudan görülebilecek ayrıntılarla kişinin karar gerekçelerini ayır.^But sonrasında tarihlenmiş görünüşlerden insanların niyetine geçişin sınırı kurulabilir.
+but the images alone cannot reveal why farmers chose those particular fields|Görüntüdeki ekim olgusuyla çiftçinin niyetinin farklı bilgi türleri olduğunu ayırır.
+although not a single photograph gives any indication of the season or date|Tarihli görüntülere ilişkin temel bilgiyi inkâr eder.
+so there is no possibility of identifying even one spring planting|Ana cümle hangi tarlaların belirlendiğini zaten söylüyor.
+and this proves that every farmer had exactly the same reason for planting|Gözlenmiş ekimden tüm çiftçilere aynı gerekçe yükler.
+provided no field can be distinguished from any other in the pictures|Ayırt edilemez tarlaları belirleyebilme koşulu olarak sunar.
+
++Bağıntı ve yön|The correlation between frequent use of the reading room and high examination scores would support a stronger causal interpretation ----.|Yüksek başarı gösterenlerin zaten daha sık gelmesi ihtimalini hangi tasarım azaltır?^Başlangıçtaki tercih farkından bağımsız oturum ataması ve sonraki başarı karşılaştırması daha güçlü bir sınama sunar.
+if students randomly assigned extra reading-room sessions also outscored a control group|Rastgele farklı sayıda okuma oturumu atanması, seçim farkı açıklamasını zayıflatır.
+if the researchers simply reversed the order of the variables in the same table|Değişkenlerin gösterim sırası nedensel kanıtı değiştirmez.
+once every student with a low examination score had been excluded from the analysis|Sonuca göre eleme yanlılık oluşturabilir.
+provided that the most motivated students alone had chosen to use the room|Öz seçilim alternatif bir açıklamayı güçlendirir.
+if room use had first been recorded only after the examination results were released|Sonucu izleyen kullanım, önceki başarı için neden gösterilemez.
+
++Zaman sınırı ve edilgen|Only after the drawings had been compared with the surviving fragments was it realised that the vessel had been reconstructed upside down.|Hangi işlemden sonra hangi geçmiş hata fark ediliyor?^Only after fark etmenin zamanını sınırlar. Kabın ters birleştirilmesi fark edilmekten önce olmuştur.
+Kabın ters biçimde yeniden birleştirildiği ancak çizimler günümüze ulaşan parçalarla karşılaştırıldıktan sonra fark edildi.|Ters birleştirme, karşılaştırma ve fark etme ilişkileri korunur.
+Çizimler günümüze ulaşan parçalarla karşılaştırılmadan önce kabın ters birleştirildiği fark edildi.|Ancak sonrasında ilişkisini öncesine çevirir.
+Yalnızca ters birleştirilen kabın çizimleri günümüze ulaşan parçalarla karşılaştırıldı.|Only odağını zaman sınırından kabın seçimine taşır.
+Kap ters biçimde yeniden birleştirildikten sonra günümüze ulaşan parçaların çizimlerle karşılaştırılması gerektiği anlaşıldı.|Fark edilen hatayı karşılaştırma gerekliliğine dönüştürür.
+Çizimler günümüze ulaşan parçalarla karşılaştırılınca kabın ters çevrilerek yeniden yapılmasına karar verildi.|Geçmiş yanlışın fark edilmesini gelecek kararına çevirir.
+
++Karşılaştırmanın yönü|The report is less concerned with how often tenants move than with how much choice they have over when to do so.|Less ... than ... kalıbında hangi ölçüt öncelikli?^Hareket sıklığı ikinci plandadır. Vurgulanan, zamanlamayı seçme serbestisidir.
+Rapor, kiracıların ne sıklıkla taşındığından çok taşınma zamanını seçme konusunda ne kadar söz sahibi olduklarıyla ilgileniyor.|Zaman üzerinde söz hakkı sıklıktan daha çok öne çıkar.
+Rapor, kiracıların taşınma zamanını seçerken ne ölçüde söz sahibi olduklarından çok, hangi sıklıkla ev değiştirdikleriyle ilgileniyor.|Önceliği sıklığa vererek karşılaştırmayı tersine çevirir.
+Rapor, sık taşınan kiracıların yeni evlerini seçerken daha az söz sahibi olduğunu gösteriyor.|Araştırma odağını sonuca, taşınma zamanını ev seçimine dönüştürür.
+Rapor, kiracıların daha seyrek taşınabilmeleri için zamanlarını nasıl planlamaları gerektiğini açıklıyor.|Öneri ve sıklığı azaltma amacı ekler.
+Rapor yalnızca ne zaman taşınacağına kendisi karar veren kiracıların taşınma sıklığını inceliyor.|İki boyutlu ilgiyi bir alt grupta sıklık ölçümüne indirir.
+
+Nicelik ve kısmi istisna|With the exception of two coastal districts, every district that applied for funding received at least part of the amount requested.|İstisnanın, başvuru koşulunun ve alt sınırın kapsamlarını ayrı ayrı belirle.^At least part kısmi ödeme yanında tam ödemeyi de açık bırakır.
+İki kıyı ilçesi dışında, destek başvurusunda bulunan her ilçe talep ettiği tutarın en azından bir bölümünü aldı.|İki istisna, başvuranlar kümesi ve ödeme alt sınırı korunur.
+Yalnızca iki kıyı ilçesi, talep ettiği desteğin en azından bir bölümünü alabildi.|İstisnaları ödeme alan tek grup yapar.
+İki kıyı ilçesi hariç, mali destek almak için başvuruda bulunan ilçelerin her biri talep ettiği miktarın tamamını aldı.|Kısmi ödeme olasılığını tam ödeme zorunluluğuna çevirir.
+İki ilçe dışında kıyıdaki bütün ilçeler destek başvurusu yaparak istedikleri tutarın bir kısmını aldı.|Başvuran tüm ilçeler kümesini kıyı ilçeleriyle sınırlar.
+Destek isteyen her ilçe ödeme aldı, ancak iki kıyı ilçesine yalnızca kısmi ödeme yapıldı.|İstisna olan iki ilçeyi de ödeme alanlar arasına ekler.
+
++Geçmiş beklenti ve koşul|Yeni güzergâhın, yolcu sayısını artırmasa bile işletme giderlerini azaltması bekleniyordu.|Beklenti gerçekten gerçekleşmiş mi ve hangi sonuca ait?^Geçmiş beklenti işletme giderleri içindir. Yolcu artışı olmasa bile beklenti geçerlidir.
+The new route was expected to cut operating costs even without a rise in passenger numbers.|Geçmiş beklentiyi ve yolcu artışının şart olmadığını korur.
+The new route reduced operating costs as expected, although passenger numbers did not rise.|İki olayı da gerçekleşmiş sonuç olarak bildirir.
+The new route was expected to attract more passengers even if operating costs rose.|Beklenen sonuç ile kabul edilebilir olumsuz durumu değiştirir.
+Operating costs were expected to fall only if more passengers used the new route.|Yolcu artışını zorunlu koşul yapar.
+The new route is expected to reduce both passenger numbers and operating costs.|Beklentinin zamanını değiştirir ve yolcu azalması ekler.
+
++Kapsam ve sınırlama|Yönetim, değişikliğin ne zaman yürürlüğe gireceğini henüz açıklamadıysa da hangi çalışanları etkileyeceğini bildirdi.|Henüz açıklanmayan ile açıklanmış iki bilgiyi ayır.^Tarih bilgisi eksik, etkilenecek kişiler açıklanmış durumdadır.
+Although management has yet to announce when the change will take effect, it has stated which employees will be affected.|Henüz açıklanmayan zamanı ve bildirilen grubu doğru ayırır.
+Management has announced when the new arrangements will take effect but has not yet specified which employees will be affected.|Açıklanan ve beklenen bilgileri yer değiştirir.
+Management has not yet decided whether the change will affect employees once it takes effect.|Açıklamama yerine karar vermeme, kimler yerine etkileyip etkilememe gelir.
+Only employees affected by the change have been told when it will take effect.|Etkilenecek kişileri bildirim alıcısına çevirir ve tarihin verildiğini söyler.
+Management will identify the affected employees as soon as it announces the date of the change.|Mevcut bildirimi gelecekteki duyuruya bağlar.
+
+Kiplik ve geçmiş|Kayıtlar daha dikkatli tutulmuş olsaydı, gecikmenin tam olarak nerede başladığını belirlemek mümkün olabilirdi.|Geçmiş koşulun ardından sonucun kesin mi olası mı anlatıldığını kontrol et.^Gerçekleşmeyen geçmiş koşulda bile sonuca yalnızca ihtimal veriliyor.
+Had the records been kept more carefully, it might have been possible to pinpoint where the delay began.|Had ... been kept geçmiş koşulu, might have been possible belirsiz sonucu verir.
+If the records are kept more carefully, it will be possible to identify where the delay starts.|Koşulu geleceğe taşır ve belirsizliği kaldırır.
+More careful records would certainly have revealed the precise cause of the delay.|Kesinlik ekler ve başlangıç yerini neden ile değiştirir.
+The delay could have been prevented altogether if more accurate records had been kept.|Gecikmenin yerini belirlemek yerine gecikmeyi önleme sonucunu getirir.
+It may be possible to keep better records now that the source of the delay has been identified.|Koşulla sonucu ters kurar ve kaynağın bulunduğunu söyler.
+
