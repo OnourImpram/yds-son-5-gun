@@ -306,3 +306,188 @@ why had the reporter verified the figure|Why gerekçe sorar, cevap ise yöntem v
 how the reporter had been verified the figure|Edilgen yapı muhabiri doğrulanan kişi yapar ve the figure nesnesine yer bırakmaz.
 whose figure had the reporter verified|Rakamın kime ait olduğunu sorar. Yanıt doğrulama yöntemini açıklıyor ve dolaylı soruda diziliş de değişmeli.
 
+@R-c1|A shepherd noticed that, on warm afternoons, most of her goats gathered beneath the only tree in the yard. She took this as a sign that they preferred shade. The water trough, (1) ----, stood directly under the tree. To find out (2) ---- or not the animals would still seek shade if water were equally accessible elsewhere, she set up two identical troughs at opposite ends of an open paddock. A portable canopy shaded one of them. Each morning she moved the canopy from one trough to the other, (3) ---- both troughs in place. The goats usually gathered around the shaded trough, (4) ---- of its position. The new observations made it harder to attribute the original pattern (5) ---- the location of the water supply alone.
+
+İlk yoruma itiraz|(1)|Suluğun ağacın altında olması ilk yorumu güçlendiriyor mu, yoksa başka bir açıklamaya mı kapı açıyor?^Çoban keçilerin gölgeyi seçtiğini düşünüyor. Aynı yerde su da bulunması bu yorumu sınırladığı için iki virgül arasında karşıtlık bildiren bir zarf gerekiyor.
+however|Suluğun da orada olması, keçilerin ağacın altına gelişinin başka bir nedeni olabileceğini gösterir.
+therefore|Suluğun konumunu çobanın yorumunun sonucu gibi sunar. Suluk gözlem sırasında zaten oradaydı.
+in other words|Aynı düşünceyi başka sözlerle aktarmak için kullanılır. Suya erişim ilk yoruma yeni bir etken ekliyor.
+likewise|Benzer bir tercih ya da paralel bir durum bekletir. Suluğun yeri farklı bir olasılık yaratıyor.
+for instance|Bir önceki yargıyı örneklemek için kullanılır. Suluğun konumu keçilerin gölge tercihine örnek oluşturmaz.
+
+Dolaylı soruda seçenekler|(2)|Boşluğun hemen arkasındaki or not dizilişini, ilerideki if koşulundan ayrı değerlendir.^Araştırılan soru, su başka yerde de bulunduğunda keçilerin yine gölge arayıp aramayacağı. Or not bu soruyu başlatan sözcüğün hemen ardından geliyor.
+whether|Whether or not dolaylı bir evet veya hayır sorusunu başlatabilir.
+why|Neden arar. Or not ile bu konumda iki olasılık kurmaz.
+where|Yer sorar. Burada çobanın merak ettiği, davranışın sürüp sürmeyeceği.
+if|If ile or not sorunun sonunda bulunabilir. If or not biçiminde yan yana kullanılamaz.
+that|That bir bildirme cümlesini başlatabilir. İki olasılık sunan or not ile bu soruyu kurmaz.
+
+Aynı öznenin iki eylemi|(3)|Yer değiştiren gölgelikle sabit kalan sulukları ayır. İki işlemi de kim yapıyor?^Ana cümlede çoban gölgeliği taşıyor. Virgülden sonra aynı öznenin bu sırada suluklara ne yaptığını anlatan etken bir yapı gerekli.
+leaving|Leaving both troughs in place, çobanın gölgeliği taşırken her iki suluğu yerinde bıraktığını anlatır.
+was leaving|İkinci bir çekimli eylemi ilkine bağlamak için and gibi bir bağlaç gerektirirdi.
+having been left|Bu edilgen biçim bırakılan kişinin çoban olduğu izlenimini verir. Yerinde kalanlar suluklar.
+to be left|Edilgen mastar öznenin bırakılmasını anlatır. Both troughs nesnesiyle bu yapı kurulamaz.
+left|İkinci bir çekimli fiil olarak bağlaç eksik kalır. Edilgen sıfat olarak da anlam yönü ters olur.
+
+Konumdan bağımsızlık|(4)|Gölgelik her gün diğer suluğa taşınıyor. Keçilerin tercihinin değişmeyen yönü ne?^Hangi uçta olursa olsun gölgede kalan suluk tercih ediliyor. Boşluktan sonra gelen of ile birlikte konuma bağlı olmamayı anlatan ifadeyi seç.
+regardless|Regardless of its position, suluğun hangi uçta bulunduğuna bakılmaksızın aynı davranışın gözlendiğini bildirir.
+because|Because of its position, tercihin nedenini konuma bağlar. Gölgelik yer değiştirirken tercih onu izliyor.
+instead|Instead of iki seçeneği birbirinin yerine koyar. Toplanma davranışı ile suluğun konumu birbirinin alternatifi olamaz.
+on behalf|On behalf of birinin adına hareket etmek demektir. Konum adına hareket edilmez.
+in search|In search of, bir şeyi arama amacını bildirir. Keçiler zaten suluğun çevresinde toplanmış.
+
+Sonucu bir nedene bağlama|(5)|Attribute fiilinin nesnesini ve ileri sürülen nedeni ayrı ayrı işaretle.^Gözlenen örüntü açıklanacak sonuç, su kaynağının konumu ise olası neden. Son sözcük alone tek başına bu açıklamanın artık zayıfladığını gösteriyor.
+to|Attribute a pattern to a factor, gözlenen örüntüyü o etkene bağlamak demektir.
+from|From bir kaynağı gösterebilir fakat attribute fiili açıklama getiren nedeni bu edatla almaz.
+for|Account for ile neden açıklanabilir. Attribute farklı bir edatla kurulur.
+by|By edilgen yapılarda işi yapanı gösterebilir. Burada etken mastar olan to attribute kullanılıyor.
+against|Against karşılaştırma veya karşı olma bildirir. Gereken ilişki sonuç ile ona atfedilen nedendir.
+
+@R-c2|When a translator agreed to subtitle a short documentary, she expected the technical terms to pose the greatest difficulty. In fact, it was the ordinary greetings (1) ---- proved hardest to render. In one scene, two neighbours exchanged a string of questions about each other’s families. A literal translation would have filled six lines, (2) ---- the screen could accommodate only two at a time. Simply (3) ---- the exchange would have left viewers wondering why the neighbours stood smiling at each other for so long. The translator settled (4) ---- two brief questions, one from each speaker. The subtitles lost several names but preserved the (5) ---- nature of the greeting, with each neighbour taking an interest in the other’s family.
+
+Vurgulanan özne|(1)|It was ile seçilip öne çıkarılan öbeği bul. Proved fiilinin öznesi hangisi?^Beklentinin aksine en zor kısmın gündelik selamlaşmalar olduğu vurgulanıyor. It was … kalıbını tamamlayıp greetings öbeğini proved fiiline bağla.
+that|It was the ordinary greetings that proved … kalıbında vurgulanan özne gündelik selamlaşmalardır.
+what|What bir isim anlamını kendi içinde taşır. The ordinary greetings zaten açıkça verilmiş.
+whose|Whose bir iyelik ilişkisi ve ardından bir isim bekletir. Boşluğu proved fiili izliyor.
+when|When zaman bildirir. Greetings bir zaman ifadesi değil proved fiilinin öznesi.
+whom|Whom insanları nesne olarak gösterir. Selamlaşmalar cansız ve özne görevindedir.
+
+Sınırlı yer ve gereksinim|(2)|Tam çevirinin kaplayacağı satır sayısı ile ekranın aynı anda gösterebildiği satır sayısını karşılaştır.^Altı satırlık metinle iki satırlık kapasite arasındaki fark veriliyor. Boşluğun iki tarafında da özne ve yüklem var.
+whereas|Whereas iki tam cümledeki sayısal zıtlığı ortaya koyar. Gerekli yer ekran kapasitesinin üç katı.
+so that|Amaç veya sonuç bildirir. Çevirinin uzunluğu ekranın fiziksel kapasitesini belirlemiyor.
+provided that|Koşul kurar. Harfi harfine çevirinin uzunluğu ekranın yalnızca iki satır almasına bağlı değil.
+in spite of|Ardından isim öbeği veya eylem adı beklenir. The screen could accommodate tam bir cümledir.
+thereby|Thereby genellikle ardından gelen eylemin hangi yolla gerçekleştiğini gösterir. İki bağımsız sınırlamayı bağlamaz.
+
+Eylemin özne olması|(3)|Would have left ana yükleminden önceki bölümü tek bir özne olarak düşün. Çevirmen hangi seçeneği eliyor?^Seyircilerin sahneyi anlamamasına yol açacak işlem, konuşmayı tümüyle çıkarmak. The exchange bu işlemin nesnesidir.
+omitting|Omitting the exchange eylem adı öbeği, konuşmayı çıkarma işlemini cümlenin öznesi yapar.
+omitted|Çekimli geçmiş zaman biçimi bu konumda özne oluşturmaz. Edilgen sıfat olarak da nesne alamaz.
+omit|Yalın fiil emir kipinde kullanılabilir. Burada would have left için bir özneye ihtiyaç var.
+omission|İsim olarak kullanılabilir ancak omission of the exchange biçiminde of gerekir.
+being omitted|Edilgen yapı konuşmanın çıkarılması anlamına gelebilir ama bu durumda the exchange ifadenin önünde olmalıydı.
+
+Öbek fiille karar verme|(4)|Çevirmen seçenekleri değerlendirip iki kısa soruda karar kılıyor. Settle hangi edatla bu anlamı verir?^Birden fazla çözüm arasından birini seçmek anlatılıyor. İki kısa soru, seçilen çözümdür.
+on|Settle on a solution, seçenekleri tarttıktan sonra bir çözümde karar kılmak demektir.
+with|Settle with bir kişiyle hesap kapatma veya uzlaşma bildirebilir. İki soru uzlaşılacak taraf değil.
+into|Settle into bir ortama ya da düzene alışmayı anlatır. Burada bir çeviri tercihi yapılıyor.
+down|Settle down sakinleşmeyi veya yerleşmeyi anlatır. İki soruyu seçme anlamını taşımaz.
+up|Settle up genellikle borç veya hesap kapatmaktır. Söz konusu olan altyazının içeriğidir.
+
+Karşılıklı etkileşim|(5)|Son bölümde each neighbour ve the other’s family arasındaki ilişkiyi izle.^Kişi adları azalsa da her iki komşu ötekinin ailesini soruyor. Korunan özellik bu iki yönlü ilgidir.
+reciprocal|Reciprocal, her iki tarafın birbirine benzer bir davranışla karşılık verdiğini anlatır.
+one-sided|Tek taraflı bir ilgi bildirir. Altyazıda her iki konuşmacının da bir sorusu kalmış.
+competitive|Rekabet söz konusu olsaydı tarafların birbirini geçmeye çalışması beklenirdi. Konu karşılıklı hatır sormak.
+anonymous|Bazı adların çıkarılması selamlaşmayı anonim yapmaz. İki komşu birbirini tanıyor.
+ceremonial|Törene özgü resmî bir niteliği anlatır. Sahne, komşuların gündelik konuşmasını ve karşılıklı ilgisini vurguluyor.
+
+@R-c3|A violin maker was asked to repair a small crack in an instrument (1) ---- by three generations of the same family. Its owner suggested using the strongest adhesive available. The maker explained that a joint might one day have to be opened (2) ---- damaging the surrounding wood. An adhesive that bonded too firmly could make such work difficult. She therefore chose a glue that would hold the parts together during normal use but could be (3) ---- with a little warm water. Before applying it, she photographed the crack and recorded the exact mixture she (4) ----. These notes were intended for (5) ---- might be asked to carry out the next repair.
+
+Kısaltılmış ilgi cümlesi|(1)|By ile verilen üç kuşağın eylemi yapanlar olduğunu düşün. Niteledikleri çalgı hangi konumda?^Cümlede was asked ana yüklem olarak zaten var. Çalgının üç kuşak tarafından çalındığını gösteren kısaltılmış bir edilgen yapı gerekiyor.
+played|Played by three generations, that was played by three generations biçiminde açılabilir. Çalgı çalınan nesnedir.
+playing|Etken biçim çalgıyı bir şeyi çalan taraf yapar. By öbeğinde kişiler verilmiş.
+had played|Geçmiş zamanlı etken bir yüklem getirir. İlgi zamiri eksik kalır ve eylemin yönü tersine döner.
+having played|Çalma eylemini tamamlamış olan özne çalgı olurdu. Çalanlar aile üyeleridir.
+was played|Edilgenlik doğru olsa da ikinci çekimli yüklemden önce that veya which gerekir.
+
+-Zararı önleme|(2)|Ahşap ustası ileride birleştirme yerini açarken neyi önlemek istiyor?^Çok kuvvetli bağlantının yaratabileceği güçlük açıklanıyor. Ahşaba zarar vermeden birleştirme yerinin açılabilmesi önemli.
+without|Without damaging the surrounding wood, çevredeki ahşaba zarar vermeksizin demektir.
+by|Ahşaba zarar vermeyi ek yerini açma yöntemi hâline getirir. Usta ahşabı korumak istiyor.
+for the sake of|Hasar vermeyi işlemin amacı olarak gösterir. Onarımın amacıyla çelişir.
+as a result of|Ekin açılmasını önceden verilmiş bir zararın sonucu gibi sunar. Olası bir sonraki onarımdan söz ediliyor.
+in addition to|Açma işlemine hasar vermeyi de ekler. Ustanın önlemek istediği şey bu hasar.
+
+Yapıştırıcının özelliği|(3)|Normal kullanımda sağlam duran tutkalın onarım sırasında ne yapabilmesi gerektiğine odaklan.^But öncesi normal koşullardaki dayanıklılığı anlatıyor. Sonrası ılık suyla birleştirme yerini açmaya imkân veren bir değişimi gerektiriyor.
+softened|Yumuşatılabilen tutkal, ahşaba zarar vermeden parçaları ayırmayı kolaylaştırır.
+reinforced|Bağlantının güçlendirilmesi, ileride açma sorununu daha da artırır.
+hardened|Sertleştirilmesi, çok sıkı bağlantının yol açtığı sorunu çözmez.
+discoloured|Renginin değişmesi, yapıştırıcının gevşeyeceğini veya ek yerinin açılacağını göstermez.
+concealed|Tutkalı gizlemek görünümü etkiler. Ustanın kaygısı bir sonraki onarımda parçaların ayrılabilmesi.
+
+Geçmişte eylem sırası|(4)|Karışımın hazırlanmasını, kayda geçirilmesini ve sürülmesini oluş sırasına koy.^Usta kullanacağı karışımı önce hazırlıyor, sonra kaydediyor. Kaydetme geçmiş zamanda anlatılırken ondan da önce tamamlanan bir işlem var.
+had prepared|She had prepared, ustanın karışımı kayda geçirmeden önce hazırlamış olduğunu belirtir.
+has prepared|Hazırlığı bugüne bağlar. Burada karşılaştırma noktası geçmişteki kayıt anıdır.
+will prepare|Hazırlığı geleceğe taşır. Usta hazırladığı karışımı uygulamak üzeredir.
+had been prepared|Özne she, hazırlanmış olan kişi olur. Burada karışımı hazırlayan kişi ustadır.
+is preparing|Şu anda sürmekte olan bir hazırlığı bildirir. Anlatı geçmişte tamamlanan işlemleri sıralıyor.
+
++İç cümlenin öznesi|(5)|For edatına bakarak karar vermeden önce might be asked fiilinin öznesini bul.^For edatının tamamlayıcısı tüm yan cümledir. Eksik sözcük bu yan cümlenin öznesi olarak bir kişiyi, yani gelecekteki onarımcıyı gösteriyor.
+whoever|Whoever might be asked, kendisinden onarım istenecek kişi kim olursa olsun anlamını verir. Whoever yan cümlenin öznesidir.
+whomever|Nesne biçimidir. For doğrudan tek bir zamiri değil tüm yan cümleyi alıyor ve zamir içeride özne olmalı.
+whose|İyelik bildirir ve burada ardından bir isim gerektirirdi. Başkasına ait bir nesne sorulmuyor.
+whichever|Belirli bir seçenekler kümesinden seçim bildirir. Metinde sınırlı bir onarımcı listesi verilmemiş.
+whenever|Bir zamana gönderme yapar. Notların kime bırakıldığı açıklanıyor.
+
+@R-c4|A bakery used to judge the popularity of its loaves by counting how many were left at closing time. On this (1) ----, the small rye loaf appeared to be a clear favourite. There was rarely a single one left. A new assistant pointed out that the shop baked only six rye loaves a day, (2) ---- with forty white ones. Moreover, once the rye had sold out, the till provided no record of customers (3) ---- first choice had been unavailable. For a week the bakers made extra rye loaves and asked each paying customer what they had originally come in to buy. Anyone who left empty-handed went unrecorded. (4) ---- the larger supply, all the rye loaves sold out on two mornings. Even the revised figures could therefore tell the bakers only the minimum number of customers who (5) ---- a rye loaf on those days.
+
+Ölçüte gönderim|(1)|This sözcüğü tek bir güne mi yoksa bir önceki cümledeki değerlendirme yöntemine mi gönderme yapıyor?^Fırın her gün kapanışta kalan ekmekleri sayıyor. Çavdar ekmeğinin gözde olduğu sonucu bu ölçüte dayanıyor.
+basis|On this basis, bir önceki cümlede açıklanan ölçütten hareketle yapılan değerlendirmeyi belirtir.
+occasion|On this occasion tek bir olayı işaret eder. Burada süreklilik gösteren bir değerlendirme alışkanlığı var.
+behalf|On behalf of birinin adına davranmayı anlatır. Önceki cümlede sözü edilen bir yöntem.
+condition|On this condition bir anlaşmanın koşulunu ifade edebilir. Bir koşul kabul edilmiyor, sonuç çıkarılıyor.
+grounds|Gerekçe bildirirken çoğul these grounds gerekir. Tekil this ile bu kullanım kurulmaz.
+
+Kısaltılmış karşılaştırma|(2)|With sonrasında verilen kırk beyaz ekmeği hangi sayı ile karşılaştırmak gerekiyor?^Cümlenin yüklemi baked. Virgülden sonraki bölüm günlük iki üretim miktarını karşılaştıran ek bir niteleme.
+compared|Compared with forty white ones, altı çavdar ekmeğinin kırk beyaz ekmekle karşılaştırıldığını bildirir.
+comparing|Etken biçim karşılaştırma yapan bir özne ve karşılaştırılan bir nesne ister. Burada yalnızca with öbeği var.
+was compared|İkinci bir çekimli yüklemi cümleye bağlayacak bağlaç yok. Six rye loaves ile tekil was da uyuşmaz.
+having compared|Karşılaştırmayı tamamladıktan sonra anlamı verir. İki miktar arasında zaman sırası kurulmuyor.
+comparison|İsim kullanılacaksa in comparison with gerekir. Virgülden sonra in bulunmuyor.
+
+-İyeliği izleme|(3)|First choice kimin tercihi? Bu söz öbeğinin tekil yüklemiyle customers kelimesini karıştırma.^Müşterilere ait bir tercih var. Yan cümlenin öznesi bu tercih, onu müşterilere bağlayan sözcük iyeliği göstermeli.
+whose|Customers whose first choice …, ilk tercihleri bulunmayan müşterileri anlatır.
+whom|Nesne zamiri olarak kişiyi gösterebilir. First choice ile müşteriler arasında iyelik kurmaz.
+who|Kişi özne olsaydı uygun olabilirdi. Burada was unavailable ifadesinin öznesi first choice.
+which|Bu konumda müşterileri niteleyen bir iyelik ifadesi oluşturmaz.
+where|Yer bildiren bir ilişki kurar. Customers bir yer adı değil tercih sahipleridir.
+
+Artan arza rağmen|(4)|Daha çok ekmek üretildiğinde hepsinin erken tükenmesi daha mı az beklenir? Boşluktan sonra isim mi cümle mi geliyor?^Artan üretime rağmen ekmekler iki sabah tamamen tükeniyor. Karşıtlık bildiren sözcüğü doğrudan the larger supply isim öbeği izliyor.
+Despite|Despite the larger supply, arz artışına rağmen ürünün yine de tükendiğini anlatır.
+Although|Anlam yönü uygun olsa da ardından özne ve yüklemi olan bir cümle gelmeliydi.
+Owing to|Daha çok ekmek üretilmesini ekmeklerin tükenme nedeni gibi sunar. Anlatılan durum beklentiye aykırı.
+Instead of|Büyük arzı yapılan işlemin alternatifi olarak gösterir. Ek üretim gerçekten yapılmış.
+Provided that|Koşul cümlesi başlatır. Boşluğu izleyen bölüm ise yüklemsiz bir isim öbeği.
+
+Ölçümün sınırı|(5)|Hiç alışveriş yapmadan çıkanlar hangi sayının eksik kaydedilmesine neden olabilir?^Ödeme yapanların başlangıçtaki tercihleri soruluyor. İstediğini bulamayınca ayrılanlar kayda girmediği için sayı gerçek talebin yalnızca alt sınırını veriyor.
+wanted|Çavdar ekmeği isteyenlerin sayısı, kasada sayılabilenlerden daha fazla olabilir. İstenen ölçü ilk tercihtir.
+returned|Ürün iadesinden söz edilmiyor. Sorulan, müşterilerin ilk başta ne almak istediği.
+avoided|Çavdar ekmeğinden özellikle kaçınanları gösterir. Ürün tükendiğinde ölçülemeyen, ona yönelik taleptir.
+had baked|Ekmekleri pişirenler fırın çalışanlarıdır. Müşterilere kendi üretimleri sorulmadı.
+had never tasted|Müşterilerin geçmişte ne tattığı ölçülmüyor. Soru o günkü alışveriş niyetiyle ilgili.
+
+@R-c5|A poet preparing a bilingual edition of her work initially asked the printer to put the two versions of each poem on facing pages. This would allow a reader to move easily (1) ---- one language to the other. The proofs revealed a problem. Several of the translations were nearly twice (2) ---- the originals. If each pair of opening lines was to appear at the same height, large areas of some pages would have to be (3) ---- blank. Rather than shorten the translations, the poet chose to print the two collections in separate sections. She added a small number beside each title (4) ---- readers could locate its counterpart in the other section. The new arrangement saved paper at the (5) ---- of making direct comparison less convenient.
+
+-Yön bildiren edatlar|(1)|One language ve the other arasındaki to sözcüğü varış noktasını gösteriyor. Başlangıcı hangi edat verir?^Okur gözünü bir dildeki metinden diğerine kaydıracak. Başlangıç ve varış noktaları birlikte ifade ediliyor.
+from|Move from one language to the other, bir dilden diğerine geçişi anlatır.
+between|İki dili between ile bağlamak için and gerekir. Cümlede to kullanılmış.
+among|Bir grubun içindeki dağılımı ifade eder. İki belirli dil arasında yönlü geçiş var.
+along|Bir çizgi ya da yol boyunca ilerleme bildirir. One language başlangıç noktasıdır.
+throughout|Bir alanın tamamına veya bir sürenin tümüne yayılma bildirir. İki nokta arasındaki geçişi kurmaz.
+
+Katsayıyla uzunluk karşılaştırması|(2)|Twice bir oran veriyor. Originals ikinci karşılaştırma öğesi olduğuna göre sıfatın iki yanını kontrol et.^Bazı çevirilerin uzunluğu özgün metinlerin neredeyse iki katı. Katsayının ardından sıfatın yalın biçimiyle kurulan oran kalıbı gerekli.
+as long as|Twice as long as, uzunluğun iki katı olduğunu bildirir. Nearly oranı yaklaşık hâle getirir.
+as longer as|As … as kalıbının ortasında karşılaştırma derecesi longer kullanılmaz.
+so long than|Than ile karşılaştırma derece eki ister. So long bu yapıyı sağlamaz.
+long as|İlk as eksik olduğundan twice ile başlayan oran kurulamaz.
+the longest of|Bir grup içindeki en uzun öğeyi seçer. Burada her bir çevirinin özgün metne göre uzunluğu anlatılıyor.
+
+Nesneyi bir durumda bırakma|(3)|Kısa metinle uzun metin aynı seviyeden başlarsa sayfalarda kalan alanlara ne olacak?^Dizgi sırasında bazı alanlar boş bırakılacak. Would have to be sonrasında edilgen biçime uygun ve ardından blank sıfatını alabilen bir fiil gerekiyor.
+left|Leave an area blank, bir alanı boş bırakmak demektir. Edilgen biçimi be left blank olur.
+departed|Depart bir yerden ayrılmak anlamıyla geçişsizdir. Sayfadaki alanı boş bırakma yapısını kurmaz.
+remained|Remain blank boş kalmak anlamına gelir. Remain bu anlamda geçişsizdir ve be remained blank denmez.
+occupied|Bir alanın kullanılmış veya dolu olduğunu söyler. Blank ile gereken boş bırakma anlamını vermez.
+vacated|Bir yeri terk etmek veya tahliye etmek için kullanılabilir. Blank sıfatını bu kalıpta tamamlayıcı olarak almaz.
+
+Amaç cümlesi|(4)|Şair numaraları hangi amaçla ekliyor? Boşluktan sonra açık bir özne ve could bulunduğunu gözden kaçırma.^Şairin yaptığı işlem okurun başka bir bölümdeki eş metni bulmasını kolaylaştırıyor. Özneleri farklı iki tam cümle amaç ilişkisiyle bağlanmalı.
+so that|So that readers could locate, numara ekleme amacını okurların yapabileceği işlemle açıklar.
+even if|Okurların diğer metni bulabilmesini bir ödünleme koşulu yapar. Oysa bu, numaralandırmanın hedefidir.
+unless|Okurlar metni bulamadığı takdirde anlamına gelen bir koşul kurar. Numaralar bu ihtimale bağlanmıyor.
+as though|Gerçekliği belirsiz bir benzetme kurar. Burada tasarımın somut amacı açıklanıyor.
+in order to|Ardından yalın fiil beklenir. Readers could locate kendi öznesi olan çekimli bir cümledir.
+
++Kazanımın bedeli|(5)|Yeni düzenlemede tasarruf edilen kaynak ile okur açısından zorlaşan işlemi ayır.^Kâğıt tüketimi azalmış ama iki metni doğrudan karşılaştırmak zorlaşmış. At the … of kalıbında bu olumsuz karşılığı anlatan ismi seç.
+expense|At the expense of, bir kazanımın başka bir konuda ödün verilmesi pahasına sağlandığını anlatır.
+request|At the request of birinin isteği üzerine demektir. Sonraki eylem bir talep sahibi değildir.
+mercy|At the mercy of bir gücün insafına kalmayı anlatır. Düzenlemenin sağladığı yarar ve karşılığındaki kayıp tartışılıyor.
+outset|At the outset of bir dönemin veya işin başlangıcında anlamına gelir. Burada zaman sırası yok.
+forefront|At the forefront of bir alanda öncü olmayı bildirir. Karşılaştırmanın zorlaşması yeni düzenlemenin dezavantajıdır.
+
