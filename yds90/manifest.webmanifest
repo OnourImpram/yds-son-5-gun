@@ -1,0 +1,46 @@
+{
+  "id": "./",
+  "name": "YDS 90 · Çalışma alanı",
+  "short_name": "YDS 90",
+  "lang": "tr",
+  "description": "90 günlük kişisel İngilizce YDS çalışma alanı",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f2",
+  "theme_color": "#153a3b",
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Bugün",
+      "url": "./index.html#bugun"
+    },
+    {
+      "name": "Soru atölyesi",
+      "url": "./index.html#pratik"
+    },
+    {
+      "name": "Kelime kartları",
+      "url": "./index.html#kelime"
+    }
+  ]
+}
