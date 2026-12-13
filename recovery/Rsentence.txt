@@ -152,3 +152,94 @@ the new system made it easier for distant residents to apply from home|İlk cüm
 the largest time savings were reported by those living farthest from the offices|En uzaktakilerin en çok zaman kazanması başlangıçtaki amaçla uyumlu bir sonuçtur.
 every village had the reliable internet access required to use the system|Tüm köylerin gerekli internet erişimine sahip olması hizmetin kullanımını kolaylaştırır. Beklenen engeli ortaya koymaz.
 
++Olumsuzluğun kapsamı|Not all the volunteers who signed up for the weekend survey were available on both days.|Not all ifadesinin herkesi mi yoksa grubun tamamı için ileri sürülen bir iddiayı mı olumsuzladığını kontrol et.^Herkesin iki gün de müsait olduğu bilgisi reddediliyor. Kaç kişinin hangi gün gelebildiği ayrıca belirtilmiyor.
+Hafta sonu araştırmasına kaydolan gönüllülerden bazıları iki günün en az birinde müsait değildi.|En az bir gün müsait olmayanların bulunması, herkesin iki gün de müsait olduğu iddiasını geçersiz kılar.
+Hafta sonu araştırmasına kaydolan gönüllülerin hiçbiri iki gün boyunca müsait değildi.|Not all ifadesini hiçbiri biçiminde aktararak olumsuzluğu grubun her üyesine yayıyor.
+Hafta sonu araştırmasına kaydolan gönüllülerin hepsi yalnızca bir gün müsaitti.|Herkesin tam bir gün müsait olduğunu ekliyor. Kişi başına gün sayısı verilmemiş.
+İki gün de müsait olan gönüllülerin hepsi hafta sonu araştırmasına kaydolmamıştı.|Müsait olanların kaydolup olmadığını konu ediyor. Kaynakta inceleme grubu zaten kaydolanlardır.
+Hafta sonu araştırmasına kaydolan gönüllülerin çoğu iki gün de müsait değildi.|Most anlamına gelecek bir çoğunluk iddiası ekliyor. Not all sayı veya oran vermez.
+
+-Geçmişte iki zaman noktası|By the time the first tenants moved in, the builders had already replaced most of the windows.|İlk kiracıların gelişi ile pencerelerin değiştirilmesini sıraya koy. Most sözcüğünün kapsamına dikkat et.^İlk kiracılar taşındığında pencerelerin çoğunun değişimi zaten tamamlanmıştı. Daha sonra yapılan bir iş veya tüm pencerelerden söz edilmiyor.
+İlk kiracılar taşındığında inşaatçılar pencerelerin çoğunu çoktan değiştirmişti.|Had already replaced taşınmadan önce tamamlanan bir işlemi, most ise pencerelerin çoğunu gösterir.
+İlk kiracılar taşındıktan sonra inşaatçılar pencerelerin çoğunu değiştirmeye başladı.|Değişimin başlangıcını taşınma sonrasına koyarak olay sırasını tersine çeviriyor.
+İlk kiracılar taşındığında inşaatçılar bütün pencereleri çoktan değiştirmişti.|Most of the windows ifadesini tüm pencereler biçiminde genişletiyor.
+İlk kiracıların çoğu taşındığında inşaatçılar pencereleri henüz değiştirmemişti.|Çoğunluk ifadesini kiracılara taşıyor. Ayrıca çoktan tamamlanan işi yapılmamış gösteriyor.
+İnşaatçılar pencerelerin çoğunu değiştirdiğinde ilk kiracılar çoktan taşınmıştı.|Önce gerçekleşen eylemi kiracıların taşınması olarak veriyor. Kaynakta önce pencereler değişmişti.
+
+Birlikte değişim ve gözlem|The more detailed the instructions became, the less willing the children seemed to be to experiment on their own.|İki değişimin yönü ile seemed ifadesinin gözleme kattığı sınırı koru.^Yönergelerdeki ayrıntı artarken çocukların kendi başlarına deneme yapma isteği daha düşük görünüyor. Fiil gerçekleşen deney sayısını vermiyor.
+Yönergeler ayrıntılandıkça çocuklar kendi başlarına deneme yapmaya daha az istekli görünüyordu.|İlk niteliğin artışı, ikincisinin azalışı ve gözlemcinin izlenimi birlikte korunur.
+Yönergeler ayrıntılandıkça çocuklar kendi başlarına deneme yapmaya daha istekli görünüyordu.|Less willing ifadesinin yönünü ters çevirerek isteği artmış gösteriyor.
+Yönergeler daha az ayrıntılı hâle geldikçe çocuklar tek başlarına denemeye daha az istekli görünüyordu.|İlk değişimin yönü ters. Kaynakta yönergeler giderek daha ayrıntılı oluyor.
+Çocuklar kendi başlarına daha az deneme yaptıkları için yönergeler giderek ayrıntılandırıldı.|İzlenimi gerçekleşmiş davranışa çeviriyor ve denemelerin azalmasını yönergelerdeki değişimin nedeni sayıyor.
+Yönergeler ayrıntılandıkça çocukların kendi başlarına deneme yapmayı tamamen bıraktığı anlaşıldı.|İstekteki göreli azalmayı bütün denemelerin sona ermesi gibi aktarıyor. Bu kadar kesin bilgi yok.
+
++Karşıolgusal olasılık|Had the original plans survived, it might have been possible to identify the purpose of the narrow passage.|Had ile başlayan kısmı if ile yeniden kur. Might sözcüğünün bildirdiği kesinlik derecesini koru.^Planların günümüze ulaşması gerçekleşmemiş bir koşul olarak sunuluyor. Bu koşulda bile geçidin amacının saptanması yalnızca olası.
+Özgün planlar günümüze ulaşsaydı dar geçidin işlevini belirlemek mümkün olabilirdi.|Ulaşsaydı gerçekleşmemiş koşulu, mümkün olabilirdi ise ihtimalli sonucu aktarır.
+Özgün planlar günümüze ulaştığı için dar geçidin işlevini belirlemek mümkün oldu.|Koşulu gerçekleşmiş gerekçeye, olasılığı kesinleşmiş bir başarıya çeviriyor.
+Özgün planlar günümüze ulaşsaydı dar geçidin işlevi kesinlikle belirlenmiş olurdu.|Koşulu koruyor fakat might ifadesinin yerine kesinlik getiriyor.
+Dar geçidin işlevi belirlenebilseydi özgün planlar da günümüze ulaşmış olabilirdi.|Koşul ile sonucu yer değiştiriyor. Planların korunması olası saptamaya imkân veren koşuldur.
+Özgün planlar günümüze ulaşmış olsa bile dar geçidin işlevini belirlemek mümkün olmazdı.|Olası çözümü olumsuz ve kesin bir yargıya dönüştürüyor. Kaynakta imkânsızlık bildirilmemiş.
+
+Zaman vurgusu|Only after the tide had gone out did the team notice how far the sand had shifted.|Only after hangi eylemi sınırlıyor? How far ile sorulan unsur zaman mı, mesafe mi?^Suların çekilmesi fark etme anından önce. Fark edilen şey kumun ne kadar uzağa hareket ettiği, hareketin başlangıç zamanı değil.
+Ekip, kumun ne kadar yer değiştirdiğini ancak sular çekildikten sonra fark etti.|Ancak ifadesi gözlemin zamanını sınırlar. How far kumun yer değiştirdiği mesafeye karşılık gelir.
+Ekip, kumun ancak sular çekildikten sonra yer değiştirmeye başladığını fark etti.|Zaman sınırlamasını kumun hareketine taşıyor. Kaynakta sınırlanan, ekibin fark etme anıdır.
+Ekip, sular henüz çekilmeden kumun ne kadar yer değiştirdiğini fark etmişti.|Fark etme eylemini suların çekilmesinden önceye alarak only after anlamını tersine çeviriyor.
+Sular çekildikten sonra kumun neden yer değiştirdiğini yalnızca ekip fark etti.|Only sözcüğünü ekibe bağlar ve mesafe sorusunu nedene dönüştürür.
+Ekip, kumun ne kadar süredir hareket ettiğini ancak sular çekildikten sonra fark etti.|How far mesafe belirtir. Süreyi aktarmak için how long gerekirdi.
+
++Beklenen sonucun tersi|Far from settling the dispute, the discovery of a second signature raised fresh doubts about the painting’s origin.|Far from kalıbını fiziksel uzaklık olarak yorumlama. Bulgu anlaşmazlığı ve kuşkuları nasıl etkiliyor?^İkinci imzanın bulunması beklenen çözümü getirmiyor, üstelik tablonun kökeniyle ilgili yeni şüpheler yaratıyor.
+İkinci bir imzanın bulunması, anlaşmazlığı çözmek şöyle dursun, tablonun kökeni hakkında yeni kuşkular doğurdu.|Şöyle dursun kalıbı beklentinin boşa çıkmasını, yeni kuşkular doğurdu ise bulgunun etkisini karşılar.
+İkinci bir imzanın bulunması anlaşmazlığı sona erdirdi ancak tablonun kökeni hakkında bazı kuşkular kaldı.|Anlaşmazlığın çözüldüğünü bildirir. Far from settling özellikle bu sonucu reddediyor.
+Tablonun kökeni hakkında yeni kuşkular doğması, ikinci bir imzanın bulunmasına ve anlaşmazlığın çözülmesine yol açtı.|Kuşkuları bulgunun nedeni yapar ve anlaşmazlığı çözüme kavuşturur. İki ilişki de değişmiş.
+İkinci bir imzanın bulunması anlaşmazlığı çözmese de tablonun kökenine ilişkin kuşkuları büyük ölçüde giderdi.|Kuşkuların azaldığını söylüyor. Raised fresh doubts yeni kuşkuların ortaya çıktığını anlatır.
+Anlaşmazlığı çözmek amacıyla tablonun kökeninden kuşkulananlar ikinci bir imza aramaya başladılar.|İmza bulunmuşken henüz arama aşamasından söz ediyor. Kaynakta kimlerin ne amaçla aradığı yok.
+
+Gruplar arası olasılık|People who had attended the introductory session were more likely to complete the course than those who had not.|İki grubun hangi özelliğe göre ayrıldığını ve hangi sonucun olasılık olarak karşılaştırıldığını belirle.^Grupları tanıtım oturumuna katılım ayırıyor. Karşılaştırılan, her grupta kursu tamamlama olasılığı. Mutlak sayılar veya kesin bir neden verilmemiş.
+Tanıtım oturumuna katılanların kursu tamamlama olasılığı katılmayanlara göre daha yüksekti.|Katılım durumuyla tanımlanan iki grubun kursu bitirme olasılıklarını doğru yönde karşılaştırır.
+Kursu tamamlayanların tanıtım oturumuna katılma olasılığı tamamlamayanlara göre daha yüksekti.|Koşullandırılan grup ile ölçülen sonucu değiştiriyor. Kaynak cümlede gruplar kursu bitirip bitirmemeye göre kurulmamış.
+Tanıtım oturumuna katılmayanların kursu tamamlama olasılığı katılanlara göre daha yüksekti.|More likely ifadesinin hangi gruba ait olduğunu tersine çeviriyor.
+Tanıtım oturumuna katıldığı için kursu tamamlayanların sayısı katılmayanların sayısından fazlaydı.|Olasılık yerine kişi sayısı karşılaştırıyor ve katılımı tamamlamanın doğrudan nedeni olarak sunuyor.
+Tanıtım oturumuna katılan herkes kursu tamamlarken katılmayanların yalnızca bir bölümü bitirdi.|Yüksek olasılığı yüzde yüz başarı sayıyor. Her iki grubun kesin tamamlanma oranları verilmemiş.
+
+Olası koşul ve düşük beklenti|Even if the price of paper falls, the publisher is unlikely to lower the price of the book this year.|İki farklı fiyatı ve düşüşlerinin hangi kesinlik düzeyinde anlatıldığını ayır.^Kâğıdın ucuzlaması varsayımsal bir koşul. Böyle olsa bile yayınevinin kitap fiyatını bu yıl düşürmesi düşük olasılıklı görülüyor.
+Kâğıt fiyatı düşse bile yayınevinin bu yıl kitabın fiyatını indirmesi pek olası değil.|Düşse bile koşulu ve pek olası değil yargısı, iki ayrı fiyatın durumunu doğru biçimde aktarır.
+Kâğıt fiyatı düştüğü hâlde yayınevi bu yıl kitabın fiyatını indirmeyeceğini açıkladı.|Koşulu gerçekleşmiş olaya çevirir. Ayrıca yayınevinin bir açıklama yaptığı bilgisi eklenmiş.
+Yayınevinin bu yıl kitabın fiyatını indirmesi için kâğıt fiyatının düşmesi yeterli olacaktır.|Kâğıdın ucuzlamasını yeterli bir koşul sayar. Kaynakta bu durumda bile indirim düşük olasılıklı.
+Kâğıt fiyatı düşmese bile yayınevinin bu yıl kitabın fiyatını indirmesi büyük olasılık.|Hem koşulun işaretini hem de sonucun olasılık yönünü değiştiriyor.
+Yayınevi bu yıl kitabın fiyatını indirse bile kâğıt fiyatının düşmesi pek olası değil.|Kitap indirimiyle kâğıt fiyatı düşüşünün koşul ve sonuç rollerini tersine çeviriyor.
+
+Devrik zaman ifadesi|Hardly had the engineers completed the first inspection when a second fault was reported.|Hardly … when kalıbı olaylar arasındaki süreyi nasıl sınırlandırıyor? Reported fiilinin öznesine dikkat et.^İlk denetimin bitişini hemen bir başka arıza bildirimi izliyor. İkinci arızanın oluştuğu an veya kimin bildirdiği belirtilmiyor.
+Mühendisler ilk denetimi henüz bitirmişti ki ikinci bir arıza bildirildi.|Henüz bitirmişti ki iki olayın art arda geldiğini, bildirildi edilgenliği korur.
+İkinci bir arıza bildirildiğinde mühendisler ilk denetime henüz başlamamıştı.|Denetim bitmek üzere bile değilmiş gibi gösterir. Kaynakta denetim yeni tamamlanmış.
+Mühendisler ilk denetimi güçlükle tamamlayabildikleri için ikinci bir arıza bildirdiler.|Hardly sözcüğünü güçlükle olarak yorumlayıp zaman bağını nedene çevirir. Bildiren tarafı da ekler.
+Mühendisler ilk denetimi bitirdikten uzun süre sonra ikinci bir arıza bildirildi.|Olay sırasını korur ama araya uzun bir süre koyarak hardly … when kalıbının yakınlığını kaybeder.
+İkinci arıza bildirilir bildirilmez mühendisler ilk denetimi tamamladı.|İki eylemin hemen art arda gerçekleşmesini korusa da sırasını değiştiriyor.
+
++Kesişim ve miktar sınırı|Fewer than half of the houses inspected required repairs to both the roof and the foundations.|Fewer than ifadesinin sınırı içerip içermediğini ve both … and ile sayılan evlerin hangi işlemlere ihtiyaç duyduğunu kontrol et.^Yalnızca incelenen evler sayılıyor. Hem çatı hem temel onarımı gerekenlerin bu grup içindeki payı yarının altında.
+İncelenen evlerin yarısından azında hem çatının hem de temellerin onarılması gerekiyordu.|Yarıdan az sınırı ile iki onarım türünün aynı evde gerekmesi birlikte korunur.
+İncelenen evlerin en fazla yarısında hem çatının hem de temellerin onarılması gerekiyordu.|En fazla yarısı tam yarıyı da içerir. Fewer than half bu eşitliği dışarıda bırakır.
+İncelenen evlerin yarısından azında çatının veya temellerin onarılması gerekiyordu.|Veya tek bir onarımın yeterli olmasına izin verir. Both … and iki onarımın birlikte gerektiği evleri sayıyor.
+Çatısı onarılan evlerin yarısından azında temellerin de onarılması gerektiği görüldü.|Paydayı incelenen bütün evlerden çatısı onarılan evlere çeviriyor. Ayrıca çatı onarımını gerçekleşmiş sayıyor.
+İncelenen evlerin yarısından fazlasında ne çatının ne de temellerin onarılması gerekiyordu.|Her iki onarımın birlikte gerekmemesi, hiçbirine gerek olmaması anlamına gelmez. Tek onarım gerektiren evler de olabilir.
+
+Geçmiş alışkanlık ve süreklilik|The village used to hold its market on Fridays, but it has been held on Sundays since the railway station closed.|Cuma ve pazar günlerini hangi dönemlerle eşleştirmek gerekiyor? Since bir başlangıç mı yoksa bitiş mi veriyor?^Eskiden cuma olan pazar günü, istasyonun kapanmasından bugüne kadar haftanın başka bir gününe geçmiş. Nedensellik ayrıca ileri sürülmüyor.
+Köy pazarı eskiden cumaları kurulurdu ama tren istasyonu kapandığından beri pazar günleri kuruluyor.|Used to geçmiş alışkanlığı, has been held … since ise kapanıştan bu yana süren düzeni aktarır.
+Köy pazarı eskiden pazar günleri kurulurdu ama tren istasyonu kapandığından beri cumaları kuruluyor.|İki dönemin günlerini birbirine karıştırır. Önceki düzen cuma, güncel düzen pazar günüdür.
+Köy pazarı tren istasyonu kapanana kadar pazar günleri kurulurdu, daha sonra cuma gününe alındı.|Pazar gününü kapanıştan önceye yerleştirir. Since sonrasındaki olay yeni düzenin başlangıcı.
+Köy pazarı cuma günleri kurulduğu için tren istasyonu kapatıldı ve pazar günleri hizmete ara verildi.|Pazar gününü istasyonun kapanma nedeni gibi gösterir ve sonrasında pazarın kurulmadığını ekler.
+Köy pazarı eskiden cumaları kurulurdu ama tren istasyonu kapanırsa pazar günleri kurulacak.|Gerçekleşen kapanışı gelecekteki bir koşula, sürmekte olan düzeni ise plana dönüştürüyor.
+
++Çıkarım ve önceki eylem|The earliest copies of the poem appear to have circulated privately for several years before they were printed.|Appear to have hangi kesinlik derecesini bildiriyor? Önce elden ele dolaşım mı, basım mı var?^İlk nüshaların yıllarca sınırlı bir çevrede dolaştığına dair bir çıkarım sunuluyor. Bu dönem baskıdan önce.
+Şiirin ilk nüshaları basılmadan önce birkaç yıl özel çevrelerde elden ele dolaşmış görünüyor.|Görünüyor ihtiyatlı çıkarımı, basılmadan önce ise aktarımın basımdan daha erken olduğunu gösteriyor.
+Şiirin ilk nüshaları basıldıktan sonra birkaç yıl özel çevrelerde elden ele dolaşmış görünüyor.|Çıkarım ifadesini korur fakat özel dolaşım dönemini basımdan sonraya alır.
+Şiirin ilk nüshalarının basılmadan önce birkaç yıl özel çevrelerde dolaştığı kesin olarak kanıtlandı.|Appear to have bir izlenim veya çıkarım bildirir. Kesin ispat iddiasını desteklemez.
+Şiirin ilk nüshaları özel çevrelerde birkaç yıl dolaştıktan sonra basılmadan ortadan kaybolmuş görünüyor.|Nüshaların kaybolduğunu ekler. Kaynak metin basımın gerçekleştiğini bildiriyor.
+Şiirin ilk nüshaları basılmadan önce birkaç yıl boyunca herkesin erişimine açık tutulmuş görünüyor.|Privately ile bildirilen sınırlı dolaşımın yerine herkese açık erişim getirir.
+
+İki özneye yayılan olumsuzluk|Neither the manager nor her assistants knew which of the two machines had been running overnight.|Neither … nor hangi kişilerin bilgisini olumsuzluyor? Soru makine sayısıyla mı yoksa hangisi olduğuyla mı ilgili?^Müdür de yardımcıları da cevabı bilmiyor. Bilinmeyen, iki makineden hangisinin gece boyunca çalışmış olduğudur.
+İki makineden hangisinin gece boyunca çalıştığını ne müdür biliyordu ne de yardımcıları.|Olumsuzluk iki özneyi de kapsıyor ve dolaylı soru iki seçenekten hangisine ilişkin olduğunu koruyor.
+İki makineden hangisinin gece boyunca çalıştığını müdür biliyordu ama yardımcıları bilmiyordu.|Müdürü bilgi sahibi yapıyor. Neither ile başlayan yapı müdürü de olumsuzluğa dâhil eder.
+Gece boyunca iki makinenin de çalışmadığını ne müdür biliyordu ne de yardımcıları.|Hangi makinenin çalıştığına dair sorunun yerine her ikisinin de çalışmadığı iddiasını koyuyor.
+Müdür de yardımcıları da gece boyunca kaç makinenin çalıştığını bilmiyordu.|Which of the two machines bir kimlik sorusudur. Kaç tane çalıştığı sorusuna dönüşmemeli.
+İki makineden hangisinin gece boyunca çalışacağını ne müdür biliyordu ne de yardımcıları.|Geceki çalışmayı geçmişteki bilgi anına göre geleceğe taşıyor. Had been running önceki bir süreci bildirir.
+
