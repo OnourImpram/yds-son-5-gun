@@ -129,3 +129,157 @@ test('Real corpus renders all routes, all ten lessons, four forms and 326 scored
   const restored=sessions.parseBackup({...sample('Ada'),progress:ui.state},context);
   assert.equal(restored.progress.attempts.length,326);
 });
+
+test('Hints and blank disclosures count as exposure without credit for a fresh solution',async()=>{
+  const {ui,page,hit,handlers}=await setup();
+  ui.beginQuiz('adaptive',{count:3});page('pratik');
+  const [hinted,skipped,untouched]=ui.state.run.ids;
+  await hit('hint');await hit('finish');
+  assert.equal(ui.state.attempts.length,0);
+  assert.equal(ui.state.exposed[hinted],ui.state.lastRun.endedAt);
+  assert.equal(ui.state.exposed[skipped],undefined);
+  const disclose=(dataset,open=true)=>handlers.toggle({target:{open,isConnected:true,dataset}});
+  disclose({solution:skipped},false);
+  assert.equal(ui.state.exposed[skipped],undefined);
+  disclose({solution:skipped});
+  assert.ok(Date.parse(ui.state.exposed[skipped]));
+  assert.equal(ui.state.exposed[untouched],undefined);
+  await hit('retry-missed');await hit('choice',{choice:'0'});await hit('finish');
+  assert.equal(engine.summarize(ui.state,ui.bank).firstTotal,0);
+
+  ui.confirmExam('D');await hit('start-exam');page('pratik');
+  const [,resultBlank,historyBlank]=ui.state.run.ids;
+  await hit('finish');
+  const seen=()=>engine.buildSimulation(ui.bank,ui.state,{form:'D'}).seenCount;
+  assert.equal(ui.state.lastRun.answers[resultBlank].submitted,true);
+  assert.equal(seen(),1);
+  disclose({solution:resultBlank});assert.equal(seen(),2);
+  disclose({solution:resultBlank});assert.equal(seen(),2);
+  ui.analytics='history';assert.match(page('ilerleme'),/data-history-solution/);
+  disclose({historySolution:historyBlank});assert.equal(seen(),3);
+  assert.equal(ui.state.attempts.filter(a=>a.mode==='simulation').length,80);
+});
+
+test('A damaged device snapshot cannot be silently replaced and a competing tab wins over stale writes',async()=>{
+  const broken='{"profile":{"displayName":';
+  const {ui,page,storage,handlers}=await setup({guest:broken});
+  assert.equal(ui.corrupt,true);
+  assert.equal(await ui.scheduleSave(),false);
+  assert.equal(storage.get(key),broken);
+  page('ayarlar');await ui.readBackup(file(sample('Recovered')));
+  assert.ok(ui.pendingImport);
+  await ui.restoreBackup();
+  assert.equal(ui.corrupt,false);
+  assert.equal(JSON.parse(storage.get(key)).profile.displayName,'Recovered');
+  const other=JSON.stringify({profile:{displayName:'Elsewhere'},progress:sample('Other').progress});
+  storage.set(key,other);
+  handlers.storage({key,newValue:other});
+  assert.equal(ui.conflict,true);
+  ui.profile.displayName='My changes';
+  assert.equal(await ui.scheduleSave('account'),false);
+  assert.equal(ui.unsaved(),true);
+  assert.equal(storage.get(key),other);
+  assert.equal(ui.profile.displayName,'My changes');
+});
+
+test('An older file read cannot replace a newer selection or survive an account change',async()=>{
+  const {ui,page}=await setup();
+  page('ayarlar');
+  const late=deferred(),first=ui.readBackup({size:90,text:()=>late.promise});
+  await ui.readBackup(file(sample('New file')));
+  late.resolve(JSON.stringify(sample('Stale file')));await first;
+  assert.equal(ui.pendingImport.profile.displayName,'New file');
+  const invalid=sample('Damaged');invalid.progress.reviews={V001:{due:'invalid'}};
+  await ui.readBackup(file(invalid));assert.equal(ui.pendingImport,null);
+  const switched=deferred(),pending=ui.readBackup({size:90,text:()=>switched.promise});
+  await ui.openAccount({...member});
+  switched.resolve(JSON.stringify(sample('Other account')));await pending;
+  assert.equal(ui.pendingImport,null);
+  assert.equal(ui.profile.displayName,'Test member');
+});
+
+async function until(check){
+  for(let i=0;i<25;i++){
+    if(check())return;
+    await Promise.resolve();
+  }
+  assert.fail('expected asynchronous operation to start');
+}
+
+test('Cloud edits coalesce before sending, serialize revisions and never touch guest storage',async()=>{
+  const writes=[],first=deferred();
+  const {ui,actions,storage,handlers}=await setup({api:{
+    getSession:async()=>({...member}),
+    saveProgress:(state,revision)=>{writes.push({state,revision});return first.promise;},
+    saveAccount:async(profile,state,pr,sr)=>{
+      writes.push({profile,state,pr,sr});
+      return {profile:{revision:pr+1},progress:{revision:sr+1}};
+    }
+  }});
+  assert.equal(ui.unsaved(),false);
+  ui.state.notes={1:'first'};const initial=ui.scheduleSave();
+  ui.state.notes[1]='coalesced';ui.scheduleSave();
+  await until(()=>writes.length===1);
+  assert.equal(writes[0].state.notes[1],'coalesced');assert.equal(writes[0].revision,9);
+  ui.state.notes[1]='next';ui.scheduleSave();
+  ui.profile.displayName='Edited';const second=ui.scheduleSave('account');
+  assert.equal(writes.length,1);assert.equal(ui.pending,2);
+  let prompts=0;const unload={preventDefault(){prompts++;}};
+  handlers.beforeunload(unload);assert.equal(prompts,1);
+  first.resolve({revision:10});await initial;await second;
+  assert.equal(writes.length,2);assert.equal(writes[0].state.notes[1],'coalesced');
+  assert.equal(writes[1].state.notes[1],'next');assert.equal(writes[1].profile.displayName,'Edited');
+  assert.equal(writes[1].pr,4);assert.equal(writes[1].sr,10);
+  assert.equal(ui.progressRev,11);assert.equal(ui.profileRev,5);
+  assert.equal(ui.pending,0);assert.equal(ui.unsaved(),false);
+  handlers.beforeunload(unload);assert.equal(prompts,1);
+  assert.equal(actions.length,0);assert.equal(storage.has(key),false);
+});
+
+test('Confirming a cloud restore waits for one atomic save and leaves the previous document on rejection',async()=>{
+  for(const accepted of [true,false]){
+    const result=deferred(),writes=[];
+    const {ui,page,actions,hit}=await setup({api:{
+      getSession:async()=>({...member}),
+      saveAccount:(profile,progress,pr,sr)=>{
+        writes.push({profile,progress,pr,sr});return result.promise;
+      }
+    }});
+    page('ayarlar');const original=ui.state;
+    await ui.readBackup(file(sample('Restored member')));
+    const restore=hit('confirm-import');
+    await until(()=>writes.length===1);
+    assert.equal(ui.restoreBusy,true);assert.equal(ui.profile.displayName,'Test member');
+    assert.equal(writes[0].pr,4);assert.equal(writes[0].sr,9);assert.equal(ui.state,original);
+    if(accepted)result.resolve({profile:{revision:5},progress:{revision:10}});
+    else result.reject(Object.assign(new Error('Conflict'),{code:'CONFLICT'}));
+    await restore;
+    assert.equal(ui.restoreBusy,false);
+    if(accepted){
+      assert.notEqual(ui.state,original);assert.equal(ui.profile.displayName,'Restored member');
+      assert.equal(ui.progressRev,10);assert.equal(ui.profileRev,5);
+    }else{
+      assert.equal(ui.state,original);assert.equal(ui.profile.displayName,'Test member');
+      assert.equal(ui.blocked,true);assert.equal(ui.progressRev,9);
+      await hit('retry-save');assert.equal(writes.length,1);
+    }
+    assert.equal(actions.length,0);
+  }
+});
+
+test('Cross-tab logout removes private markup before a delayed write completes',async()=>{
+  const result=deferred();
+  let sent=false;
+  const {ui,page,nodes,actions,storage,handlers}=await setup({api:{
+    getSession:async()=>({...member}),saveProgress:()=>{sent=true;return result.promise;}
+  }});
+  assert.match(page('hesap'),/Test member/);
+  const saving=ui.scheduleSave();await until(()=>sent);
+  handlers['yds-account-changed']();
+  assert.equal(nodes.main.innerHTML,'');assert.equal(nodes.sidebar.innerHTML,'');
+  assert.equal(nodes.topbar.innerHTML,'');assert.equal(nodes.overlay.innerHTML,'');
+  result.resolve({revision:10});await saving;
+  assert.equal(ui.identity,null);assert.equal(ui.profile.displayName,undefined);
+  assert.equal(ui.progressRev,0);assert.equal(ui.pending,0);
+  assert.equal(storage.has(key),false);assert.deepEqual(actions,['reload']);
+});
