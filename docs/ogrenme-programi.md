@@ -1,39 +1,82 @@
-# YDS çalışma programı ve puanların yorumu
+# YDS çalışma programı ve sonuçların yorumu
 
-Program 90 takvim günü sürer. Başlangıç tarihi ve günlük süre kişiye aittir. Gün 45 ve 80, her biri 80 soru ve 180 dakika içeren tam denemelere ayrılmıştır. Diğer 88 günde kart, ders, soru çözümü ve hata notu görevleri vardır. Bu günlerdeki görev sürelerinin toplamı profildeki günlük süreye eşittir. İki deneme için ayrı bir üç saatlik oturum gerekir.
+İlk gün kısa taramayla başlayın. Soruları ipucu açmadan yanıtlayın. Bir yanlışa döndüğünüzde doğru seçeneği bulduktan sonra sizi yanıltan sözcüğü ve o seçeneği eleyen kanıtı da yazın. Uygulama yeni soruları, önceki hataları ve zamanı gelen tekrarları bu çalışma düzenine göre seçer.
 
-| Günler | Çalışmanın odağı | Öğrencinin üreteceği çıktı |
+## Takvim
+
+Program 90 takvim günü sürer. Gün sınırları İstanbul saatine göre belirlenir. Yeni planda 24, 45, 64 ve 80. günler sırasıyla A, B, C ve D formlarına ayrılmıştır. Her deneme için 80 soru ve 180 dakikalık tek oturum bulunur. Bu dört günde profilinizdeki günlük süre yerine deneme süresi geçerlidir.
+
+| Günler | Odağınız | Çalışma sonunda yapabilecekleriniz |
 | --- | --- | --- |
-| 1–10 | Tanılama ve temel | Kararı belirleyen yapı, sözcük veya kanıtı gösterme |
-| 11–28 | Yapı ve anlam | Bir seçeneği kiplik, kapsam veya bağlaç farkıyla eleme |
-| 29–48 | Çıkarım ve aktarım | Bir metindeki kuralı yeni bağlamda kullanma ve Form A’yı çözme |
-| 49–68 | Karışık ve süreli çalışma | İki yakın seçeneği karşılaştırma ve bir hata için düzeltme gerekçesi yazma |
-| 69–84 | Deneme ve hata onarımı | Form B’yi çözme ve iki yanlışın kaynağını açıklama |
-| 85–90 | Son pekiştirme | Önceden görülen bir hatayı açıklamayı açmadan yeniden çözme |
+| 1–10 | Tanılama ve temel | Kararınızı belirleyen sözcüğü, yapıyı veya metin kanıtını gösterin. |
+| 11–28 | Yapı ve anlam | Yakın bir seçeneği kiplik, kapsam veya bağlaç üzerinden eleyin. 24. gün Form A’yı çözün. |
+| 29–48 | Çıkarım ve aktarım | Öğrendiğiniz kuralı farklı bir bağlamda uygulayın. 45. gün Form B’yi çözün. |
+| 49–68 | Karma ve süreli çalışma | İki yakın seçenek arasındaki belirleyici farkı süre tutarak bulun. 64. gün Form C’yi çözün. |
+| 69–84 | Deneme ve hata onarımı | 80. gün Form D’yi çözün. İki hatanızın nedenini ve zamanı nasıl kullandığınızı yazın. |
+| 85–90 | Son pekiştirme | Önceden yanıldığınız bir soruyu açıklamayı açmadan yeniden çözün. |
 
-Her deneme günü dışındaki güne iki kart atanmıştır. Böylece 176 kartın tamamı bir kez gündeme gelir. Önceden çalışılan kartların vadesi ayrıca izlenir. Bir kelimenin görülmesi, bağımsız üretilebildiğinin kanıtı sayılmaz. Başlangıçtan 90 gün sonra hedef sınava hâlâ zaman varsa uygulama, aradaki günler için vadesi gelen kartları ve hata defterini kullanan kısa bir tekrar önerir. Hedef sınavın tarihini güncel takvimden denetleyin. [ÖSYM sınav takvimi](https://osym.gov.tr/Sayfa/SinavTakvimi)
+Normal çalışma günlerinde kart, ders, soru çözümü ve kısa hata notu için ayrılan sürelerin toplamı profilinizdeki günlük süreye eşittir. Örneğin 45 dakikalık ilk günün 7 dakikası kartlara, 12 dakikası derse, 21 dakikası sorulara ve 5 dakikası hata notuna ayrılır. 29. günden itibaren aynı süre 7, 8, 25 ve 5 dakika olarak bölünür. Çok kısa bir günde tüm çalışmayı tek oturuma sığdırmak için taramayı küçük gruplar hâlinde tamamlayabilirsiniz.
 
-## Ölçüm ve seçim kuralları
+Dört deneme dışındaki 86 güne toplam 176 farklı sözcük kartı atanır. 22, 44, 68 ve 90. günlerde üçer, diğer çalışma günlerinde ikişer yeni kart vardır. Önceki kartların tekrarları ayrıca planlanır. Gün içinde tamamladığınız kartlar tekrar açıldığında da günlük hedefe sayılır.
 
-- Genel ilk yanıt doğruluğunun paydası, önceden yanıtlanmamış maddelerdeki yardımsız ilk denemelerdir. Yanlışlar ve denemede teslim edilen boş sorular paydada kalır. İlk denemede ipucu kullanılmışsa bu soru daha sonraki bir doğru yanıtta da ilk bağımsız doğruya dönüşmez.
-- Bir beceride henüz ölçüm yoksa doğruluk boş gösterilir. Kişinin hesabına eklediği bir eski sınav dökümü yalnızca çalışma önceliğine sınırlı katkı yapabilir. Eski sınavdaki cevaplar yeni platform denemelerine eklenmez.
-- Seçim kuralı, becerinin gözlenen hata oranını iki başlangıç gözlemiyle yumuşatır. Eski dökümün tür başına ağırlığı gözlem sayısının dörtte biri ve en fazla üç eşdeğer gözlemdir. Az gözlem, son sekiz gündeki hatalar ve hedefe kalan fark önceliği yükseltir. Bu değer yalnızca çalışma sırasını belirler.
-- Karma pratik, vadesi gelen sorularla görülmemiş sorulara yer açar ve tek beceride yığılmayı azaltır. Tanı seti ile iki deneme formu rutin havuzun dışında tutulur. Seçilen ortak pasaj maddeleri birlikte ve özgün sırada açılır.
-- Kart veya soru yanlışsa yeniden çalışma 10 dakika sonra gelir. İpucu alınan başarı en çok 30 dakika, zor hatırlanan başarı bir gün aralık üretir. Bağımsız başarılar 1, 3, 7, 14, 30, 60 ve 90 günlük basamaklarda ilerler. Kolay olarak değerlendirilen bağımsız yanıtta basamak aralığı 1,25 ile çarpılır. Vadesi gelmeden tekrarlamak daha uzun basamağa geçirmez. Bu süreler tasarım kararlarıdır.
-- Tam formun ham yüzlük karşılığı, doğru sayısının 80’e bölünüp 100’le çarpılmasıyla elde edilir. İki form özgün öğretim içeriğidir. Madde güçlükleri deneysel olarak kalibre edilmemiştir. Platformdaki yüzdelerden bir resmî YDS sonucu veya başarı olasılığı hesaplanmaz.
+Önceki sürümden gelen planınızda görev kaydı, not, günlük kart çalışması veya plan görevine bağlı oturum varsa 45. gündeki A ve 80. gündeki B yerinde kalır. Böylece kaydedilmiş bir görevin içeriği başka bir güne kaymaz. C ve D formlarını ayrıca açabilirsiniz. Henüz bir göreve bağlanmamış soru ve kart geçmişi tek başına eski takvimi korumayı gerektirmez.
 
-## İçerik ve modül sözleşmesi
+Bir gün atladığınızda takvim ilerler. Tamamlanmamış geçmiş günler arasından öncelikle son yarım gün, yoksa en yakın eksik gün önerilir. Program bittikten sonra profilinizdeki sınav tarihine hâlâ zaman varsa, aradaki günler için kart ve hata notlarına dayalı kısa bir tekrar önerisi görünür. Tarihi [ÖSYM sınav takviminden](https://osym.gov.tr/Sayfa/SinavTakvimi) kontrol edin.
 
-- Önceki kitabın [180 sorusu](../kaynak/assessment.json), [176 kelime kartı](../kaynak/vocabulary.json), [32 ek ayrım sorusu ve sözcük alıştırmaları](../kaynak/enrichment_v2.json) ve [çözümlü örnek–transfer çiftleri](../kaynak/study.json) özgün kaynak dosyalarında durur.
-- Yeni içerikte [105 özgün soru](../yds90/content/questions.json) ve [10 Türkçe çözüm dersi](../yds90/content/lessons.json) bulunur. 105 sorunun 80’i sabit Form B’dir. 25’i bağımsız çalışmaya ayrılmıştır. Birlikte yüklenen kaynaklar 317 çoktan seçmeli madde içerir. Örnek senaryolar kurgusaldır.
-- [Öğrenme motoru](../yds90/engine.js) depolama işlemi yapmaz. `createProgress` ilk durumu, `buildBank` normalleştirilmiş bankayı oluşturur. `selectPractice`, `dayPlan`, `bridgePlan`, `buildSimulation`, `dueReviews` ve `summarize` durumu okur. `recordAttempt`, `recordReview` ve `completeTask` yeni bir durum döndürür. Çağıran uygulama bu yeni durumu kullanıcının hesabında veya cihazında saklar.
-- `recordAttempt` için `choice` sıfır tabanlı şık dizinidir. `null` boş yanıtı gösterir. `hinted`, `confidence` (0–3), `elapsedMs`, `errorCode`, `attemptId`, `viewed`, `mode` ve `at` isteğe bağlıdır. Aynı `attemptId` tekrar gönderilirse deneme ikinci kez yazılmaz. `recordReview` dereceleri 0 yanlış, 1 zor/yardımlı, 2 bağımsız ve 3 kolay bağımsızdır. İpucu kullanılan dereceler 1 ile sınırlanır.
-- Soru nesnesi, `id`, `type`, `skill`, `stem`, `options`, `answer`, seçenek sırasıyla eşleşen `explanations`, `rationale`, `source`, `form`, `passage` ve `groupId` taşır. `buildSimulation` form maddelerine önceki teması gösteren `seen` alanını ekler. Yeni bir form üretmek amacıyla pasajlar veya sorular karıştırılmaz.
+## Hangi sorular seçiliyor?
 
-Doğrulamak için `node --test yds90/tests/engine.test.mjs` komutunu çalıştırın.
+- Tarama 20 sorudan oluşur. Kısa setlerde önce farklı türlere yer verilir. Yarım bıraktığınızda henüz seçenek işaretlemediğiniz sorular öne çıkar. Taramanın 11 sorusu dil bilgisidir ve cloze sorusu yoktur. Tarama yüzdesini tam deneme sonucuyla doğrudan karşılaştırmayın.
+- Yeni planın deneme dışındaki tek sayılı günlerinde, özellikle bağımsız ilk seçimlerinizde zorlandığınız bir türe odaklanılır. Aynı günkü tarama bu önceliği değiştirebilir. Rutin pratikteki yeni yanıtlar ertesi günden itibaren ders seçiminde kullanılır. Çift sayılı çalışma günlerinde on ders dönüşümlü olarak yer alır ve farklı soru türleri birlikte çalışılır.
+- Odaklı sette seçilen tür için hedef yaklaşık %55, karma sette yaklaşık %25’tir. Hazır tekrarlar, kalan sorular ve set büyüklüğü gerçek dağılımı değiştirir. Bir türü elle seçtiğinizde yalnızca o tür gelir. Aynı pasajdan seçilmiş maddeler yan yana ve özgün sırada gösterilir.
+- Normal pratikteki 377 soru, tarama ve deneme formlarından ayrı tutulur. Vadesi gelen tekrarlar ile kalan günlere ayrılan yeni sorular birlikte seçilir. Henüz yeterli tekrar yoksa ilk setlerde daha fazla yeni soru görebilirsiniz. Banka sınırlıdır. Ek oturumlar, tek türde yoğun çalışma veya yüksek tempo yeni soruları daha erken tüketebilir.
+- Başlangıçta bir okuma sorusu için 3 dakika, diğer türlerde soru başına 2 dakika 15 saniye ayrılır. Bir türde en az üç geçerli süre biriktiğinde son 12 uygun ilk seçimin ortanca süresi kullanılır. Bir saniyeden kısa veya 15 dakikadan uzun süreler dışarıda kalır. Planlamada kullanılan süre soru başına 1,5–4 dakika arasında tutulur. Soru sayısı sınırlıysa kalan sürede iki çeldiriciyi kendi cümlelerinizle açıklayın.
 
-## İçerik denetimi
+## Sonuçları okuma
 
-Yeni 105 maddenin doğru seçeneği kökü ve varsa ortak pasajı ile karşılaştırıldı. B41’in İngilizce karşılığından Türkçe kaynakta belirtilmeyen fail çıkarıldı. P11 ve P12’de ödünç alan kişi sayısı ile kullanım dönemi sayısı ayrıldı. P23’te geçmişe ilişkin güçlü çıkarım her iki ifadede de korundu. B33’te bir negatifin bulunmasıyla üzerindeki izin gözlemlenmesi ayrıldı. B66’da ortalama puan ile birincilik oyu farklı çevirilere açıkça bağlandı. Okuma ve paragraf sorularındaki bazı çeldiriciler, metinde anılan ayrıntıyı yanlış zamana, kişiye, nedene veya kapsama bağlayan seçeneklerle değiştirildi.
+**İlk yanıt doğruluğu.** Paydada, daha önce yanıtlanmamış ve çözümü gösterilmemiş sorulardaki yardımsız ilk teslimler bulunur. Yanlışlar ve teslim edilen boşlar bu paydaya girer. İlk çözümde ipucu alınmışsa sonraki doğru yanıt da bağımsız ilk doğruya dönüşmez. Tam denemede hiç açılmadan boş kalan soru ham sonuca yansır. Daha önce görülmüş soru sayısına eklenmez ve tek başına bir tekrar başlatmaz.
 
-Dört cloze pasajı doğru seçenekler yerleştirilerek baştan sona okundu. Otomatik test her boşluğun bir kez geçtiğini, beş maddelik grubun sırasına uyduğunu ve tüm boşlukların doldurulduğunu kontrol eder. Ayrı bir test, rutin havuz boşsa tanı veya deneme formundan madde alınmasını engeller. Her gün 10 sorunun doğru yanıtlandığı sabit tohumlu örnek koşuda ilk 15 gün içinde 94 farklı pratik maddesi görüldü. Bu sonuç seçim kuralını sınayan bir örnektir; kişinin öğreneceği madde sayısı için tahmin üretmez.
+**Tür önceliği.** Boş bırakılan sorular türde hata kanıtı olarak kullanılmaz. İlk bağımsız seçimlerdeki hata oranını hesaplarken az sayıdaki yanıtın etkisini sınırlamak için bir doğru ve bir yanlış ağırlığı eklenir. Varsa önceki sınav dökümünün tür başına ağırlığı soru sayısının dörtte biri, en fazla üç eşdeğer yanıttır. Bu ağırlıklar rapordaki soru veya doğru sayısını değiştirmez. Son sekiz gündeki düzeltilmemiş yanlışlar, özellikle yüksek güvenle yapılanlar, önceliği artırır. Tek bir yanlışın ardından gelen düzeltme bu geçici etkiyi kaldırır. En az üç bağımsız yanıtta hedefin altında kalınması daha uzun süreli odak seçiminde de dikkate alınır.
+
+**Haftalık özet.** Bugün dâhil son yedi İstanbul takvim gününü kapsar. Geçen haftadan önce gördüğünüz bir soruyu bu hafta yeniden çözerseniz tekrar sayılır. İpucuyla tekrar edilen bir soru hem tekrar hem yardım sayısına girebilir. Bu sayıları toplayarak toplam çözüm sayısı elde edemezsiniz. Aktif gün sayısı, en az bir soru teslim edilmiş günleri gösterir. Yalnızca kart çalışılan bir gün bu sayıya eklenmez.
+
+**Sonraki adım.** Vadesi gelmiş yanlış, boş, yardımlı veya düşük güvenli sorular varsa önce bunlara dönün. Yüksek güvenle yapılan yanlışlarda ilk gerekçenizi yazın ve çeldiriciyi eleyen metin parçasını bulun. Bu sorular yoksa başladığınız taramayı sürdürün. Yeterli bağımsız gözlem varsa uygulama size odaklanacağınız türü ve küçük bir soru setini önerir. Özetin kalan yeni soru ve vadesi gelen tekrar sayıları o anki durumu gösterir.
+
+**Tam deneme.** Yüzlük ham karşılık, doğru sayısının 80’e bölünüp 100 ile çarpılmasıyla hesaplanır. Örneğin 64 doğru, 80 ham puan eder. Önceden görülen maddeleri ve boşları da inceleyin. Dört form için deneysel güçlük eşitlemesi yapılmadı. Bu çalışma yüzdeleri resmî YDS puanınızı veya hedefe ulaşma olasılığınızı öngörmez.
+
+## Tekrar aralıkları
+
+| Değerlendirme | Sonraki tekrar |
+| --- | --- |
+| Yanlış | 10 dakika |
+| İpucuyla doğru | En geç 30 dakika |
+| Zor veya düşük güvenli doğru | En geç 1 gün |
+| Bağımsız doğru | Sırayla 1, 3, 7, 14, 30, 60 ve 90 gün |
+| Kolay bağımsız doğru | İlgili basamak süresinin 1,25 katı |
+
+Normal bir erken tekrar basamak ilerletmez. İpucuyla gelen erken bir doğru, daha yakındaki tekrar tarihini ötelemez. Yanlış yanıt basamağı sıfırlar. Bunlar programın çalışma kurallarıdır. Bir kartı görmüş olmak tek başına sözcüğü bağımsız üretebildiğinizi göstermez.
+
+## İçerik dökümü
+
+| Tür | Tarama | Normal pratik | Her bir tam form |
+| --- | ---: | ---: | ---: |
+| Kelime | 1 | 70 | 6 |
+| Dil bilgisi | 11 | 69 | 10 |
+| Cloze test | 0 | 27 | 10 |
+| Cümle tamamlama | 1 | 25 | 10 |
+| Çeviri | 1 | 36 | 6 |
+| Okuma | 2 | 58 | 20 |
+| Diyalog | 1 | 18 | 5 |
+| Yakın anlam | 1 | 34 | 4 |
+| Paragraf tamamlama | 1 | 20 | 4 |
+| Anlam bütünlüğünü bozan cümle | 1 | 20 | 5 |
+| **Toplam** | **20** | **377** | **80** |
+
+Dört form dâhil toplam 717 çoktan seçmeli soru vardır. [Ana kaynak](../kaynak/assessment.json) 180, [ek ayrım çalışmaları](../kaynak/enrichment_v2.json) 32, [soru dosyası](../yds90/content/questions.json) 505 soru sağlar. Son dosyada B, C ve D formları ile 265 rutin soru bulunur. [176 sözcük kartı](../kaynak/vocabulary.json), [çözümlü örnekler](../kaynak/study.json) ve [10 dersin yeni bağlama aktarma alıştırmaları](../yds90/content/lessons.json) bu sayıya dâhil değildir. Örnek senaryolar kurgusaldır.
+
+## Teknik doğrulama
+
+[Öğrenme motoru](../yds90/engine.js) depolamaya erişmez. `createProgress` başlangıç durumunu, `buildBank` birleştirilmiş soru bankasını üretir. `dayPlan` içindeki pratik görevinden `count`, `focusType`, `strategy` ve `newLimit` alanlarını `selectPractice` işlevine aktarın. `type` yalnızca tek türe sınırlandırılan elle başlatılmış bir çalışmada gereklidir. `calendarSummary`, `weeklySummary` ve `summarize` aynı geçmişi kullanır.
+
+`recordAttempt` için `choice` sıfır tabanlı seçenek sırasıdır. Açıkça teslim edilen boş yanıt `null`, teslim edilmemiş seçim `submitted: false` ile belirtilir. Aynı soru ve `attemptId` ikilisi yeniden gönderildiğinde ikinci kayıt yazılmaz. `recordReview` dereceleri 0–3 arasındadır. Zaman damgalarını saat dilimi içeren ISO biçiminde veya Unix milisaniyesi olarak aktarın. `restoreHistory(state, bank)` okunamayan satırları `unreadableHistory` içinde ham hâliyle korur. Kimliği artık bankada bulunmayan geçerli eski yanıtlar silinmez.
+
+`node --test yds90/tests/engine.test.mjs yds90/tests/learning.test.mjs` komutu form bütünlüğünü, pasaj sırasını, aktarım alıştırmalarını, eski planların tarihlerini, haftalık hesapları ve tekrar davranışını sınar. 90 günlük örnek koşular 10, 45 ve 240 dakikalık günlük süreleri kapsar. Bu kontroller seçim kurallarını sınar. Başarı artışı veya gerçek bir kullanıcının tamamlayacağı soru sayısı hakkında tahmin üretmezler.

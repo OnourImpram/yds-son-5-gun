@@ -17,3 +17,11 @@ jobs:
           node-version: 22
       - name: Run tests, build and release checks
         run: npm run verify
+      - name: Check committed offline bundle revision
+        run: |
+          if ! git ls-files --error-unmatch yds90/offline-manifest.js >/dev/null 2>&1 || ! git diff --exit-code -- yds90/offline-manifest.js; then
+            echo 'GENERATED_OFFLINE_MANIFEST_BEGIN'
+            cat yds90/offline-manifest.js
+            echo 'GENERATED_OFFLINE_MANIFEST_END'
+            exit 1
+          fi
