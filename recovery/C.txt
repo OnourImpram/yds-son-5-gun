@@ -1,0 +1,112 @@
+Eylemin yönü|The editors restored the poet’s original spelling but added a glossary to ---- the difficulty this might pose for younger readers.|Sözlüğün okuma güçlüğü üzerindeki beklenen etkisini düşün.^Pose a difficulty sorun yaratır. İkinci eylemin amacı sorunun şiddetini azaltmaktır.
+mitigate|Mitigate the difficulty, güçlüğü hafifletmek anlamına gelir.
+compound|Compound mevcut güçlüğü daha da artırır.
+understate|Understate güçlüğü olduğundan küçük göstermektir.
+trace|Trace güçlüğün kaynağını izlemeyi gerektirir.
+anticipate|Anticipate güçlüğü önceden kestirmektir. Sözlüğü eklemek alınan önlemdir.
+
++Yasal yetki ve uygulama|The board had the legal power to veto appointments, yet in twenty years it had never exercised that power. In practice its approval was largely ----.|Yasal yetki ile fiilî etkinin ayrıldığı noktayı bul.^In practice ifadesi yetkinin metindeki tanımından çok kullanımına yöneltir.
+a formality|A formality, kararın sonucunu genellikle değiştirmeyen bir işlemdir.
+a deterrent|Caydırıcı bir etkiden söz edilmiyor.
+a concession|Karşı tarafa ödün verildiği belirtilmiyor.
+a liability|Onayın kuruma yük getirdiğine dair veri yok.
+a prerequisite for nomination|Atama ile aday gösterme ayrı aşamalardır. Adaylığın şartı verilmemiş.
+
+Fiil ve nesne|To avoid counting one household twice, staff had to ---- the entries in the tenants’ register with those in the rent ledger, resolving discrepancies in spelling as they went.|İki kayıttaki yazım farklarının nasıl giderildiğini düşün.^Boşluğun iki yanındaki entries ve with sözcüklerini tek bir kalıpta birleştir.
+reconcile|Reconcile A with B iki kaynak arasındaki tutarsızlıkları gidererek kayıtları bağdaştırır.
+replace|Replace bir kaydı ötekiyle değiştirir, ikisini uzlaştırmaz.
+confuse|Confuse A with B iki kaydı birbirine karıştırmaktır.
+supplement|Supplement bir kaynağa ek bilgi katar. Çift sayımı önleyen denetimi belirtmez.
+equate|Equate kayıtları eşdeğer sayar. Burada eşleşme karşılaştırılarak saptanıyor.
+
+-Bağlamda zarf|A note intended for the translators was ---- included in the published edition. The publisher apologised for the oversight and removed it from later copies.|Oversight sözcüğünü özür ve düzeltmeyle birlikte değerlendir.^Hatanın fark edilmesinden sonraki tepki, ilk işlemin kasıt taşımadığını gösterir.
+inadvertently|Inadvertently, istemeden ya da yanlışlıkla yapılan bir işi anlatır.
+deliberately|Kasıt anlamı, yayınevinin bunu hata olarak nitelemesine aykırı.
+reluctantly|İsteksiz de olsa bilinçli bir seçimi düşündürür.
+provisionally|Geçici olarak yayımlama kararı verildiğine dair işaret yok.
+routinely|Yerleşik bir işlemden değil belirli bir hatadan söz ediliyor.
+
++Öbek fiil|The first reconstruction of the melody relied on a single singer’s memory. A recording discovered much later largely ---- her account, down to the unexpected pause in the last verse.|Son dizedeki duraklama iki kaynak arasında nasıl bir ilişki kuruyor?^Down to, örtüşmenin ayrıntı düzeyine kadar uzandığını gösterir.
+bore out|Bear out bir anlatımı doğrulayan destek sunmaktır. Kayıt duraklamayı bile yansıtıyor.
+played down|Play down önemini azaltarak sunmaktır.
+called for|Call for bir şeyi gerekli kılar ya da talep eder. Anlatım zaten mevcut.
+took over|Take over bir görev ya da denetimi devralmayı anlatır.
+ruled out|Rule out anlatımı geçersiz sayardı. Ortak ayrıntı onu destekliyor.
+
+Anlamsal ilişki|A clause exempting gardens smaller than ten square metres created an obvious ----. Owners divided large plots into nominally separate gardens to avoid the charge.|İstisnanın, kuralın amacını nasıl etkilediğini bul.^İkinci cümledeki davranış, ilk cümledeki hukuki boşluğun kullanımına örnektir.
+loophole|Loophole kuralın lafzına uyarak yükümlülükten kaçınmaya elveren açıktır.
+precedent|Precedent sonraki kararlara örnek oluşturan önceki karardır.
+shortfall|Shortfall beklenen miktarın altında kalınmasıdır. Miktar farkı verilmemiş.
+safeguard|Safeguard koruyucu önlemdir. Burada kural aşılabiliyor.
+deadline|Son tarih bildiren bir ifade yok.
+
++Olumsuz ögeyle devriklik|At no point during the hearings ---- that the figures referred to separate financial years.|Cümle başındaki olumsuz zaman öbeğinin söz dizimine etkisini kontrol et.^At no point başa alındığında yardımcı fiil özneden önce gelir ve ana fiil yalın kalır.
+did the auditors explain|Did özneden önce, explain yalın biçimdedir. Geçmiş oturumlar anlatılır.
+the auditors explained|Düz dizilim cümle başındaki olumsuz öbekten sonra uygun değildir.
+had the auditors explain|Had yardımcı fiili burada explained biçimini gerektirirdi.
+the auditors had explained|Geçmiş zaman ilişkisi kurulsa bile devriklik eksik kalır.
+were the auditors explained|Explain bu anlamda kişiyi doğrudan edilgen özne yapmaz. Bilgi kişiye açıklanır.
+
+Fiile bağlı edat|The extent ---- local residents could influence the design varied from one district to another.|Extent ile başlayan öbeği bağımsız bir ifadeye çevir.^To a certain extent kalıbının ilgi tümceciğinde edatını koru.
+to which|To what extent sorusundaki to, which ile birlikte extent sözcüğüne bağlanır.
+for whom|Whom kişi gerektirir. Öncül extent sözcüğüdür.
+at which|At bir konum ya da nokta belirtebilir. Derece kalıbı to alır.
+in whose|Whose sonrasında bir isim gerektirir. Extent burada sahiplik bildirmez.
+from where|Dereceyi kaynak ya da yer ilişkisine dönüştürür.
+
+-Geçmişte sürmekte olan eylem|While a technician ---- the original tape, a sudden power cut brought the process to a halt.|Kesinti anında hangi işlem devam ediyordu?^Uzun işlemi arka plan, elektrik kesintisini bu işlemi bölen olay olarak oku.
+was digitising|Was digitising, kesinti sırasında aktarımın sürdüğünü gösterir.
+has digitised|Present perfect, geçmişteki belirli kesinti anına bağlanmaz.
+will digitise|Gelecek zaman, gerçekleşmiş elektrik kesintisiyle uyuşmaz.
+had finished digitising|Bitmiş bir işlem kesintiyle yarıda kalamaz.
+is being digitised|Bu biçimde sayısallaştırılan kişi teknisyen olur, tape nesnesi de açıkta kalır.
+
++Karma koşul|Had the architect retained the original staircase, the upper floor ---- inaccessible to wheelchair users today. A lift now occupies the space where the stairs once stood.|Varsayımın ve sonucun zamanlarını ayrı belirle.^Had the architect retained geçmişte gerçekleşmeyen seçimi, today bugünkü varsayımsal sonucu belirler.
+would still be|Geçmişte farklı bir seçim yapılsaydı bugünkü durum başka olacaktı.
+would still have been made|Geçmişte tamamlanmış bir müdahaleyi anlatır. Sorulan bugünkü durumdur.
+will still be|Açık bir gelecek öngörüsü kurar. Koşul geçmişe aykırıdır.
+had still been|Past perfect, bugünkü koşullu sonucu ifade etmez.
+is still being|Being bu yapıda kalıcı erişim durumunu anlatmaz ve koşul anlamı eksiktir.
+
++Edilgen mastar|The author denied ---- about the change of title before the revised contract reached her desk, insisting that nobody had contacted her.|Yazara bilgi veriliyor mu, yazar mı bilgi veriyor?^Deny sonrasında etkin ya da edilgen -ing biçimi gerekir. Bildirimin sözleşmeden önce olması da korunmalı.
+having been informed|Having been informed daha önce kendisine bilgi verilmiş olmasını edilgen biçimde anlatır.
+to be informed|Deny bu anlamda doğrudan to be informed almaz.
+having informed|Etken biçim yazarı bilgi veren kişi yapar.
+to have informed|Hem mastar seçimi hem de bilgi akışının yönü yanlıştır.
+having been informing|Etken ve süreğen bir bilgilendirme eylemi kurar. Yazar alıcıdır.
+
+Karşıtlık bağlacı|---- the samples looked identical to the naked eye, their surfaces differed markedly under magnification.|İki gözlem arasındaki ilişkiyle boşluktan sonraki yapıyı birlikte sınayarak ilerle.^Özne ve yüklem içeren ilk bölüm, beklentiye aykırı ikinci gözlemle bağlanır.
+Although|Although tam bir yan cümle alır ve görünüşteki benzerlikle ayrıntıdaki farkı karşılaştırır.
+Despite|Despite doğrudan bu çekimli yan cümleyi alamaz.
+Because of|İsim öbeği gerektirir ve yanlış bir neden ilişkisi kurar.
+Given the similarity of|Ardından çekimli looked gelince iki yapı birbirine karışır.
+In order that|Benzer görünmek ayrıntıda farklı olmanın amacı olarak sunulamaz.
+
+Nicelik ve uyum|Neither of the two proposed amendments ---- the question of who would pay for the annual inspection. Both deal exclusively with installation costs.|Ana özneyi bul ve both ile verilen açıklamayı kontrol et.^Neither of the two ifadesini tek tek iki değişikliğe uygula. Yıllık inceleme kapsam dışı kalır.
+addresses|Tekil addresses, neither ile standart yazı dilinde uyumludur. İki metin de yalnız kurulumla ilgilidir.
+addressing|Ana cümle çekimli yüklemsiz kalır.
+to address|Mastar tek başına bu öznenin yüklemi olamaz.
+has addressed to|Address the question yapısında nesnenin önüne to gelmez.
+is addressed by|Değişikliği ele alan unsur soru olur. İlişki tersine döner.
+
+Eşzamanlı değişim|The more closely the two dialects were examined, ---- it became to draw a sharp boundary between them.|İlk karşılaştırma öbeğinin bir eşini ara.^İkili karşılaştırmada the + comparative yapısının iki kez kurulması gerekir.
+the harder|The more closely ile the harder iki değişimi birbirine bağlar.
+so hard|So tek başına ilk karşılaştırma öbeğinin eşini kuramaz.
+hardly ever|Sıklığı bildirir. Karşılaştırmalı derece kaybolur.
+as hard|As ... as karşılaştırması için gereken ikinci as yapısı bulunmuyor.
+the hardest|En üstünlük biçimi iki değişim arasındaki bağı vermez.
+
++Gerekmediği hâlde yapılmış iş|I spent an hour filling in a second copy. As it turned out, I ----, since the office had already scanned the first one.|İkinci kopyanın gerçekten doldurulup doldurulmadığını belirle.^Yapılmış bir işin sonradan gereksiz olduğu anlaşılıyorsa needn’t have + V3 uygundur.
+needn’t have bothered|Boşuna uğraşmışım anlamı, harcanan bir saatle ve taranmış belgeyle uyuşur.
+couldn’t have bothered|Uğraşmış olmanın mümkün olmadığı çıkarımı ilk cümleyle çelişir.
+must have bothered|Güçlü çıkarım bildirir, sonradan anlaşılan gereksizliği vermez.
+would rather have bothered|Geçmişteki bir tercihi bildirir. Tercih karşılaştırması yapılmıyor.
+ought to have bothered more|Daha çok çaba gösterilmesi gerektiğini söyler. İlk kopya zaten yeterliydi.
+
+Zaman bağlacı|The curator has kept a separate record of donations ---- the day a loan was mistakenly listed as a gift.|Ana eylemin zamanını belirleyip day ifadesinin başlangıç mı bitiş mi olduğunu düşün.^Has kept geçmişte başlayan ve şimdiyle bağlantılı kayıt uygulamasını bildirir.
+since|Since the day, süren uygulamanın başladığı belirli günü gösterir.
+for|For süre uzunluğu alır. Burada belirli bir başlangıç günü var.
+within|Within bir zaman sınırı içinde bitirme anlamı taşır.
+throughout|Throughout the day tek bir gün boyunca devam etmeyi anlatır. Geçmişteki belirli olaydan bugüne uzanmaz.
+by the time|Geçmişteki son sınıra kadar tamamlanmış bir eylem gerektirirdi.
+
