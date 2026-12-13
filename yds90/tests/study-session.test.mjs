@@ -108,7 +108,7 @@ test('Backups accept due-only legacy reviews and reject damaged data or permissi
 });
 
 test('Recovery keeps legacy schedules, notes and rejected history while correcting invalid configuration',()=>{
-  const legacy={config:{startDate:'not a date',dailyMinutes:0},completed:{1:['review','practice'],2:{lesson:true}},
+  const legacy={config:{startDate:'not a date',dailyMinutes:0},completed:{1:['review','practice'],2:{lesson:true,practice:false},'1:lesson':true,'2:practice':true},
     lessonsRead:['grammar','grammar','obsolete'],dailyVocabs:{1:['V001',null,'V001']},
     notes:{1:'Önce bağlacı işaretle.',2:[]},run:{mode:'invalid'},attempts:[null],reviews:{V001:{due:now}}};
   const recovered=normalizeStudy(legacy,{dailyMinutes:60},context);
