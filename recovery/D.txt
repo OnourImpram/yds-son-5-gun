@@ -509,3 +509,66 @@ The parties made fewer concessions than they had originally agreed to make.|İst
 The talks ended because neither side had ever been willing to negotiate.|Görüşmenin sona erdiği ve nedeninin bilindiği söylenmez.
 The more concessions the two parties made, the longer the talks lasted.|Süre ile istek arasındaki ilişkiyi verilen ödün sayısına taşır.
 
++Eksik ara basamak|A museum’s digital catalogue lets visitors sort objects by the year they entered the collection. ----. A visitor who takes the first item on the resulting list to be the oldest object may therefore be centuries out.|İlk cümlede hangi tarih tanımlanıyor, son cümlede hangi tarih sanılıyor?^Eksik cümle koleksiyona giriş yılıyla yapım yılı arasındaki farkı göstermelidir.
+A modern piece may have been acquired before an ancient one|Daha yeni eser daha önce edinilmiş olabilir. Sıralama nesne yaşını vermez.
+Each object was added on the very day it was made|İki tarih aynı olursa son cümledeki yanılgı açıklanamaz.
+Most visitors use a tablet supplied at the entrance|Kullanılan cihaz yaş sıralamasındaki yanılgıyla ilişkili değildir.
+The oldest object in the collection was also the first to be acquired|İlk kaydı en eski sayan kişi bu durumda yanılmaz.
+Every entry is checked to ensure that its maker’s name is spelt correctly|İsim denetimi iki tarih türü arasındaki farkı kurmaz.
+
+Metin içinde örnekleme|When a botanist asked volunteers to record the first flowers they saw each year, she also requested the dates on which they had looked and found none. ----. A sighting on 20 March means rather different things if the last unsuccessful search was on 19 March or on 2 February.|Son cümledeki iki önceki tarihin sağladığı farklı bilgi ne?^İlk gözlemden önceki sonuçsuz arama, olası başlangıcın ne kadar geniş bir aralıkta kaldığını anlamaya yardım eder.
+The interval between the two observations affects how precisely the start of flowering can be estimated|Son olumsuz aramayla ilk görme arasındaki süre tahminin zaman hassasiyetini etkiler.
+Every volunteer was expected to visit a different region each year|Örnek iki bölgeyi değil arama tarihlerini karşılaştırır.
+The colour of the earliest flowers was often difficult to describe|Çiçeklerin rengi tarih farkına bağlanmaz.
+She regarded all unsuccessful visits as a waste of time|Olumsuz aramaları özellikle kaydetme isteğiyle çelişir.
+All first sightings in March were assigned the same date for convenience|Belirli günler arasındaki farkın bilgi taşıdığını reddeder.
+
++İleri ve geri gönderim|One translator kept a proverb in the local dialect. Another replaced it with a familiar expression in the readers’ own language. ----. The former asks readers to pause over something unfamiliar, while the latter lets the conversation proceed almost unnoticed.|Former ve latter hangi iki yönteme dönüyor?^İki yöntemin aynı genel anlamı verip farklı okuma deneyimleri yaratabilmesi sonraki cümleye geçiş sağlar.
+The two choices convey much the same advice but invite different kinds of attention|Benzer öğüdün farklı dikkat biçimleri uyandırması sonraki karşılaştırmayı hazırlar.
+Both translators removed the proverb from the conversation altogether|İki çeviri tercihini de inkâr eder.
+The dialect expression was instantly familiar to every reader|İlk yöntemin yabancı bir unsur üzerinde durdurmasıyla çatışır.
+The translators agreed that a third option was the only acceptable one|Üçüncü seçenek, former ve latter ile dönen ikili karşılaştırmayı hazırlamaz.
+The two versions differed only in the size of the printed type|İfade seçimlerindeki farkı yok sayar.
+
+Tersine arama|A map of nineteenth-century wells shows an apparent gap in the eastern quarter. The cartographer had drawn on a register of fees paid for private wells. ----. The blank area may thus tell us more about the way water was financed than about its availability.|Haritanın dayandığı kayıt sisteminin dışında hangi su kaynağı kalabilir?^Boşluk, doğuda su bulunduğu hâlde ücret kaydının bunu neden göstermeyeceğini açıklamalı.
+In the east, communal wells were free to individual users|Bireysel ödeme alınmayan ortak kuyular özel kuyu ücretlerinde görünmez.
+The eastern quarter had no known source of water of any kind|Finansman açıklaması yerine doğrudan yokluk ileri sürer.
+Every public and private well was entered in this register at no charge|Kaydın belirtilen özel kuyu ücretleriyle sınırlı niteliğini değiştirir.
+The western quarter contained several narrow streets|Batıdaki sokaklar doğudaki veri eksikliğini açıklamaz.
+The cartographer recorded each private payment twice in the eastern quarter|Çift kayıt boş alan yerine fazla kayıt üretirdi.
+
+Bağlam dışı ayrıntı|3|Dört cümledeki işlem neyi daha okunur kılmayı amaçlıyor?^Duyuru, okunamayan saat, tasarım değişikliği ve tekrar deneme bir zincir kurar.
+A concert hall tested a new notice showing the time at which the doors would close.|Duyurunun amacı ve sınanan bilgi tanıtılır.
+From the back of the queue, the thin red numerals were almost invisible.|Okunabilirlik sorunu ve mesafe verilir.
+The doors had been carved by apprentices at a local furniture workshop.|Kapıların yapımı, kapanış saatini okumadaki sorunla ilgili değildir.
+The designer replaced them with broader black figures on a white background.|Rakamların görünürlüğünü artıran değişikliktir.
+At the next trial, even those at the end of the line could read the time correctly.|Değişiklik aynı uzaklıktaki izleyicilerle sınanır.
+
+Konu ve yöntem|1|Aynı bitki adının farklı amaçlarla kullanılıp kullanılmadığını incele.^Bir ürünün adlandırma tarihiyle pazarda tazeliğinin nasıl korunduğunu ayır.
+In some inland villages, the word for mint is also used as a personal name.|Sözcüğün kişi adı oluşu ürün tazeliğini koruma deneyiyle ilgili değildir.
+A stallholder wanted to know how best to keep cut mint fresh until closing time.|Tazelik sorusuyla bağımsız bir giriş kurar.
+She divided each morning’s delivery into equal bunches and put half in water.|Karşılaştırma için iki grup oluşturur.
+The rest were wrapped in damp cloth and kept beside the first group.|Diğer yöntemi ve ortak konumu belirtir.
+At sunset she counted the wilted stems in each group.|Sonuç ölçümünü bildirir.
+
+Kronoloji ve sonuç|5|Hikâyedeki hatanın giderildiği noktayı bul.^Aynı yol adıyla ilgili tarihi ayrıntı, güncel teslimat karışıklığını çözmeye katkı sağlamayabilir.
+Delivery drivers repeatedly confused Mill Lane with Mill Road.|Birbirine karışan iki adresi tanıtır.
+On their handheld screens, both names were shortened to the same four letters.|Karışıklığın nedenini açıklar.
+The dispatcher changed the display to show the final word of each address as well.|Ayırt edici son sözcük eklenir.
+The number of parcels sent to the wrong street fell sharply the following week.|Yeni gösterimin ardından gözlenen sonucu verir.
+The last mill in the town closed after its owner moved overseas.|Değirmenin kapanış öyküsü adres gösterimiyle kurulan bağı keser.
+
+Söylem birliği|2|İkinci cümlenin çıkarılmasıyla birinci ve üçüncü arasındaki gönderimi denetle.^Çalışmayı birbirine bağlayan unsur kürsünün kendisinden çok konuşmacının sesinin iletilmesidir.
+A lecturer found that listeners at the sides of the hall missed parts of her talk.|Belirli koltuklarda konuşmanın duyulmadığı bilgisi sorunu kurar.
+The lectern bore the initials of a former head of the college.|Kürsü üstündeki harfler ses farkını açıklamıyor.
+She noticed that this happened whenever she turned towards the screen behind her.|Anlaşılmamanın oluştuğu hareketi belirler.
+As she turned, her mouth moved away from the microphone fixed to the lectern.|Duyulma sorununun mekanizmasını verir.
+A microphone clipped to her collar allowed her to face the screen without losing volume.|Sabit mikrofona bağlı soruna çözüm getirir.
+
+Açıklama zinciri|4|Sayımdaki sıra dışı artışın kaynağını açıklayan verileri bul.^Bir aracın nasıl sayıldığını değiştiren konum bilgisiyle araç görünüşüne ilişkin bilgi farklı işlev görür.
+A count of bicycles entering the park doubled after a new counter was installed.|Açıklanacak artış tanıtılır.
+The park manager suspected that some riders were being counted twice.|Çift sayım olasılığı ileri sürülür.
+Unlike the old device at the gate, the replacement stood on a circular path inside the park.|Birden çok geçişe imkân veren konum farkı gösterilir.
+Bicycles available for hire at the park were painted a distinctive shade of green.|Kiralık bisikletlerin rengi sayacın art arda geçişleri kaydetmesini açıklamaz.
+A rider completing several laps could therefore trigger it repeatedly without re-entering the park.|Yeni konumun çift sayımı nasıl mümkün kıldığını açıklar.
+
