@@ -184,3 +184,115 @@ where|In ile where aynı işlevi gereksiz yere yineler.
 that|Öne alınmış edat doğrudan that ilgi zamirini alamaz.
 whose|Pupils from each class ifadesi comparison ile sahiplik ilişkisi kurmaz.
 
+Aykırı sonuç|Although the municipal orchestra sold fewer tickets this season than last, ----.|Satış adedi ile para tutarının nasıl ayrılabileceğini düşün.^Although ilk bilginin doğuracağı beklentiyle çelişen ama onunla bağdaşabilen bir sonuç ister.
+higher prices meant that its income from ticket sales actually rose|Fiyat artışı, adet düşüşüyle birlikte gelir artışını açıklar.
+the drop in sales left more seats empty at most performances|Boş yerler düşüşün beklenen sonucudur.
+its ticket sales fell for the second season in succession|İlk bilgiyi sürdürür. Karşıt sonuç vermez.
+the number sold this season exceeded last season’s total|Aynı toplam hakkında doğrudan çelişki kurar.
+it attributed the decline to the closure of its largest venue|Neden atfeder. Satış düşüşüne aykırı sonuç göstermez.
+
++Gerekli koşul|The manuscript can be attributed to the younger sister only if it was written after 1870. Since the paper itself was made in 1865, ----.|Kâğıdın üretim tarihi ile üzerine yazılan tarihin aynı olması şart mı?^Yazı kâğıttan önce olamaz. Kâğıdın tarihi, yazının en geç ne zaman yazıldığını göstermez.
+the date of manufacture alone neither establishes nor rules out her authorship|Kâğıt 1870 öncesinde de sonrasında da kullanılmış olabilir.
+the younger sister must have written it five years before 1870|Üretim ve yazım tarihlerini özdeşleştirir.
+it follows that the elder sister wrote the manuscript|Başka bir yazarı kanıtsız biçimde belirler.
+the manuscript must predate the manufacture of the paper|Yazının kâğıttan önce var olmasını gerektirir.
+any later use of the paper would prove that she wrote it|1870 sonrası yazım gerekli olabilir ama tek başına yazarı kanıtlamaz.
+
+Amaç ve araç|In order to distinguish a change in pronunciation from a change in recording equipment, ----.|İki olası nedenin birbirinden ayrılmasını hangi işlem kolaylaştırır?^Ses kaynağı sabitken cihazı değiştiren karşılaştırma, cihazdan kaynaklanan farkı gösterebilir.
+the researchers recorded the same utterance simultaneously on both machines|Tek bir söyleyiş iki cihazla kaydedilince cihazların etkisi karşılaştırılabilir.
+the researchers replaced the speakers and the microphones at the same time|İki kaynağı birlikte değiştirerek ayrımı zorlaştırır.
+each speaker chose a different passage and a different recorder|Hem içerik hem cihaz hem konuşmacı değişiyor.
+all surviving recordings were sorted solely by the speakers’ surnames|Soyadı sıralaması cihaz farkını sınamaz.
+the earliest tapes were excluded merely because they sounded different|Açıklanacak fark incelenmeden elenir.
+
+Ödünleme ve sınır|Even if the entire roof can be repaired before September, ----.|Even if ile kabul edilen varsayımın ardından hangi engel sürebilir?^Çatının onarılması ile yapının açılması için gereken başka koşulları ayır.
+the hall must still await an inspection of its fire exits|Çatı bitse de çıkış denetimi ayrı bir koşuldur.
+work on the roof will necessarily continue into October|Kabul edilen bitiş varsayımını doğrudan reddeder.
+an August completion date would be earlier than a September one|Takvim sırasını tekrarlar. Ödünlemeye karşılık vermez.
+the repairs will therefore have been completed by the end of August|Aynı varsayımı sonuç diye yineler.
+the roof must already have been repaired last January|Gelecekteki olasılıktan geçmişe ilişkin kesinlik çıkarır.
+
+Karşılaştırma ekseni|Whereas a conventional index directs readers from a subject to the pages on which it appears, ----.|İkinci bölümde aynı iki unsurun nasıl ilişkilendirildiğini kontrol et.^Bir karşılaştırma yalnız konunun ortak olmasını değil, eş bir ölçüt üzerinden fark kurulmasını gerektirir.
+the reverse index lists the subjects covered on each page|Arama yönü konu–sayfa sırasından sayfa–konu sırasına döner.
+the alphabetical index also lists page numbers under each subject|Aynı yönü yeniden anlatır.
+readers looking up a subject can find the relevant page numbers|İlk bölümün işlevini tekrarlar.
+this enables readers to locate references without reading the entire book|Karşıt işlev yerine ilk aracın yararını verir.
+the page references in such an index help readers find a topic|Aynı arama sürecini farklı sözcüklerle yineler.
+
++Seçilim yanlılığı|The results tell us little about why apprentices leave the scheme early, ----.|Ayrılanların deneyimlerinin gözlenebilmesi için örneklemi düşün.^Soruyu yanıtlayabilecek grubun kim olduğunu ve veri setinde yer alıp almadığını karşılaştır.
+since the questionnaire was sent exclusively to those who completed it|Yalnız tamamlayanlara ulaşıldığı için erken ayrılanların gerekçeleri doğrudan ölçülmez.
+because every apprentice who left gave a detailed account of the decision|Ayrıntılı açıklamalar bilgi azlığını gerekçelendirmez.
+as the report quotes the reasons given by all early leavers|Ayrılanların nedenleri raporda bulunduğundan bağ kopar.
+so the investigators already know which factor matters most|Bilgi eksikliğinden en güçlü nedenin bilindiği sonucu çıkmaz.
+given that leaving early was the sole subject of every exit interview|Sorunun görüşmelerin odağında olması veri eksikliğini açıklamaz.
+
+Olumsuz ana cümle|It was not until the second edition appeared that readers could compare the two versions of the poem side by side, ----.|İki sürümün aynı anda ne zaman erişilebilir hâle geldiğini bul.^Not until ile belirtilen ilk olanağı önceki baskının sınırlılığıyla ilişkilendir.
+as the first edition had printed only the later version|İlk baskıda tek sürüm bulunduğundan yan yana okuma ikinci baskıyı bekler.
+for both versions had already appeared on facing pages in the first edition|İlk karşılaştırma anını önceye taşır.
+because the second edition omitted both texts entirely|İkinci baskının sunduğu olanağı imkânsız kılar.
+although no one could obtain either version until a third edition came out|İkinci baskıda karşılaştırma yapıldığını reddeder.
+since neither edition ever included the poem|Her iki baskının da metni içermediğini öne sürer.
+
++Dağılım ve toplam|A fall in the average journey time need not mean that every district has benefited, ----.|Ortalama düşerken alt grupların her biri aynı yönde mi değişmeli?^Toplamın bir kısmındaki büyük kazanç başka bir kısmındaki küçük kaybı aşabilir.
+since substantial savings on a busy route may outweigh delays elsewhere|Kalabalık bir hatta büyük kısalma, başka yerlerdeki gecikmelere baskın gelebilir.
+as journeys in every district must have become shorter by the same amount|Ortalamayı tüm gruplara eşit değişim olarak dağıtır.
+because an average cannot be calculated when journey times differ|Farklı değerlerden ortalama alınabilir.
+so an increase in every individual journey time is the only possible explanation|Tüm yolculuklar aynı örneklemde uzarsa ortalama düşmez.
+given that the reduction was spread evenly across all districts|Tüm ilçelerde eşit azalma, bazı ilçelerin yararlanmamış olabileceğine dayanak sunmaz.
+
+Gönderim ve karşıtlık|The archive once classified letters by sender. It now files them by recipient instead, ----.|Instead sözcüğünün hangi arama işlemini kolaylaştırdığını belirle.^Mektupları alan kişiye göre birleştirmek, o kişiye yazanların dağınık metinlerini bir araya getirir.
+making it easier to trace the advice a single correspondent received from several people|Aynı alıcıya farklı kişilerden gelen öneriler yan yana bulunur.
+so that all letters written by a particular author remain together regardless of destination|Eski sınıflamanın avantajını yeni yönteme taşır.
+thereby treating the writer and the addressee as the same person in every case|Dosyalama yönündeki değişim göndericiyle alıcıyı özdeş kılmaz.
+which means the addressee no longer has any bearing on where a letter is filed|Yeni yöntemde belirleyici unsur tam da alıcıdır.
+without changing the criterion used to group the letters|Ölçüt değişikliğini inkâr eder.
+
+Yöntem ve kısıt|The survey asked respondents how much they would be willing to pay for a weekend service. Useful though these estimates are for planning, ----.|Would be willing hangi tür bilgiyi sağlar?^Useful though ... are yararı kabul eder. Devamında beyanla gözlenen davranış arasındaki sınır aranır.
+they cannot predict actual ticket sales with certainty|Beyan edilen isteklilik gelecekteki satın almayı kesin olarak göstermez.
+they tell planners exactly how many tickets will be sold at each price|Tahminleri kesin satış rakamlarına dönüştürür.
+the survey recorded only completed sales from previous weekends|Sorulan bilginin niteliğini değiştirir.
+every respondent has already paid the proposed fare|Varsayımsal yanıtı yapılmış ödemeye dönüştürür.
+planners can use them as a starting point for setting fares|Yararı tekrarlar. Though sonrasındaki çekinceyi vermez.
+
++Niceliğin odağı|It was only the applicants who had requested an interview in advance who were notified of the change individually.|Only hangi grubu sınırlandırıyor, individually hangi eylemi niteliyor?^Önceden görüşme istemek bir seçim ölçütü, tek tek bildirim ise uygulama biçimidir.
+Değişiklik yalnızca önceden görüşme talep etmiş başvuru sahiplerine tek tek bildirildi.|Grup sınırlaması, öncelik ve bildirim biçimi korunur.
+Önceden görüşme talep eden başvuru sahiplerine yalnızca değişiklik hakkında bilgi verildi.|Yalnızca sözcüğü alıcılardan bilginin içeriğine taşınır.
+Değişiklik, görüşme için önceden seçilmiş başvuru sahiplerine tek tek bildirildi.|Talepte bulunmak seçilmiş olmaya dönüşür.
+Başvuru sahiplerinden yalnızca değişiklikten haberdar olanlar önceden görüşme istedi.|Önceki istekle sonraki bildirimin yönü tersine çevrilir.
+Görüşme isteyen bütün başvuru sahipleri değişiklik konusunda önceden topluca bilgilendirildi.|Tek tek bildirim toplu hâle gelir. Önceden sözcüğü yer değiştirir.
+
+İki olasılığın ayrımı|The shortage may have delayed publication, but it is unlikely to have affected the choice of articles.|İki yüklem için olasılık derecesini ayrı ayrı işaretle.^May have ve is unlikely to have aynı geçmiş döneme farklı güven düzeyleriyle bakar.
+Kıtlık yayını geciktirmiş olabilir, ancak makale seçimini etkilemiş olması pek olası değildir.|Gecikme mümkün, seçim üzerindeki etki düşük olasılıklıdır.
+Kıtlık büyük olasılıkla yayını geciktirdi, ancak makale seçimini kesinlikle etkilemedi.|İki yargının da kesinlik düzeyini yükseltir.
+Kıtlığın yayını geciktirmiş olması pek olası değildir, ancak makale seçimini etkilemiş olabilir.|Olasılık derecelerini iki yüklem arasında değiştirir.
+Kıtlık yayını geciktirirse makale seçiminin de bundan etkilenmesi beklenmektedir.|Geçmiş değerlendirmesini gelecekteki koşula çevirir.
+Kıtlık yayını geciktirmemiş olsaydı makale seçimini etkileyebilirdi.|İki ayrı değerlendirmeden karşıolgusal bir koşul çıkarır.
+
+Karşılaştırma ve artış|Since the workshop moved, the time spent travelling has increased more for apprentices than for their instructors.|Karşılaştırılan, toplam süre mi yoksa süredeki değişim mi?^Increased more büyüklük düzeylerini değil, iki artışın büyüklüğünü karşılaştırır.
+Atölye taşındığından beri yolda geçirilen süre çıraklar için eğitmenlerine kıyasla daha fazla arttı.|Başlangıç zamanı ve artışların karşılaştırılması korunuyor.
+Atölye taşındığından beri çıraklar yolda eğitmenlerinden daha fazla zaman geçiriyor.|Artış yerine bugünkü süreleri karşılaştırır.
+Atölye taşınmadan önce çırakların yol süresi eğitmenlerininkinden daha hızlı artıyordu.|Taşınma sonrasını öncesine taşır.
+Atölye taşındıktan sonra eğitmenlerin yol süresi çıraklarınkinden daha fazla arttı.|Artışı daha büyük olan grubu tersine çevirir.
+Atölye taşındığından beri yalnızca çırakların yolda geçirdiği süre arttı.|Eğitmenlerin süresi için değişim olmadığı bilgisini ekler.
+
++Gereklilik ve yeterlilik|Bir yapının koruma listesine alınması, onarım masraflarının tamamının belediyece karşılanacağı anlamına gelmez.|Olumsuzluğun doğrudan ödeme eylemine mi yoksa çıkarıma mı geldiğini belirle.^Garanti yokluğu, belediyenin hiç ödeme yapmayacağı sonucunu vermez.
+Listing a building for protection does not mean that the municipality will cover the full cost of repairs.|Listeye alınma ile giderin tümünü ödeme arasındaki zorunlu bağ reddedilir.
+The municipality will not pay any part of the repair bill once a building has been listed for protection.|Hiç ödeme yapılmayacağını kesinleştirir.
+The municipality will meet the full repair costs only after a building has been listed for protection.|Listeye alınmayı zorunlu bir zaman koşulu yapar.
+Listing a building for protection requires the municipality to pay for all repairs.|Kaynağın reddettiği ödeme zorunluluğunu kurar.
+A building cannot be listed for protection unless the municipality covers all repair costs.|Ödemeyi listeye girmenin ön koşuluna dönüştürür.
+
+Zamansal eşik|İlk sonuçlar açıklanana kadar araştırmaya kaç okulun katıldığını çok az kişi biliyordu.|Azlığın okullara mı kişilere mi ait olduğunu kontrol et.^Çok az kişi ana cümlenin öznesidir. Okul sayısı, bilinen içeriği veren dolaylı soruda yer alır.
+Until the first results were announced, very few people knew how many schools had taken part in the study.|Bilginin içeriği, bilenlerin azlığı ve zaman sınırı doğru aktarılır.
+Very few schools had taken part in the study by the time the first results were announced.|Azlık okul sayısına bağlanır.
+It was only after the first results were announced that anyone knew which schools would take part.|Önceden bilen kimse olmadığını söyler ve sayı yerine kimlik sorar.
+Few people made public announcements about how many schools had joined the study before the first results came out.|Bilmek eylemini duyuru yapmakla değiştirir.
+Since the first results were announced, few people have known the number of participating schools.|Önceki dönemin yerine duyurudan sonraki dönem gelir.
+
+Edilgen ve tercih|Maliyetlerin düşürülmesi için sefer sayısının azaltılması yerine biletlerin çevrim içi satılması önerildi.|Amaç, önerilen araç ve elenen aracı ayrı tut.^Öneri eyleminin kime ait olduğu belirtilmediği için çeviride yeni bir fail arama.
+The proposal was to cut costs by selling tickets online rather than by reducing the number of services.|Çevrim içi satış önerilen, sefer azaltımı elenen yöntemdir.
+To reduce costs, the operator began selling tickets online and cutting the number of services.|Öneriyi uygulanmış iki işleme dönüştürür ve fail ekler.
+It was suggested that fewer services be offered instead of selling tickets online to save money.|Önerilen ve elenen yöntemlerin yerini değiştirir.
+Selling tickets online reduced costs without any need to reduce the number of services.|Sonucun gerçekleştiğini ileri sürer.
+The proposal to sell fewer tickets online was rejected because it would reduce the number of services.|Azaltılan unsuru bilet yapar ve önerinin reddedildiğini ekler.
+
