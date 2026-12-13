@@ -1,0 +1,112 @@
++Bağlamda akademik fiil|The survey grouped unpaid carers with people who had no caring responsibilities. This decision was likely to ---- important differences in how the two groups used their time.|İki grubun birlikte raporlanmasının farkların görünürlüğüne etkisini düşün.^Ayrı örüntüler tek kategoride birleşince aradaki farkı görmek zorlaşabilir.
+obscure|Obscure farklılıkların seçilmesini güçleştirmektir. Birleştirme işlemi buna yol açabilir.
+accentuate|Accentuate farkları daha belirgin hâle getirmektir.
+reconcile|Reconcile karşıtlıkları uzlaştırmayı anlatır. Ölçüm tercihi yaşam biçimlerini uzlaştırmaz.
+quantify|Farkı sayısallaştırmak ayrı grup ölçümlerini gerektirir.
+induce|Induce farkı doğurmak anlamını verir. Sınıflama, geçmiş zaman kullanımını yaratmaz.
+
++Çifte anlamlı sıfat|The theatre director’s remarks about the lead actor were decidedly ----. Taken in isolation, each compliment sounded sincere, yet nearly every one was followed by a reservation.|Övgülerin yanında hangi değerlendirme türü de yer alıyor?^Birbirine zıt değerlendirmelerin aynı kişiye yönelmesi, tutumun iki yönlü olduğunu gösterir.
+ambivalent|Ambivalent bir kişiye yönelik olumlu ve olumsuz tutumların bir arada bulunmasıdır.
+unequivocal|Tek yönlü, kuşku bırakmayan değerlendirme çekincelerle uyuşmaz.
+incidental|Değerlendirmelerin tali önem taşıdığı belirtilmemiş.
+dismissive|Küçümseyici bir tutum tek başına övgüleri ve çekinceleri birlikte karşılamaz.
+repetitive|Aynı övgünün tekrarlandığı söylenmez. Ortak olan, ardından çekince gelmesidir.
+
+Öbek fiil ve tutarlılık|The auditor could account for most of the expenditure, but the amounts on three receipts did not ---- the corresponding entries in the accounts.|İki kayıt dizisi eşleşme bakımından karşılaştırılıyor. Fiili buna göre seç.^Corresponding entries, makbuzlardaki tutarların kayıtlara uyup uymadığını denetlemeye yöneltir.
+tally with|Tally with iki miktar veya kayıt arasında uyum bulunmasıdır.
+draw on|Draw on bir kaynaktan yararlanmayı belirtir.
+make up for|Make up for bir eksiği telafi eder. Burada tutarlar karşılaştırılır.
+give way to|Give way to yerini başka bir şeye bırakmak anlamına gelir.
+take issue with|Take issue with bilinçli biçimde itiraz eden bir özne gerektirir.
+
+İsim ve eşdizim|The two parties agreed on the price of the land, but responsibility for clearing the site remained a bone of ---- throughout the negotiations.|A bone of kalıbını but ile açılan anlaşmazlığa bağla.^Fiyatta uzlaşma, temizlik sorumluluğu konusunda süren anlaşmazlıkla karşılaştırılır.
+contention|A bone of contention taraflar arasında tartışma yaratan konudur.
+compliance|Compliance kurala uyma anlamındadır ve bu deyimi tamamlamaz.
+resolution|Resolution çözüm ya da karardır. Süren çekişmeyle uyuşmaz.
+consent|Consent onay anlamı taşır. İkinci konuda uzlaşı yoktur.
+discretion|Discretion takdir yetkisi veya ihtiyat bildirir, kalıp bu değildir.
+
++Derece zarfı|The opening scene is ---- simple. What looks like an uninterrupted conversation was assembled from forty separate takes.|İlk bakıştaki izlenimle üretim süreci arasındaki farkı bul.^Simple sıfatı görünen yüzü niteler. Zarf bu görünüşün yanıltıcı niteliğini belirtir.
+deceptively|Göründüğü kadar basit olmayan bir kurguyu ifade eder.
+unnecessarily|Sadeliğin gereksiz olduğu ileri sürülmüyor.
+consistently|Sahneler arasında sürekli bir sadelik karşılaştırması yapılmıyor.
+indisputably|Tartışmasız basitlik, karmaşık hazırlıkla kurulan karşıtlığı örter.
+increasingly|Zamanla basitleşme bildirilmez.
+
+Bağlamdan isim|Putting up the temporary bridge required no further vote. A little-known ---- in the original agreement already authorised emergency crossings.|Hangi tür belge unsuru yetki verebilir?^In the original agreement ile authorised sözcüklerinin birlikte alabileceği hukuki işlevi ara.
+provision|Provision bir sözleşmedeki hüküm veya düzenlemedir ve yetki tanıyabilir.
+omission|Eksik bırakılan bir unsur açıkça yetki veren hüküm değildir.
+dispute|Anlaşmazlık tek başına bir geçiş yetkisi vermez.
+forecast|Öngörü, izin veren sözleşme hükmünün işlevini taşımaz.
+rehearsal|Prova, anlaşmanın yetki tanıyan bölümü olamaz.
+
++Çift boşluk ve zaman|By the time the rescue team ---- the island yesterday, the final group of hikers ---- by a fishing boat two hours earlier.|Zaman çizgisinde varış ile tahliyeyi sırala. İkinci öznenin rolünü belirle.^Dünkü varış geçmişteki referans noktasıdır. Önceki tahliye edilgen past perfect gerektirir.
+reached / had been taken off|Reached gerçekleşmiş varışı, had been taken off daha önce tahliye edilmeyi anlatır.
+has reached / was taking off|Yesterday ile present perfect uymaz. Yürüyüşçüler tahliye edilen taraftır.
+had reached / would be taken off|Would be taken off eylemi varıştan sonrasına taşır.
+reaches / have been taken off|İki biçim de dünkü geçmiş referansına uymaz.
+was reaching / had taken off|Had taken off etkin biçimde yürüyüşçüleri eyleyen yapar ve by a fishing boat ile uyuşmaz.
+
+Edat çifti|In response ---- objections from residents, the council replaced the proposed wall ---- a row of trees.|İki boşluğu farklı kalıpların parçası olarak çöz.^In response to bir tepkinin kaynağını, replace A with B yeni unsuru işaretler.
+to / with|İtirazlara karşılık duvarın yerine ağaçlar getirilir.
+for / by|İlk kalıp response for biçimini almaz. Etkin replace A with B gerekir.
+to / from|İlk edat doğru, from yerine geçen unsuru göstermez.
+against / into|Response to ve replace with kalıplarının ikisi de bozulur.
+on / for|Response on bu nesneyle uyumsuzdur. Replace for da değişimi vermez.
+
++Kısıtlayıcı ifade ve devriklik|So heavily ---- on imported timber that a single missed shipment could halt production for weeks.|So + zarfla açılan cümlede yardımcı fiilin yerini denetle.^Öne alınan so heavily sonuç bildiren that ile eşleşir. Ana yüklem devrik kurulur.
+did the workshop depend|Did özneden önce gelir. Depend yalın biçimde kalır.
+the workshop depended|Düz dizilim öne taşınan so heavily ile uyumsuzdur.
+was the workshop depended|Depend on bu özneyle etken bir ilişki kurar. Edilgen kullanım bozulur.
+had the workshop depend|Had sonrasında depended biçimi gerekirdi.
+the workshop was depending|Süreklilik devriklik gereğini ortadan kaldırmaz.
+
++Ortak özne ve ortaç|---- three unsuccessful attempts to reproduce the colour, the dyer decided to consult the supplier.|İlk eylemin failini ve karardan önce tamamlanıp tamamlanmadığını belirle.^Girişteki ortaç öbeği ana özne the dyer ile bağlanır. Denemeleri yapan kişi boyacıdır.
+Having made|Önce üç denemeyi yapmış olan boyacının sonraki kararı anlatılır.
+Having been made|Boyacının kendisini yapılmış nesneye çevirir.
+To be making|Yapılmış denemeleri kararın arkasından gelecek amaç gibi sunar.
+Made by|Boyacıyı üç başarısız denemenin meydana getirdiği anlamını doğurur.
+Despite he made|Despite doğrudan he made ile başlayan çekimli yan cümleyi alamaz.
+
+Bağlaç ve edat ayrımı|The organisers will move the performance indoors ---- heavy rain, but a light shower will not interrupt the programme.|Boşluktan sonra isim öbeği mi çekimli cümle mi geliyor?^Planlanmış bir önlemin hangi durumda devreye gireceğini isim öbeğiyle kur.
+in the event of|In the event of heavy rain, şiddetli yağış durumunda anlamına gelir.
+provided that|Çekimli bir koşul cümlesi gerektirir.
+unless|Heavy rain tek başına burada unless sonrasında tam bir koşul oluşturmuyor. Yön de terstir.
+even though|Ödünleme bildirir ve ardından çekimli yüklem eksik kalır.
+as soon as|Yağmurun başladığını bildiren bir yüklem olmadan zaman cümlesi kurulmaz.
+
++Çift boşluk ve olumsuzluk|The policy permits residents ---- a garden plot but prevents them ---- it to someone else.|İzin ve önleme bildiren iki fiilin tümleçlerini ayır.^Permit someone to do ve prevent someone from doing farklı yapılar seçer.
+to rent / from subletting|Kiralama izni mastarla, başkasına kiralama engeli from + -ing ile kurulur.
+renting / to sublet|Permit sonrasında kişi varken to rent gerekir. Prevent to sublet almaz.
+to rent / for subletting|İlk bölüm doğru olsa da prevent ile for kullanılmaz.
+rent / from subletting|Permit burada kişiden sonra yalın mastar alamaz.
+to have rented / by subletting|İzin geçmişteki tamamlanmış kiraya kayar. By yöntem bildirir.
+
++İlgi tümcesi ve nicelik|The committee received nine proposals, only two of ---- contained a cost estimate.|Virgülden sonraki bölümün ilk cümleye nasıl bağlanacağını kontrol et.^Nicelik öbeği sonrasında nesne türündeki çoğul öncüle dönen ilgi zamiri gerekir.
+which|Only two of which dokuz önerinin alt kümesini tanıtan ilgi cümlesi kurar.
+them|Only two of them bağımsız bir cümle başlatır. Tek virgül yeterli olmaz.
+whom|Proposals kişi değildir.
+that|Öne alınmış of edatının ardından that ilgi zamiri kullanılamaz.
+whose|Sahiplik gerektiren bir isim gelmiyor. Contained çekimli fiildir.
+
+-Geçmiş alışkanlık|When the building was still a bakery, neighbours ---- queue outside it before dawn every Saturday, but the practice ended decades ago.|Every Saturday ile ended birlikteliğini zaman açısından yorumla.^Geçmişte düzenli biçimde yapılan ve artık sürmeyen davranış için yalın fiille kullanılan yapıyı ara.
+used to|Used to queue geçmişte tekrarlanan alışkanlığı belirtir.
+are used to|Alışkın olmak anlamında -ing gerektirir ve şimdiki zamandadır.
+have to|Güncel zorunluluk, bitmiş alışkanlığa uymaz.
+were accustomed to|Bu yapıdan sonra queueing biçimi beklenir.
+will be able to|Gelecekteki imkânı bildirir.
+
++Geçmişte dilek|I wish the editors ---- me before they changed the last paragraph. I could have explained why the repetition mattered.|Değişiklik gerçekleşmiş mi, dilek geçmişe mi bugüne mi yöneliyor?^Gerçekleşmemiş geçmiş dilekte wish ardından past perfect kullanılır.
+had consulted|Değişiklikten önce görüşüm alınsaydı anlamını verir.
+will consult|Geleceğe dönük beklenti geçmişe ilişkin pişmanlığı karşılamaz.
+have consulted|Present perfect burada gerçeğe aykırı geçmiş dileği kurmaz.
+would consult|Gelecekte bir davranış değişmesini istemeye uygundur. Karar verilmiş.
+are consulting|Sürmekte olan davranışı bildirir ve zaman ilişkisini bozar.
+
+Sayılamayan ad|As demand for individual lessons grew, the school had ---- difficulty finding enough tutors to meet it.|Difficulty sözcüğünün burada sayılıp sayılmadığını ve bulma eylemiyle ilişkisini kontrol et.^Have difficulty doing kalıbındaki sayılamayan ad, derece artışına uygun bir belirleyici ister.
+increasing|Increasing difficulty giderek artan güçlüğü bildirir.
+a great many|Many çoğul sayılabilir bir ad bekler.
+fewer and fewer|Fewer çoğul sayılabilir güçlükler anlamında difficulties gerektirir.
+several|Several tekil difficulty ile uyuşmaz.
+a growing number of|Number of sonrasında çoğul difficulties beklenir.
+
