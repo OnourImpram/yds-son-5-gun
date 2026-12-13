@@ -110,3 +110,77 @@ within|Within bir zaman sınırı içinde bitirme anlamı taşır.
 throughout|Throughout the day tek bir gün boyunca devam etmeyi anlatır. Geçmişteki belirli olaydan bugüne uzanmaz.
 by the time|Geçmişteki son sınıra kadar tamamlanmış bir eylem gerektirirdi.
 
+@C-c1|When a theatre invited spectators to write reviews, the first hundred submissions were almost uniformly favourable. A glance at the envelopes, (17) ----, gave the director pause. Nearly all had been collected at a reception (18) ---- for season-ticket holders. The theatre was hearing from those already inclined to return. In an effort to reach a broader audience, ushers began handing out cards to every fifth person (19) ---- the auditorium after each performance. This procedure reduced the director’s reliance (20) ---- regular patrons, but it did not guarantee a representative sample. Recipients were under no (21) ---- to return the cards, and those with strong views might have been especially willing to do so.
+
+Söylem dönüşü|(17)|Olumlu yorumlarla yönetmenin duraksaması arasındaki ilişkiyi bul.^Gave the director pause, ilk izlenimin sorgulandığını bildirir.
+however|Ancak anlamı, olumlu tabloya gelen çekinceyi açar.
+therefore|Yorumların olumlu olması zarfla ilgili kuşkunun nedeni değil.
+likewise|İki değerlendirmeyi aynı yönde gösterir.
+for instance|Zarflar olumlu bir eleştiri örneği değildir.
+in other words|İkinci cümle ilkini yeniden ifade etmiyor.
+
+Ortaç ve çatı|(18)|Reception ile düzenlemek eylemi arasındaki rolü belirle.^Held burada which was held yapısının kısalmış hâlidir.
+held|Resepsiyon düzenlenir. Edilgen ortaç isimden sonra gelir.
+holding|Resepsiyonu bir şeyi tutan ya da düzenleyen özne yapar.
+was held|İlgi zamiri olmadan ikinci çekimli yüklem ekler.
+to hold it|It için uygun bir nesne yok. Resepsiyon eyleyen değildir.
+having held|Etken yapıda düzenleyici kişi gerekir.
+
+Zaman ve niteleme|(19)|Kartı alan kişinin o sırada ne yapmakta olduğunu düşün.^Every fifth person isim öbeğini izleyen bölüm o kişinin çıkışını anlatır.
+leaving|Leaving, salondan çıkmakta olan kişiyi niteler.
+left|Çekimli left ikinci bir yüklem başlatır. Bağlayıcı eksiktir.
+was leaving|Who olmadan kişiyle yüklem bağlanamaz.
+to have been left|Kişinin salonda bırakılmış olması anlamına kayar ve the auditorium açıkta kalır.
+having been leaving|Süreğen bir ayrılmayı önceden tamamlanmış gibi gösterir. Kartlar çıkışta verilir.
+
+İsim ve edat|(20)|Reliance sözcüğünü fiil biçimine geri çevir.^Rely on ve reliance on aynı edatı alır.
+on|On bağımlılığın kime yönelik olduğunu belirtir.
+of|Of burada düzenli müşterileri dayanak olarak işaretlemez.
+towards|Yön anlamı reliance kalıbını kurmaz.
+against|Against karşıtlık bildirir. Reliance ile dayanılan tarafı göstermez.
+beneath|Mekânsal alt konum bildirir.
+
+Özgür seçim|(21)|Kartları alanlarla geri verenlerin neden farklılaşabileceğini düşün.^Under no obligation, geri dönüşün gönüllü olduğunu anlatır.
+obligation|Yanıt zorunluluğu olmayınca görüşleri güçlü olanlar daha çok katılabilir.
+permission|İzin için have permission kullanılır. Sorun yasak değildir.
+exception|Under no exception burada katılımın isteğe bağlılığını anlatmaz.
+intention|Niyet için have no intention of gerekir.
+capacity|Kapasite yetersizliğiyle gönüllü katılımı karıştırır.
+
+@C-c2|An atlas may appear to offer a neutral account of a region. Yet even a choice as (22) ---- as where to place a name can shape a reader’s impression. In one draft of a school atlas, a mountain range carried a label extending well into the adjoining plain. Pupils (23) ---- to outline the range often traced the letters instead of the ridge. The designers moved the label, leaving the contours untouched. (24) ---- the same task was given to another class, fewer pupils included the plain. The classes, however, had received different amounts of instruction in map reading. It would therefore be (25) ---- to attribute the entire difference to the label. The designers proposed a further comparison in (26) ---- pupils from each class would be assigned at random to one of the two maps.
+
++Örnek ve derece|(22)|Even ve can shape arasındaki beklenmedik ilişkiye bak.^Even a choice as minor as ... küçük görünen bir karardan belirgin etkiye geçer.
+minor|Adın konumu küçük bir ayrıntı gibi görülürken algıyı etkileyebilir.
+unavoidable|Kararın kaçınılmazlığı etkisinin şaşırtıcı oluşunu açıklamaz.
+divisive|Adın konumunun tartışma yarattığı ileri sürülmüyor.
+permanent|Etiket sonradan taşındığı için kalıcılık uygun değil.
+costly|Harcamaya dair karşılaştırma yoktur.
+
+Kısaltılmış ilgi tümcesi|(23)|Ana yüklem olan traced sözcüğünden önce pupils nasıl niteleniyor?^Öğrenciler görevi veren değil, kendilerinden görev istenen kişilerdir.
+asked|Pupils who were asked kısalarak pupils asked olur.
+asking|Öğrencileri istekte bulunan taraf yapar.
+were asked|Traced ile bağlanmamış ikinci bir çekimli yüklem oluşturur.
+had asked|Hem etken anlam hem bağlantısız iki yüklem sorunu doğar.
+to have asked|Önceden isteği dile getiren öğrencilere işaret eder.
+
+-Zaman bağı|(24)|İkinci sınıfın görevi ve gözlenen sonuç arasındaki sırayı kur.^İkinci uygulama gerçekleşmiş bir olaydır. Ardından o sınıfa ait sonuç verilir.
+When|Görevin ikinci sınıfa verildiği durumda gözlenen sonucu bağlar.
+Unless|Gerçekleşmiş uygulamayı olumsuz koşula çevirir.
+In case|Önlem amacı kurulamaz. Sonuç bir önlem değildir.
+Until|Görevin verilişine dek süren bir sonuçtan söz edilmiyor.
+So that|Görevin verilmesini öğrencilerin davranışının amacı yapar.
+
+Kanıt düzeyi|(25)|Sınıfların eğitim geçmişindeki farkın çıkarıma etkisini değerlendir.^Entire sözcüğü, farkın başka hiçbir gerekçesi kalmadığını varsayar.
+premature|Eğitim geçmişi de etkili olabilir. Bütün farkı etikete bağlamak için erkendir.
+inevitable|Tek bir açıklamaya mecbur değiller.
+redundant|Sorun gereksiz tekrar değil, çıkarımın henüz desteklenmemesidir.
+customary|Yerleşik bir uygulamanın anlatıldığına dair kanıt yoktur.
+sufficient|Tek başına etiket farkını yeterli saymak çekinceyi yok eder.
+
+Edatlı ilgi zamiri|(26)|In edatından önce gelen ismin türünü belirle.^Comparison isim öbeğini, karşılaştırmanın nasıl yapılacağına ilişkin yan cümleye bağla.
+which|In which, öğrencilerin atanacağı karşılaştırmaya gönderme yapar.
+whom|Önceki isim kişi değildir.
+where|In ile where aynı işlevi gereksiz yere yineler.
+that|Öne alınmış edat doğrudan that ilgi zamirini alamaz.
+whose|Pupils from each class ifadesi comparison ile sahiplik ilişkisi kurmaz.
+
