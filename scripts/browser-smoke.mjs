@@ -278,6 +278,7 @@ async function psychologyFlow(){
   let study;
   const openLesson=async()=>{
     await sidebar('dersler');
+    await visible('.lesson-grid, .lesson-body');
     if(await action('lesson-list').count())await action('lesson-list').click();
     await visible('.lesson-grid');
     await l('.lesson-card[data-id="grammar"]').click();await visible('.lesson-recall');
@@ -337,7 +338,9 @@ async function psychologyFlow(){
     await study.clock.fastForward(24*60*60000+1000);
     await sidebar('bugun');await visible('.week-bars');
     assert.ok(await l('[data-action="pick-lesson"][data-id="grammar"]').count()>0,'Due lesson must be actionable from Today');
-    await openLesson();await l('#lesson-check-draft').fill('Kuralı yeni cümlede uyguladım.');
+    await l('[data-action="pick-lesson"][data-id="grammar"]').first().click();
+    await visible('#lesson-check-draft');
+    await l('#lesson-check-draft').fill('Kuralı yeni cümlede uyguladım.');
     await action('lesson-reveal').click();
     const second=(await guest()).learning.lessons.grammar.pending;
     assert.notEqual(second.id,first.id,'A spaced independent response should rotate to a distinct application');
