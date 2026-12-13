@@ -446,3 +446,66 @@ The publisher’s main concern was met with no trade-off in size.|Yayıncının 
 The overlay mainly served to prove that one group’s advice was wrong.|Farklı koşullardaki önerilerin ikisinin de anlamlı olabileceği gösterilir.
 Neither image was useful until both groups agreed on a single route.|Tek rota üzerinde uzlaşma şartı yoktur.
 
+Yanlış anlamayı onarma|Mara: The notice says the course is free. Why have I been sent a bill?~Luis: ----~Mara: So if I bring my own clay, I won’t owe anything?~Luis: Exactly.|Son iki replik, ücretin hangi koşulda ortadan kalktığını gösteriyor?^Kurs ücretiyle tüketilen malzemenin bedeli arasında bir ayrım kurulmalı.
+There’s no tuition fee. You’ve only been charged for the materials we supply.|Ücret yalnız sağlanan malzemeye aitse kendi kilini getirmek ödemeyi kaldırır.
+Everyone must pay a deposit even if they supply their own materials.|Kendi kilini getirince hiçbir borç kalmayacağıyla çelişir.
+The first lesson is free, but the rest are charged at the normal rate.|Sonraki ders ücretini kil getirmek ortadan kaldırmaz.
+You’ve been charged for an extra hour with the tutor.|Özel ders ücreti malzemeye bağlanamaz.
+We can only accept payment once you’ve finished your first piece.|Ödeme zamanı değişir. Borcun niçin kalktığı açıklanmaz.
+
++Yanıtın önvarsayımı|Theo: ----~Nina: Only if the two audiences were completely separate. Most of the audience came to both.~Theo: In that case I’ll check the booking records for repeat visitors before I report a figure for our reach.|Reach, katılım adedini mi farklı kişileri mi gerektiriyor?^İlk soru, iki izleyici toplamından farklı kişi sayısı hesaplanabileceği varsayımını içermeli.
+Can I add the two audience counts to work out how many different people we reached?|Aynı izleyicileri iki kez sayma riski hem yanıtı hem kayıt kontrolünü açıklar.
+Were the same actors in both productions?|Oyuncu kadrosu, tekrar gelen izleyicilerin sayısını gerektirmez.
+Did we charge the same ticket price at each performance?|Fiyat eşitliğini izleyici kümelerinin örtüşmesi belirlemez.
+Should we count both tickets if one person buys a seat at each performance and we want the total tickets sold?|Tekil kişi aranmıyorsa bir kişinin iki bileti de sayılabilir.
+Should we cancel the second performance if bookings are low?|Her iki gösteri de gerçekleşmiştir.
+
+Terim açıklaması|Iris: Why is this photograph filed under “spring”? Those trees are bare.~Owen: ----~Iris: Ah, that explains the water bubbling up between the rocks.|İkinci konuşmacının sonradan fark ettiği ayrıntı hangi çok anlamlı sözcüğü açıklıyor?^Ağaçlar mevsime, kayalardan çıkan su başka bir spring anlamına yöneltir.
+The heading refers to a source of water, not to the time of year.|Spring burada doğal su kaynağıdır. Son replik bunu doğrular.
+The trees in this region lose their leaves early in autumn.|Sonbahar açıklaması kayalardan çıkan suyla bağ kurmaz.
+The label gives the season in which the photograph was developed.|Banyo zamanı suyun neden vurgulandığını açıklamaz.
+A spring inside the camera had to be replaced.|Mekanik yay anlamı son replikteki doğal olaya uymaz.
+The rocks were added to the photograph years later.|Görsel müdahale, dosyalama başlığını açıklamaz.
+
++Önerinin kanıtla sınanması|Ava: Let’s use the number of books returned late to rank the branches.~Emir: ----~Ava: Fair enough. We’ll divide it by the number of loans each branch made over the same period.|Son replikte eklenen payda hangi karşılaştırma sorununu gideriyor?^Farklı hacimlerde aynı gecikme eğilimi farklı toplamlar üretir.
+Wouldn’t busy branches look worse at the same late-return rate?|Toplam ödünç sayısının etkisi bir oran hesaplanarak azaltılır.
+Do the branches all charge the same fine per day?|Ödünç sayısına bölmek ceza tutarı farkını düzeltmez.
+How do we know which individual books were damaged?|Gecikme oranı hasarlı kitapları belirlemez.
+Wouldn’t it tell us more to count the days each book was overdue instead?|Yeni hesapta gün sayısı yer almıyor.
+Should we compare the age of the collections first?|Koleksiyon yaşı önerilen payda değildir.
+
+İstisnanın kapsamı|Leila: I thought the entire collection was available online now.~Max: ----~Leila: Then I’ll still need to come in to hear the interviews, even though I can read the transcripts at home.|Son replikte hangi içeriğe nereden erişildiğini iki sütunda düşün.^Ses kayıtlarıyla yazılı dökümler için farklı erişim koşulları gerekir.
+You can read the texts online, but the recordings stay here.|Metinlere evden, seslere yalnız merkezde erişilebilir.
+We’ve put the recordings online but kept all written versions here.|Ses ile yazının erişim yerlerini değiştirir.
+Nothing from the interviews has been made available in any format.|Evden okunabilen dökümlerle çelişir.
+You can listen from home once you’ve read the transcripts.|Son replikte merkeze gelmek hâlâ gereklidir.
+The interviews were conducted in person rather than by telephone.|Görüşme yöntemi arşivdeki erişim koşullarını açıklamaz.
+
++Zorunlu koşul|No application will be considered unless it is accompanied by a signed statement.|İmzalı belgenin hangi aşama için gerekli olduğunu ve tek başına yeterli olup olmadığını belirle.^İmzalı açıklama bulunması değerlendirmeye girmek için gerekli koşuldur. Kabul sonucu bildirilmez.
+A signed statement must be submitted with an application for it to be considered.|Açıklamanın başvuruyla verilmesi değerlendirme için gereklidir.
+Every application with a signed statement is certain to be approved.|Gerekli koşulu onay garantisine dönüştürür.
+Only applicants whose requests have been approved need to sign a statement.|İmzayı değerlendirme öncesinden onay sonrasına taşır.
+Applications may be considered before a signed statement is provided.|Belgenin başvuruya eşlik etmesi şartını kaldırır.
+An unsigned statement is enough provided that the application itself is signed.|Başvurunun imzasını açıklamanın imzası yerine koyar.
+
++Beklenmeyen erkenlik|Hardly had the new timetable come into force when complaints about the last train began to arrive.|Hardly ... when kalıbının olayların aralığına etkisini düşün.^İkinci olay birinciden hemen sonra başlar. Nicelik hakkında ayrı bir yargı yoktur.
+The new timetable barely took effect before complaints about the last train began.|Yeni tarifenin uygulanmasıyla yakınmaların başlaması arasındaki çok kısa süre korunur.
+Almost no one complained about the last train after the timetable changed.|Hardly sözcüğünü şikâyet sayısına yanlış bağlar.
+Complaints about the last train had largely stopped before the new timetable was introduced.|Başlamayı bitmeye, sonrayı önceye çevirir.
+The timetable was changed immediately in response to complaints about the last train.|Olay sırasını ters çevirir ve neden ekler.
+It took a considerable time for passengers to notice the change to the last train.|Çok kısa aralığı uzun beklemeye dönüştürür.
+
++Olumsuz kiplik|The fact that no earlier edition has been found does not necessarily mean that this was the first.|Bulamama eylemiyle geçmişte var olmamayı ayır.^Not necessarily, ilk baskı olma ihtimalini dışlamadan bunun kesin sonuç olmadığını bildirir.
+There may have been an earlier edition even though none has so far come to light.|Henüz bulunmayan eski bir baskının varlığı olası kalır.
+This cannot have been the first edition, since earlier ones have been lost.|Daha önceki baskıları ve kaybolduklarını kesinleştirir.
+There is no reason to doubt that the earliest edition has been located.|Kaynağın açık bıraktığı kuşkuyu ortadan kaldırır.
+An earlier edition will certainly be found if the search continues.|Gelecekteki keşfi garanti eder.
+The first edition was discovered only after a later one had been identified.|Keşif sırası ekler ve iki baskıyı da bulunmuş sayar.
+
+Karşılaştırma ve özne|The longer the negotiations went on, the less willing either side became to make concessions.|Süre artarken isteklilik iki tarafta hangi yönde değişiyor?^The longer ... the less ... birlikte değişimi gösterir. Gerçekten kaç ödün verildiği söylenmez.
+As the talks continued, both parties grew increasingly reluctant to compromise.|İki tarafın da ödün verme isteği giderek azalır.
+One party became more willing to compromise as the other became less so.|Yönü taraflar arasında farklılaştırır.
+The parties made fewer concessions than they had originally agreed to make.|İstek yerine davranış sayısını verir ve ön anlaşma ekler.
+The talks ended because neither side had ever been willing to negotiate.|Görüşmenin sona erdiği ve nedeninin bilindiği söylenmez.
+The more concessions the two parties made, the longer the talks lasted.|Süre ile istek arasındaki ilişkiyi verilen ödün sayısına taşır.
+
