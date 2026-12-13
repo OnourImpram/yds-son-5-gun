@@ -30,8 +30,8 @@ Eşzamanlı gözlemin gerekçesi|It was only after the second telescope was brou
 since the stars lay too far apart to fit within a single field of view|İki yıldız tek görüş alanına sığmıyorsa eşzamanlı gözlem için iki teleskoba ihtiyaç duyulması anlaşılır.
 because the first telescope had always shown both stars together in a single image|İlk teleskop zaten iki yıldızı tek görüntüde veriyorsa ikinci teleskop eşzamanlı gözlemi ilk kez mümkün kılmış olamaz.
 although the team had taken simultaneous pictures of both stars with the first telescope alone|Önceden tek teleskopla eşzamanlı fotoğraf çekilmiş olması only after ile belirtilen ilk olanağı geçersiz kılar.
-as neither telescope could be used while the other was in operation|Teleskopların birlikte kullanılamaması, iki ayrı araçla aynı anda gözlem yapılmasını engeller.
-given that the second instrument could be used only after the first had been permanently removed|İlk araç kalıcı olarak kaldırıldığında iki aracı bir arada kullanmanın getireceği avantaj açıklanamaz.
+as the team had already observed both stars at once using only the original telescope|İlk teleskopla iki yıldızın birlikte gözlemlenmiş olması, bunun ancak ikincisinden sonra mümkün olduğu bilgisiyle çelişir.
+given that both stars had already been observed simultaneously before either instrument arrived|Gözlem daha iki teleskop da gelmeden eşzamanlı yapılabilmişse only after ifadesi geçersiz kalır.
 
 +Oran ile sayı ayrımı|Although the proportion of households renting their homes fell from one half to one third, ----.|Kesrin paydasını sabit kabul etme. Örneğin başlangıçta 300 hane olduğunu varsay.^Oran düşerken kiracı hane sayısı artabilir. Bunun için toplam hane sayısının ne ölçüde değiştiğini kontrol et.
 the number of renting households rose because the total number of households doubled|300 hanenin yarısı 150, 600 hanenin üçte biri 200 eder. Oran düşerken sayı artar.
@@ -74,4 +74,81 @@ a bedroom used for paid work in the evenings would qualify even if someone slept
 a room used solely for unpaid voluntary work would qualify as a home office|Tek amaç koşulunu sağlar ama yapılan iş ücretsiz olduğundan ücretli iş koşulu karşılanmaz.
 a room reserved entirely for paid translation work would be excluded from the survey|Yalnızca ücretli çeviri yapılan oda her iki ölçütü sağlar. Çeviri için bir istisna verilmemiş.
 any room containing a computer would qualify regardless of how the room was used|Tanım donanımı değil kullanım amacını temel alır. Bilgisayar bulunması yeterli bir koşul değildir.
+
+Karşılaştırmada ortak boyut|Whereas the first edition of the cookbook grouped recipes according to their main ingredient, ----.|İki baskı arasındaki karşılaştırmanın hangi özelliğe dayandığını belirle.^İlk baskıdaki sınıflandırma ölçütüne karşılık ikinci baskıda farklı bir sınıflandırma ölçütü verilmesi gerekiyor.
+the revised edition arranges them by the time required to prepare each dish|Malzemeye göre gruplamanın karşısına hazırlama süresine göre sıralama konuyor. İki baskı aynı yönden karşılaştırılıyor.
+the revised edition retains exactly the same groupings and the same order|Hem gruplar hem sıralama aynıysa whereas ile vurgulanacak bir ayrım kalmaz.
+the main ingredient determined where each recipe appeared in the first edition|İlk baskının düzenini başka sözlerle tekrar eder. Karşılaştırmanın ikinci tarafı yok.
+the revised edition still places dishes with the same main ingredient together|İki baskıda da asıl malzemeye göre gruplama sürüyor. Ortak özellik bir karşıtlık oluşturmuyor.
+the first edition contained no sections based on the ingredients of the recipes|İlk baskıda malzemeye dayalı bölümler bulunmadığını söyleyerek ilk bilgiyi geçersiz kılar.
+
++Gerekli koşulun kapsamı|A photograph could enter the final round only if both judges recommended it. Since one judge recommended every photograph in the collection, ----.|Only if ile verilen gereklilik hangi fotoğrafları dışarıda bırakır? Bir jüri üyesinin bütün fotoğrafları seçmesi yeterli mi?^İki olumlu oy da zorunlu. Bir üyenin tümünü önermesi, diğerinin olumsuz oyunun etkisini ortadan kaldırmaz.
+no photograph rejected by the other judge could reach the final round|Diğer üyenin reddettiği fotoğraf iki olumlu oyu birden alamaz. Gerekli koşul gerçekleşmez.
+every photograph in the collection was automatically entitled to enter the final round|Tek olumlu oyu yeterli kabul eder. İkinci üyenin oyu da zorunludur.
+the other judge was required to recommend every photograph in the collection as well|Fotoğrafın geçme koşulu, iki jüri üyesinin aynı seçimleri yapma zorunluluğu anlamına gelmez.
+rejecting a single photograph meant rejecting every photograph in the collection|Olumsuz oy yalnızca ilgili fotoğrafı doğrudan eler. Tüm koleksiyon için toplu karar kuralı verilmedi.
+photographs receiving just one recommendation were guaranteed a place in the final round|Yalnızca bir öneriyle finali garanti eder. Kuralda her iki üyenin önerisi gerekiyor.
+
+Yöntem değişikliği|Rather than ask participants to estimate from memory how long they spent commuting each month, ----.|Bellekten geriye dönük bir tahminin yerini alabilecek kayıt biçimini düşün. İki eylemin öznesi aynı olmalı.^Rather than sonrasında vazgeçilen yöntem var. Ana cümle aynı sürenin farklı biçimde ölçülmesini sağlayan bir yöntem sunmalı.
+the team asked them to note the start and end of each journey as it occurred|Yolculuk anında tutulan başlangıç ve bitiş kayıtları toplanarak süre hesaplanabilir. Aylık tahmine ihtiyaç kalmaz.
+the team asked them at the end of each month to recall their total travel time|Ay sonundaki bellek tahmini girişte vazgeçildiği belirtilen yöntemle aynıdır.
+the team had them guess their monthly commuting time without consulting any records|Kayıtsız bir aylık tahmin yine belleğe dayanır. Alternatif bir ölçme yöntemi sunmaz.
+a diary was distributed in which the start and end of each journey could be recorded|Günlük anlam bakımından uygun görünür ancak rather than ask eylemini gerçekleştiren bir günlük olamaz.
+the researchers requested a rough monthly estimate based entirely on what participants remembered|Aynı yöntemi farklı kelimelerle tekrar eder. Based entirely on what participants remembered belleğe dayalı tahmini koruyor.
+
+Kapsam dışı gruplar|Since the employment figures cover only firms with at least fifty employees, ----.|At least fifty eşiğinde hangi büyüklükteki firmalar içeri alınır?^Verinin kapsadığı ve dışarıda bıraktığı kesimi ayır. Yalnızca dışarıdaki firmalarda görülen hareket bu sayılara yansımayabilir.
+they may miss a recovery confined to firms with fewer than fifty employees|Elli kişinin altındaki firmalar sayılmıyor. Yalnızca bu firmalardaki toparlanma veride görünmeyebilir.
+they provide a complete picture of employment in firms with fewer than fifty employees|Kapsam dışında kalan firmalar hakkında eksiksiz bilgi verildiğini öne sürer.
+they necessarily omit every firm employing exactly fifty people at the time of the survey|At least fifty ifadesi tam elli çalışanı olan firmaları da kapsar.
+they can be used to count the workers in every firm regardless of its size|Büyüklük eşiğini tümüyle ortadan kaldırır. Küçük firmaların çalışanları sayılmamış.
+they prove that employment has fallen in all firms with fewer than fifty employees|Verinin dışında kalmak istihdamda düşüş yaşandığını kanıtlamaz. Bu firmalar ölçülmüyor.
+
+Ödünleme anlamındaki much as|Much as she admired the novel’s intricate plot, ----.|Much as ile başlayan ifade burada beğeninin derecesini mi karşılaştırıyor, yoksa bir eleştiriye mi zemin hazırlıyor?^Konunun ustaca işlenişi beğeniliyor. Ödünleme yapısını tamamlamak için başka bir boyutla ilgili çekince aranıyor.
+the critic thought some of the characters lacked depth|Eleştirmen olay örgüsünü beğense de karakterlerin bir kısmını yüzeysel buluyor. İki değerlendirme birlikte mümkün.
+the critic praised the author for weaving so many threads together|Çok sayıda olayın birleştirilmesini övmek, ilk bölümdeki beğeniyi destekler. Bir çekince getirmez.
+the critic particularly admired the way the story unfolded|Olayların gelişim biçimine duyulan hayranlık ilk yargıyla aynı yöndedir.
+the critic regarded the plot as the strongest feature of the book|Olay örgüsünü kitabın en güçlü yanı saymak, ilk bölümdeki beğeninin doğrudan devamıdır.
+the critic had never found anything to admire in the novel|Romanda beğendiği hiçbir şey olmadığını söyler. İlk bölümde açıkça dile getirilen beğeniyi de reddeder.
+
++Nedensel yorumu sınama|Sales fell in the week after the shop removed its window display. Before attributing the decline to that decision, however, ----.|After zaman sırası veriyor. However ile başlayan devamda hangi alternatif etkenin kontrol edilmesi gerekir?^Vitrinin kaldırılması ile satış düşüşü art arda olmuş. Nedeni buna bağlamadan önce düşüşü açıklayabilecek başka bir değişikliği araştıran seçeneği bul.
+the owner checked whether nearby roadworks had also reduced the number of passers-by|Yol çalışması dükkân önünden geçenleri azaltarak satışları etkilemiş olabilir. İşletmeci bu alternatif açıklamayı inceliyor.
+the owner took the timing alone as conclusive evidence that the display had caused the decline|Sadece zaman sırasını kesin kanıt sayarak girişte henüz yapılmadığı söylenen nedensel atfı hemen yapıyor.
+the owner had already identified the removal of the display as the only possible cause|Tek açıklama olarak vitrin kararını zaten kabul etmiş oluyor. Başta sözü edilen değerlendirme öncesi aşamaya uymaz.
+the owner announced that removing the display was the sole reason for lower sales|Kararın tek neden olduğunu duyurmak doğrudan nedensel atıftır. Before ile aranan önceki inceleme basamağını sağlamaz.
+the owner blamed the decline entirely on the decision to leave the window empty|Vitrini boş bırakmayı tek neden saymak girişte ertelenen işlemin kendisini tekrarlar.
+
+-Seçenekler arasında paralellik|Tenants who cannot attend the meeting in person may either send a representative ----.|Either hangi sözcükle eşleşiyor? May yardımcı fiilinden sonra iki eylemin biçimini kontrol et.^Kiracıların katılım için kullanabileceği iki yol veriliyor. İlk eylem send olduğundan ikinci eylem de aynı biçimde olmalı.
+or submit their comments in writing beforehand|Either send … or submit, kiracılara temsilci gönderme veya önceden yazılı görüş sunma seçeneği tanır.
+nor submit their comments in writing beforehand|Nor normalde neither ile eşleşir. Başlangıçta olumlu iki seçenek açan either var.
+or submitting their comments in writing beforehand|Submitting, may sonrasında yer alan yalın send ile paralel değildir.
+and to submit their comments in writing beforehand|And iki eylemi birlikte ister. Ayrıca ikinci eylemdeki to, may ile kurulan dizilişe uymaz.
+or their comments must be submitted in writing beforehand|İkinci bölüm farklı bir özne ve zorunluluk bildiriyor. Either sonrasında aynı öznenin iki olası eylemi bekleniyor.
+
+Olasılığı zamanla eleme|The sketch could not have been drawn from direct observation of the completed fountain, ----.|Çizimin tamamlanmış çeşmeye bakılarak yapılmasını hangi kronolojik bilgi imkânsız kılar?^Could not have been drawn güçlü bir çıkarım bildiriyor. Resmi çizen kişinin bitmiş çeşmeyi görme ihtimalini ortadan kaldıran gerekçeyi ara.
+as the artist died several months before the last section was put in place|Çeşmenin son bölümü eklenmeden önce sanatçı ölmüş. Tamamlanmış hâlini doğrudan görmüş olamaz.
+since the artist often sat in front of the fountain after it was completed|Çeşmenin karşısında oturması bitmiş hâlini görmüş olabileceğini destekler. İmkânsızlığı göstermez.
+because the artist had been invited to draw the finished fountain on its opening day|Açılışa davet edilmek doğrudan gözlem fırsatı yaratır. Böyle bir davet gözlemi dışlamaz.
+given that the artist’s studio overlooked the fountain for years after its completion|Atölyenin konumu bitmiş çeşmeyi gözlemlemeye elverişlidir. Aranan engeli oluşturmaz.
+as the date on the sketch was a year later than the completion of the fountain|Çizim üzerindeki tarihin daha geç olması, bitmiş çeşmenin gözlenebilmesine zaman tanır.
+
+-Ölçülen davranışı ayırma|The school recorded every book borrowed by a pupil, but it had no way of knowing how many of those books were read to the end. Consequently, ----.|Bir kitabı ödünç almakla bitirmek arasındaki farkı koru. Kayıtlar hangi soruya cevap verebilir?^Consequently doğrudan bu bilgi sınırından çıkan sonucu istiyor. Ödünç alma kaydı okumanın tamamlanıp tamamlanmadığını içermiyor.
+loan records alone could not show how many books pupils had finished|Kayıtlar kitabın ödünç alındığını gösterir. Kaçının bitirildiğini bulmak için ek bilgi gerekir.
+the school could treat the total number of loans as the number of completed books|Her ödünç almayı bitirme sayıyor. Bu eşitliği destekleyecek bilgi bulunmuyor.
+the school had no way of counting the books pupils had borrowed|Kayıt altına alınan ödünç alma işlemlerinin de sayılamadığını iddia eder. İlk cümle bunun tam tersini belirtiyor.
+the records proved that most pupils returned their books without finishing them|Bir davranışın ölçülmemesi, çoğunluğun onu yapmadığını göstermez.
+the school could tell exactly which pupils had finished every book they borrowed|Kimin tüm kitaplarını bitirdiğini saptamak, kayıtlarda bulunmayan bir bilgiyi gerektiriyor.
+
+Geçmiş koşulda devrik yapı|The town lost its last rehearsal venue in June and the summer workshops were cancelled for lack of space. Had a nearby school offered the use of its hall, ----.|Had a nearby school offered ifadesini if ile yeniden kur. İptal edilen etkinlikler hangi döneme ait?^Salonun tahsis edilmesi gerçekleşmemiş bir geçmiş koşul. Bu durumda iptalin önüne geçilmiş olabileceği anlatılmalı.
+the workshops might have gone ahead as planned|Might have gone ahead, geçmişte salon sağlansaydı atölyelerin yapılabilmiş olabileceğini anlatır.
+the workshops will certainly be held there next summer|Gelecek yaz için kesin bir plan bildiriyor. Önceki yazın gerçekleşmeyen koşuluna sonuç vermiyor.
+the organisers had already accepted the offer before the school made it|Teklifi yapılmadan önce kabul etmiş gösterir. Koşulun gerçekleşmemiş niteliği de kaybolur.
+the workshops were in fact held there throughout the same summer|Atölyelerin gerçekten yapıldığını söylüyor. Verilen bilgiye göre o yaz etkinlikler iptal edilmiş.
+the organisers would have had no indoor space available for the workshops|Salon kullanımının sağlandığı varsayımında hiç kapalı yer bulunmadığını söyler. Koşulun verdiği imkânı reddeder.
+
+Amaç ve uygulama farkı|The council introduced online applications to make the process easier for people living far from its offices. In practice, however, ----.|Yeni hizmetten yararlanması hedeflenen kişileri ve hizmete erişmenin ön koşulunu belirle.^In practice, however, uygulamada amacın gerçekleşmesini zorlaştıran bir durum bekletiyor. Uzakta yaşayanların çevrim içi sisteme erişimini düşün.
+some of the most remote villages lacked a reliable internet connection|Hizmetin asıl hedefindeki köylerden bazılarında bağlantı yetersiz. Amaçlanan kolaylığa erişim bu nedenle sınırlı.
+people in remote villages no longer needed to travel to the council offices|Yolculuk gereğinin ortadan kalkması projenin amaçlanan yararı. Ancak ifadesinin gerektirdiği engeli göstermiyor.
+the new system made it easier for distant residents to apply from home|İlk cümledeki hedefe ulaşıldığını açıklıyor. Uygulamada bir aksama ya da terslik yok.
+the largest time savings were reported by those living farthest from the offices|En uzaktakilerin en çok zaman kazanması başlangıçtaki amaçla uyumlu bir sonuçtur.
+every village had the reliable internet access required to use the system|Tüm köylerin gerekli internet erişimine sahip olması hizmetin kullanımını kolaylaştırır. Beklenen engeli ortaya koymaz.
 
