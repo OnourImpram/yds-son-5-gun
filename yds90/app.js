@@ -1,4 +1,5 @@
 import * as engine from './engine.js';
+import * as learning from './learning-psychology.js';
 import * as api from './api.js';
 import {EXAM_CALENDAR} from './config.js';
 import {icon,studyMark} from './icons.js';
@@ -23,7 +24,7 @@ const minutes = n => `${Math.round(Number(n)||0)} dk`;
 const storageKey='yds90.guest.study.v1';
 let route='bugun', profile={}, state, identity=null, bank=[], vocabulary=[], lessons={}, questionMap=new Map(), ready=false;
 let profileRev=0,progressRev=0,serial=Promise.resolve(),storageProblem='',cloudBlocked=false,authMode='login';
-let dayPicked=0,phasePicked=-1,lessonPicked='',analyticsTab='overview',wordFilter='all',wordId='',revealed=false,wordDone=false,wordDraft='';
+let dayPicked=0,phasePicked=-1,lessonPicked='',analyticsTab='overview',wordFilter='all',wordId='',wordDone=false,wordDraft='';
 let authMessage='',authBusy=false,actionBusy=false,adminRows=null,adminDetail=null,adminError='',adminLoading=false;
 let direction='en-tr',gradedWords=new Set(),guestSnapshot=null,guestConflict=false;
 let selectedType='',practiceCount=10,examForm='A',enduranceMinutes=30,elapsedStart=0,toastTimer=0,dialogFocus=null;
@@ -40,8 +41,9 @@ const studyContext = () => ({defaults:defaults(),questions:questionMap,bank});
 const normalizeState = (data,preferences={}) => normalizeStudy(data,preferences,studyContext());
 let pendingWrites=0,queuedSave=null,blockedCode='',guestUnsaved=false,guestCorrupt=false;
 let readSequence=0,adminRequest=0,restoreUnavailable=false,renderedDay='';
-let historyType='',historyCause='',historyWindow='all',historyConfidence=false;
-let lessonDraft='',lessonDirty=false,wordSessionGoal=0;
+let historyType='',historyCause='',historyWindow='all',historyConfidence=false,historyGroup='';
+let lessonDraft='',lessonDirty=false,lessonCheckDraft='',wordSessionGoal=0,nextCheckAt=Infinity;
+let pendingRepair=null;
 const unsaved = () => ready && (identity ? pendingWrites>0 || cloudBlocked : guestUnsaved);
 const guestConflictText = 'Kayıt başka bir sekmede değişti. Bu sekmedeki çalışmanı yedekleyip güncel cihaz kaydını açabilirsin.';
 
@@ -138,11 +140,12 @@ function rebind(){
 }
 function resetView(){
   closeModal();$('overlay').replaceChildren();dialogFocus=null;activeAudio?.pause();activeAudio=null;
-  dayPicked=0;phasePicked=-1;wordId='';revealed=false;wordDone=false;wordDraft='';lessonPicked='';
+  dayPicked=0;phasePicked=-1;wordId='';wordDone=false;wordDraft='';lessonPicked='';
   wordSearch='';wordFilter='all';direction='en-tr';gradedWords=new Set();origin=null;resultsOpen=false;
   pendingImport=null;reviewNumber=0;adminRows=null;adminDetail=null;adminError='';adminLoading=false;elapsedStart=0;
   lessonDraft='';lessonDirty=false;wordSessionGoal=0;analyticsTab='overview';historyType=historyCause='';
-  historyWindow='all';historyConfidence=false;historyLimit=40;quizSummaryTab='all';
+  historyWindow='all';historyConfidence=false;historyGroup='';historyLimit=40;quizSummaryTab='all';
+  lessonCheckDraft='';nextCheckAt=Infinity;pendingRepair=null;
   quizSetup='adaptive';practiceCount=10;examForm='A';enduranceMinutes=30;selectedType='';renderedDay='';authMessage='';restoreBusy=false;examPending=null;
 }
 async function openAccount(user){
@@ -281,7 +284,40 @@ function onboarding(){
 function needsStart(){
   return !state.config.started && !state.run && !state.lastRun && !state.attempts.length &&
     !Object.keys(state.reviews).length && !Object.keys(state.completed).length &&
-    !state.lessonsRead?.length && profile.baselineCorrect==null && !profile.displayName && !profile.startDate;
+    !state.lessonsRead?.length && !Object.keys(state.learning?.lessons||{}).length &&
+    !Object.keys(state.learning?.pendingWords||{}).length && profile.baselineCorrect==null && !profile.displayName && !profile.startDate;
+}
+function intentionContent(){
+  const plan=state.learning?.intention;
+  return `${plan?`<p><b>${esc(plan.cue)}</b> ${icon('arrow',15)} ${esc(plan.response)}</p>`:''}
+    ${button(plan?'Başlama planımı düzenle':'Kendime bir başlama planı yaz','edit-intention','linkbtn','calendar','aria-haspopup="dialog"')}`;
+}
+function editIntention(){
+  const plan=state.learning?.intention;
+  modal('Çalışmaya nasıl başlayacağım?',`<form id="intention-form">
+    <p class="form-hint">Günlük hayatından bir an ve o anda atabileceğin küçük bir adım seç. Planını Bugün sayfasında görürsün. Bildirim gönderilmez.</p>
+    <div class="fields">
+      <label class="wide">Ne zaman?<input name="cue" maxlength="120" required autocomplete="off" value="${esc(plan?.cue)}" placeholder="Kahvaltıdan sonra masayı topladığımda"></label>
+      <label class="wide">İlk ne yapacağım?<input name="response" maxlength="160" required autocomplete="off" value="${esc(plan?.response)}" placeholder="Üç kelime kartını yanıtlayacağım."></label>
+    </div>
+    <div class="actions"><button class="btn primary" type="submit">Planı kaydet</button>
+    ${plan?button('Planı kaldır','clear-intention','btn subtle'):button('Vazgeç','dismiss','btn subtle')}</div>
+  </form>`);
+}
+function saveIntention(form){
+  const data=form&&new FormData(form);
+  const plan=data?{cue:String(data.get('cue')||'').trim(),response:String(data.get('response')||'').trim()}:null;
+  if(plan&&(!plan.cue||!plan.response)){
+    const field=form.elements?.namedItem(!plan.cue?'cue':'response');
+    field?.setCustomValidity('Başlama anını ve ilk adımını yaz.');
+    field?.reportValidity();return;
+  }
+  state=learning.setIntention(state,plan);closeModal();
+  // Keep any unfinished edits in the separate profile form intact.
+  const box=$('intention-card');
+  if(box){box.innerHTML=intentionContent();box.querySelector('button')?.focus({preventScroll:true});}
+  const epoch=accountEpoch;
+  scheduleSave().then(saved=>{if(saved&&epoch===accountEpoch)toast(plan?'Başlama planın kaydedildi.':'Başlama planın kaldırıldı.');});
 }
 function weekCard(w,detail=false){
   const max=Math.max(1,...w.days.map(d=>d.total)),rec=w.recommendation;
@@ -304,7 +340,7 @@ function weekCard(w,detail=false){
       <p>${esc(rec.reason)}</p>
       <div class="actions">${button(state.run?'Oturuma dön':rec.action,'recommend','btn primary','arrow')}
        ${w.highConfidenceErrors?button('Emin olduğum yanlışlar','confident-errors','btn subtle','list'):''}</div>
-      <div class="due-summary">${button(`${w.dueQuestions} soru tekrarı`,'due-questions','linkbtn','repeat',w.dueQuestions?'':'disabled')}${button(`${w.dueWords} kart tekrarı`,'due-words','linkbtn','cards',w.dueWords?'':'disabled')}</div>
+      <div class="due-summary">${button(`${w.dueQuestions} soru tekrarı`,'due-questions','linkbtn','repeat',w.dueQuestions?'':'disabled')}${button(`${w.dueWords} kart tekrarı`,'due-words','linkbtn','cards',w.dueWords?'':'disabled')}${lessonDueLink()}</div>
     </section></div>`;
 }
 function nextTask(plan){
@@ -337,6 +373,7 @@ function dashboard(){
     `<div class="dashboard-top"><section class="feature">${studyMark}<div class="feature-content">
        <div class="feature-kicker"><span></span>${d}. GÜN <i></i> ${esc(plan.phase?.name||plan.phase||'Çalışma planı')}</div>
        <h2>${esc(title)}</h2><p>${esc(copy)}</p>${button(action,'quick-start','btn hero-btn','play')}</div></section>${agenda(d,cal.status==='active')}</div>
+    <div id="intention-card" class="intention">${intentionContent()}</div>
     <div class="section-title"><h2>Bu hafta</h2>${link('İlerlememi gör','ilerleme','arrow')}</div>
     ${weekCard(w)}
     <div class="section-title"><h2>Başlangıçtan bugüne</h2>${link('Soru atölyesi','pratik','arrow')}</div>
@@ -368,7 +405,7 @@ function planPage(){
 }
 
 let origin=null,quizSetup='adaptive',resultsOpen=false,reviewNumber=0,quizSummaryTab='all';
-const gradeLabels=['Hatırlamadım','Zorlandım','Hatırladım','Kolaydı'];
+const gradeLabels=['Yanlıştı','Kısmen / yardımla','Kendim buldum','Kolayca buldum'];
 
 function practicePage(){
  if(state.run)return quizPage();
@@ -492,9 +529,35 @@ function quizPage(){
       ${navButtons}<div class="question-map">${nav}</div>${button('Oturumu bitir','finish-prompt','btn subtle full')}</aside>
   </div>`;
 }
+function repairContent(code){
+  const recipe=learning.repairRecipe(code);
+  return recipe?`<strong>${esc(recipe.title)}</strong><p>${esc(recipe.action)}</p><p>${esc(recipe.check)}</p>`:'';
+}
 function causeSelector(q,a){
- const attempt=a.attemptId&&state.attempts.find(x=>x.id===a.attemptId&&x.questionId===q.id),isWrong=a.choice!==q.answer;
- return isWrong&&attempt?`<label class="classify">Bu soruda seni ne yanılttı?<select data-question="${esc(q.id)}" data-error-attempt="${esc(attempt.id)}"><option value="">Bir neden seç (isteğe bağlı)</option>${Object.entries(engine.ERROR_CODES).map(([code,label])=>`<option value="${code}" ${attempt.reportedError===code?'selected':''}>${esc(label)}</option>`).join('')}</select></label>`:'';
+  if(a.choice===q.answer||!a.attemptId)return '';
+  const attempt=state.attempts.find(x=>x.id===a.attemptId&&x.questionId===q.id);
+  if(!attempt)return '';
+  const selected=attempt.reportedError;
+  return `<div class="attempt-review">
+    <label class="classify">${a.choice==null?'Bu soruyu neden boş bıraktın?':'Bu soruda seni ne yanılttı?'}
+      <select data-question="${esc(q.id)}" data-error-attempt="${esc(attempt.id)}">
+        <option value="">Bir neden seç (isteğe bağlı)</option>
+        ${Object.entries(engine.ERROR_CODES).map(([code,label])=>`<option value="${code}" ${selected===code?'selected':''}>${esc(label)}</option>`).join('')}
+      </select>
+    </label>
+    <div class="repair-recipe" aria-live="polite">${repairContent(selected)}</div>
+    <label class="repair-reflection">Hangi kanıt kararımı değiştirdi? <small>(isteğe bağlı)</small>
+      <textarea rows="2" maxlength="500" data-repair-note="${esc(attempt.id)}" data-question="${esc(q.id)}" placeholder="Örneğin ‘only’ sözcüğü ifadenin kapsamını daraltıyor.">${esc(attempt.repairNote)}</textarea>
+      <small>Bu yanıta ait not, yazı alanından çıkınca kaydedilir.</small>
+    </label>
+  </div>`;
+}
+function persistRepair(){
+  if(!pendingRepair||!available())return;
+  const {id,question,text}=pendingRepair;
+  pendingRepair=null;
+  state=learning.setRepairNote(state,id,text,question);
+  scheduleSave();
 }
 function solutionChoices(q,a){
   return `<ol class="explanation-list">${q.options.map((o,i)=>`<li class="${i===q.answer?'key':i===a.choice?'miss':''}"><b>${letters[i]} · ${esc(o)}</b>
@@ -585,51 +648,129 @@ function wordExtras(w){
 }
 function wordQueue(){
   const due=new Set(engine.dueReviews(state)),seen=new Set(Object.keys(state.reviews));
+  const waiting=id=>!!state.learning?.pendingWords?.[id];
+  const resumeFirst=cards=>[...cards.filter(w=>waiting(w.id)),...cards.filter(w=>!waiting(w.id))];
   const assigned=origin?.kind==='review'?origin.wordIds:[];
   const remaining=vocabulary.filter(w=>!gradedWords.has(w.id)&&!assigned.includes(w.id));
   const pending=remaining.filter(w=>due.has(w.id)),fresh=remaining.filter(w=>!seen.has(w.id));
   const planned=assigned.filter(id=>!gradedWords.has(id)).map(id=>vocabulary.find(w=>w.id===id)).filter(Boolean);
-  if(wordFilter==='due')return pending;
-  if(wordFilter==='new')return fresh;
-  return [...planned,...pending,...fresh,...(origin?.kind==='review'?remaining.filter(w=>seen.has(w.id)&&!due.has(w.id)):[])];
+  if(wordFilter==='due')return resumeFirst(pending);
+  if(wordFilter==='new')return resumeFirst(fresh);
+  // A manually opened card may already have a future due date. Resume its
+  // incomplete comparison without displacing the assigned cards of a plan.
+  const early=remaining.filter(w=>seen.has(w.id)&&!due.has(w.id)&&(origin?.kind==='review'||waiting(w.id)));
+  return [...resumeFirst(planned),...resumeFirst([...pending,...fresh,...early])];
 }
 function resetWords(filter='all',task=null){
+  activeAudio?.pause();activeAudio=null;
   origin=task;gradedWords=new Set(task&&!isDone(task.day,task.taskId)?state.dailyVocabs?.[task.day]||[]:[]);
-  wordFilter=filter;wordDone=revealed=false;wordId=wordDraft='';reviewNumber=gradedWords.size;wordSessionGoal=0;
+  wordFilter=filter;wordDone=false;wordId=wordDraft='';reviewNumber=gradedWords.size;wordSessionGoal=0;
   if(task)direction='tr-en';
+}
+function recallButtons(kind,draft){
+  const written=!!draft.trim(),action=kind==='word'?'reveal':'lesson-reveal';
+  return `<div class="recall-buttons">
+    ${button('Yazdığımı karşılaştır',action,'btn primary','eye',`id="${kind}-typed" ${written?'':'hidden disabled'}`)}
+    ${button('Zihnimde ya da sesli yanıtladım',kind+'-spoken','btn primary','eye',`id="${kind}-spoken" ${written?'hidden disabled':''}`)}
+    ${button('Hatırlayamadım',kind+'-miss','btn subtle')}
+  </div>`;
+}
+function updateRecallButtons(kind,draft){
+  const written=!!draft.trim();
+  for(const [name,hide] of [['typed',!written],['spoken',written]]){
+    const control=$(kind+'-'+name);
+    if(control)control.hidden=control.disabled=hide;
+  }
+}
+function revealRecall(kind,method){
+  const word=kind==='word';
+  if(!['typed','spoken','miss'].includes(method)||route!==(word?'kelime':'dersler'))return;
+  const draft=word?wordDraft:lessonCheckDraft;
+  if(method==='typed'&&!draft.trim()){
+    toast('Yanıtını yazabilir, zihninden yanıtlayabilir ya da “Hatırlayamadım”ı seçebilirsin.');return;
+  }
+  if(method==='spoken'&&draft.trim())return;
+  // A reveal is saved before the grade. Reopening a card or reloading cannot
+  // turn a disclosed solution into another independent first attempt.
+  if(word){
+    if(!wordId||wordDone||state.learning?.pendingWords?.[wordId]||!vocabulary.some(w=>w.id===wordId))return;
+    state=learning.beginWordRetrieval(state,wordId,{method,direction});
+  }else{
+    const checks=lessons[lessonPicked]?.transferChecks;
+    if(!checks||state.run?.mode==='simulation')return;
+    const status=learning.lessonStatus(state,lessonPicked,checks);
+    if(!status.ready||!status.check||status.pendingMethod)return;
+    state=learning.beginLessonCheck(state,lessonPicked,checks,{id:status.check.id,method});
+  }
+  scheduleSave();render();
+  document.querySelector(word?'.word-back':'.check-answer')?.focus();
+}
+function wordBack(w,reverse){
+  return `<div class="word-back" tabindex="-1">
+    <strong lang="${reverse?'en':'tr'}">${esc(reverse?w.word:w.meaning)}</strong>
+    ${wordDraft.trim()?`<p>Yanıtın · ${esc(wordDraft)}</p>`:''}
+    <p lang="en">${esc(w.example)}</p><p>${esc(w.translation)}</p>
+    ${button('Cümleyi dinle','word-audio','btn small','speaker',`data-id="${esc(w.id)}" data-kind="example"`)}
+    ${wordExtras(w)}
+    ${w.confusion?`<details><summary>Sık karışan kullanım</summary><p>${esc(w.confusion)}</p></details>`:''}
+    <details><summary>Görsel ve bellek ipucu</summary>
+      <img class="word-image" src="../images/${esc(w.id)}.png" alt="${esc(w.visual_scene||w.word)}" loading="lazy">
+      <p>${esc(w.mnemonic_story||w.association)}</p></details>
+  </div>`;
+}
+function wordRating(method){
+  const miss=method==='miss';
+  const grades=miss?button('Tekrara ekle ve devam et','grade','btn primary grade','repeat','data-i="0"'):
+    gradeLabels.map((g,i)=>button(g,'grade',`grade g${i}`,'',`data-i="${i}"`)).join('');
+  return `<div class="rate"><strong>${miss?'Bu kartı yeniden çalışabilirsin.':'Yanıtın ne kadar örtüşüyor?'}</strong>
+    <p class="form-hint">${miss?'Bir sonraki deneme 10 dakika sonra.':'Kendi değerlendirmen bir sonraki tekrar zamanını belirler.'}</p>
+    <div>${grades}</div></div>`;
 }
 function wordsPage(){
  const queue=wordQueue(),current=origin?.kind==='review'?origin:null;
  const remaining=current?.wordIds.filter(id=>!gradedWords.has(id)).length||0;
  if(!wordSessionGoal)wordSessionGoal=current?Math.max(current.count,reviewNumber+remaining):Math.min(queue.length,10);
  const progress=wordSessionGoal?`<div class="word-progress"><span>${current?`${current.day}. gün · `:''}${reviewNumber} / ${wordSessionGoal} kart</span>${meter(reviewNumber,wordSessionGoal)}</div>`:'';
- const reverse=direction==='tr-en';
  const w=wordId?vocabulary.find(w=>w.id===wordId):queue[0];
  if(w&&!wordId)wordId=w.id;
+ const pending=state.learning?.pendingWords?.[wordId],reverse=(pending?.direction||direction)==='tr-en';
  let card;
  if(wordDone||!w)card=empty('check',wordDone?'Kart oturumu tamamlandı':'Bu destede bekleyen kart yok',wordDone?`${reviewNumber} kartı değerlendirdin.`:'Yeni kartlarla çalışabilir veya kelime listesinden istediğin kartı açabilirsin.',wordDone?button('Desteye dön','word-continue','btn subtle','cards'):'');
  else {
- const back=`<div class="word-back"><strong>${esc(reverse?w.word:w.meaning)}</strong>${wordDraft?`<p>Yanıtın · ${esc(wordDraft)}</p>`:''}${reverse?button('Sözcüğü dinle','word-audio','btn small','speaker',`data-id="${esc(w.id)}" data-kind="word"`):''}<p lang="en">${esc(w.example)}</p><p>${esc(w.translation)}</p>${button('Cümleyi dinle','word-audio','btn small','speaker',`data-id="${esc(w.id)}" data-kind="example"`)}${wordExtras(w)}${w.confusion?`<details><summary>Sık karışan kullanım</summary><p>${esc(w.confusion)}</p></details>`:''}<details><summary>Görsel ve bellek ipucu</summary><img class="word-image" src="../images/${esc(w.id)}.png" alt="${esc(w.visual_scene||w.word)}" loading="lazy"><p>${esc(w.mnemonic_story||w.association)}</p></details></div>`;
- const grade=gradeLabels.map((g,i)=>button(g,'grade',`grade g${i}`,'',`data-i="${i}"`)).join('');
- card=`<article class="flashcard"><div class="card-meta"><span>${esc(w.pos)}</span><button class="audio" data-action="word-audio" data-id="${esc(w.id)}" data-kind="word" aria-label="Sözcüğü dinle" ${reverse&&!revealed?'hidden':''}>${icon('speaker',20)}</button></div><div class="word-face"><div class="eyebrow">${reverse?'Türkçe anlam':'İngilizce kelime'}</div><h3 class="${reverse?'reverse-word':''}" lang="${reverse?'tr':'en'}">${esc(reverse?w.meaning:w.word)}</h3></div>${revealed?back:`<label class="retrieval">${reverse?'Hatırladığın İngilizce kelime':'Hatırladığın anlam'} <small>(isteğe bağlı)</small><input id="word-draft" autocomplete="off" maxlength="256" placeholder="${reverse?'İngilizce kelimeyi yaz…':'Türkçe anlamını yaz…'}" value="${esc(wordDraft)}"></label>`}</article>
- ${revealed?`<div class="rate"><strong>Ne kadar kolay hatırladın?</strong><div>${grade}</div></div>`:button(reverse?'Kelimeyi göster':'Anlamı göster','reveal','btn primary full','eye')}`;
+   card=`<article class="flashcard">
+     <div class="card-meta"><span>${esc(w.pos)}</span>
+       ${!reverse||pending?`<button class="audio" data-action="word-audio" data-id="${esc(w.id)}" data-kind="word" aria-label="Sözcüğü dinle">${icon('speaker',20)}</button>`:''}
+     </div>
+     <div class="word-face" tabindex="-1"><div class="eyebrow">${reverse?'Türkçe anlam':'İngilizce kelime'}</div>
+       <h3 class="${reverse?'reverse-word':''}" lang="${reverse?'tr':'en'}">${esc(reverse?w.meaning:w.word)}</h3>
+     </div>
+     ${pending?wordBack(w,reverse):`<label class="retrieval">
+       ${reverse?'İngilizce karşılığını':'Türkçe anlamını'} önce söyle ya da yaz
+       <input id="word-draft" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="256" placeholder="${reverse?'İngilizce kelime':'Türkçe anlam'}" value="${esc(wordDraft)}">
+     </label><p class="form-hint">Yazdığın yanıt kaydedilmez. Örnekle kendin karşılaştırırsın.</p>`}
+   </article>
+   ${pending?wordRating(pending.method):recallButtons('word',wordDraft)}`;
  }
  return heading('Kelime kartları','Anlamı hafızandan çağır, örnek cümlede kontrol et ve sonraki tekrarı planla.')+
- `<div class="word-layout"><section class="panel word-panel"><div class="section-head"><div><div class="eyebrow">Hatırlama çalışması</div><h2>Çalışma destem</h2></div>${tag(`${queue.length} kart`,'neutral')}</div><div class="tabs">${[['all','Bugünkü deste'],['due','Tekrarı gelen'],['new','Yeni']].map(([k,l])=>button(l,'word-filter',`tab ${wordFilter===k?'on':''}`,'',`data-k="${k}"`)).join('')}</div><div class="direction"><span>${reverse?'Türkçe → İngilizce':'İngilizce → Türkçe'}</span>${button('Yönü değiştir','direction','linkbtn','repeat')}</div>${progress}${card}</section>
- <aside class="panel word-library"><div class="section-head"><div><div class="eyebrow">${vocabulary.length} kelime</div><h2>Kelime listesi</h2></div>${icon('cards',22)}</div>${w&&reverse&&!revealed&&!wordDone?`<p class="form-hint">İngilizce hedefi hatırladıktan sonra kelime listesini açabilirsin.</p>`: `<label class="searchbox">${icon('search',17)}<input id="word-search" type="search" value="${esc(wordSearch)}" placeholder="Kelime ara" aria-label="Kelime ara"></label><div id="word-list" class="word-list">${wordRows()}</div>`}</aside></div>`;
+ `<div class="word-layout"><section class="panel word-panel"><div class="section-head"><div><div class="eyebrow">Hatırlama çalışması</div><h2>Çalışma destem</h2></div>${tag(`${queue.length} kart`,'neutral')}</div><div class="tabs">${[['all','Bugünkü deste'],['due','Tekrarı gelen'],['new','Yeni']].map(([k,l])=>button(l,'word-filter',`tab ${wordFilter===k?'on':''}`,'',`data-k="${k}"`)).join('')}</div><div class="direction"><span>${reverse?'Türkçe → İngilizce':'İngilizce → Türkçe'}</span>${pending?tag('Değerlendirme bekliyor'):button('Yönü değiştir','direction','linkbtn','repeat')}</div>${progress}${card}</section>
+ <aside class="panel word-library"><div class="section-head"><div><div class="eyebrow">${vocabulary.length} kelime</div><h2>Kelime listesi</h2></div>${icon('cards',22)}</div>${w&&reverse&&!pending&&!wordDone?`<p class="form-hint">İngilizce hedefi hatırladıktan sonra kelime listesini açabilirsin.</p>`: `<label class="searchbox">${icon('search',17)}<input id="word-search" type="search" value="${esc(wordSearch)}" placeholder="Kelime ara" aria-label="Kelime ara"></label><div id="word-list" class="word-list">${wordRows()}</div>`}</aside></div>`;
 }
 function wordRows(){
  const q=wordSearch.toLocaleLowerCase('tr-TR').trim();return vocabulary.filter(w=>`${w.word} ${w.meaning}`.toLocaleLowerCase('tr-TR').includes(q)).map(w=>`<button data-action="pick-word" data-id="${esc(w.id)}" class="${wordId===w.id?'selected':''}"><span lang="en">${esc(w.word)}</span>${icon('right',14)}</button>`).join('')||'<p class="muted">Eşleşen kelime bulunamadı.</p>';
 }
 let activeAudio=null;
 function playWord(id,kind){
- if(!vocabulary.some(w=>w.id===id)||!['word','example'].includes(kind))return;
+ if(route!=='kelime'||wordDone||id!==wordId||!vocabulary.some(w=>w.id===id)||!['word','example'].includes(kind))return;
+ if(!state.learning?.pendingWords?.[id]&&(direction==='tr-en'||kind==='example'))return;
  activeAudio?.pause();const player=activeAudio=new Audio(`../audio/${encodeURIComponent(id)}_${kind}.mp3`);
  player.play().catch(()=>{if(activeAudio===player)toast('Bu ses kaydı açılamadı. Bağlantını kontrol edebilirsin.');});
 }
 function gradeWord(index){
-  if(!revealed||!wordId||!vocabulary.some(w=>w.id===wordId)||!Number.isInteger(index)||index<0||index>3)return;
-  state=engine.recordReview(state,wordId,index,{});
+  const pending=state.learning?.pendingWords?.[wordId];
+  if(route!=='kelime'||wordDone||!pending||!Number.isInteger(index)||index<0||index>3||pending.method==='miss'&&index!==0)return;
+  const next=learning.recordWordRetrieval(state,wordId,index,pending);
+  if(next===state||next.learning?.pendingWords?.[wordId])return;
+  state=next;
   gradedWords.add(wordId);reviewNumber=gradedWords.size;
   const current=origin?.kind==='review'?origin:null;
   if(current)state.dailyVocabs={...state.dailyVocabs,[current.day]:[...gradedWords]};
@@ -640,7 +781,8 @@ function gradeWord(index){
     if(task&&reviewNumber>=task.count&&task.wordIds.every(id=>gradedWords.has(id)))completeActivity('vocab');
     if(reviewNumber>=wordSessionGoal||!wordQueue().length)wordDone=true;
   }
-  activeAudio?.pause();activeAudio=null;wordId=wordDraft='';revealed=false;scheduleSave();
+  activeAudio?.pause();activeAudio=null;wordId=wordDraft='';scheduleSave();render();
+  document.querySelector('.word-face, .word-panel .empty button')?.focus();
 }
 function persistLesson(){
   if(!lessonDirty||!lessonPicked||!available())return false;
@@ -650,7 +792,8 @@ function persistLesson(){
 }
 function pickLesson(key,task=null){
   if(key&&!Object.hasOwn(lessons,key))return;
-  persistLesson();lessonPicked=key;lessonDraft=state.lessonNotes?.[key]||'';lessonDirty=false;origin=task;
+  persistLesson();if(lessonPicked!==key)lessonCheckDraft='';
+  lessonPicked=key;lessonDraft=state.lessonNotes?.[key]||'';lessonDirty=false;origin=task;
   go('dersler');
 }
 function workedExample(ex,title){
@@ -658,39 +801,135 @@ function workedExample(ex,title){
   return `<section class="lesson-example"><div class="eyebrow">${esc(title)}</div><p>${esc(ex.stem)}</p>
     <details><summary>Çözümü göster</summary><p><strong>${esc(ex.answer)}</strong></p><p>${esc(ex.explanation)}</p></details></section>`;
 }
+function checkStatus(type){
+  const status=learning.lessonStatus(state,type,lessons[type].transferChecks);
+  if(!status.ready&&status.due)nextCheckAt=Math.min(nextCheckAt,Date.parse(status.due));
+  return status;
+}
+function checkTime(due){
+  const date=dateText(due,{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+  return `<time datetime="${esc(due)}">${esc(date)}</time>`;
+}
+function lessonDueLink(){
+  if(state.run?.mode==='simulation')return '';
+  const due=learning.dueLessons(state,lessons);
+  const started=Object.keys(lessons).filter(k=>state.learning?.lessons?.[k]);
+  const pending=started.filter(k=>checkStatus(k).pendingMethod);
+  if(pending.length)return button('Ders yanıtını değerlendir','pick-lesson','linkbtn','book',`data-id="${esc(pending[0])}"`);
+  if(due.length)return button(`${due.length} ders alıştırması hazır`,'pick-lesson','linkbtn','book',`data-id="${esc(due[0])}"`);
+  return '';
+}
+function lessonRecall(status){
+  const {check,ready,due,pendingMethod,attempts,seen,repeated}=status;
+  const total=lessons[lessonPicked].transferChecks.length;
+  const report=attempts?`<p class="form-hint">${seen} / ${total} farklı örnek · ${attempts} değerlendirme</p>`:'';
+  if(!ready||!check){
+    return due?`<section class="lesson-recall check-due" tabindex="-1">
+      <div class="eyebrow">Hatırlama alıştırması</div>
+      <h2>Sonraki alıştırma ${checkTime(due)}</h2>${report}
+      <p>${status.lastGrade===2?'Bir sonraki örnekte de yanıtına dayanak göster.':'Aynı örneğe tekrar döneceksin. O zamana kadar başka bir konuda çalışabilirsin.'}</p>
+      <small>Türkiye saati · Kendi değerlendirmen soru puanını etkilemez.</small>
+    </section>`:'';
+  }
+  const miss=pendingMethod==='miss';
+  const answer=`<div class="check-answer" tabindex="-1">
+    ${lessonCheckDraft.trim()?`<p class="check-draft"><b>Yanıtın</b> · ${esc(lessonCheckDraft)}</p>`:''}
+    <h3>Örnek yanıt</h3><p>${esc(check.answer)}</p>
+    <h3>${esc(check.focus)}</h3><p>${esc(check.explanation)}</p>
+    <p class="form-hint">${miss?'Yanıtı gözden geçir. Aynı örneği 10 dakika sonra yeniden deneyebilirsin.':'Yanıtını ve gerekçeni karşılaştır. Farklı sözcüklerle aynı anlamı verebilirsin.'}</p>
+    <div class="recall-buttons">
+      ${(miss?['Tekrara ekle']:['Yeniden deneyeceğim','Kısmen / yardımla','Gerekçesiyle yardımsız buldum'])
+        .map((label,i)=>button(label,'lesson-grade',i===2||miss?'btn primary':'btn subtle','',`data-i="${i}"`)).join('')}
+    </div>
+  </div>`;
+  return `<section class="lesson-recall" tabindex="-1">
+    <div class="eyebrow">Hatırlama alıştırması · ${repeated?'Aynı örneği yeniden dene':'Yeni örnek'}</div>
+    <h2>Kararını hangi ifade destekliyor?</h2>
+    <p class="check-prompt">${esc(check.prompt)}</p>
+    ${pendingMethod?answer:`<label class="retrieval">Yanıtını ve gerekçeni önce söyle ya da yaz
+      <textarea id="lesson-check-draft" rows="2" maxlength="800" autocomplete="off" spellcheck="false" placeholder="İstersen buraya yazabilirsin.">${esc(lessonCheckDraft)}</textarea>
+    </label>${recallButtons('lesson',lessonCheckDraft)}`}
+    <small>Yazdığın yanıt kaydedilmez. Değerlendirmen sıradaki örneği ve tekrar zamanını belirler. Soru puanın değişmez.</small>
+    ${report}
+  </section>`;
+}
+function gradeLesson(grade){
+  const checks=lessons[lessonPicked]?.transferChecks;
+  if(route!=='dersler'||!checks||state.run?.mode==='simulation'||![0,1,2].includes(grade))return;
+  const {pendingMethod,check,ready}=checkStatus(lessonPicked);
+  if(!ready||!pendingMethod||!check||pendingMethod==='miss'&&grade!==0)return;
+  const next=learning.recordLessonCheck(state,lessonPicked,checks,{id:check.id,grade,method:pendingMethod});
+  if(next===state)return;
+  state=next;lessonCheckDraft='';scheduleSave();render();
+  document.querySelector('.lesson-recall')?.focus();
+}
+function lessonCard(k,l,i){
+  const status=checkStatus(k),read=state.lessonsRead?.includes(k);
+  const review=status.pendingMethod?'Yanıtını değerlendir':
+    status.ready&&status.attempts?'Alıştırma zamanı geldi':status.due?`Sonraki alıştırma · ${checkTime(status.due)}`:'İlk alıştırmayı dene';
+  return `<button class="lesson-card" data-action="pick-lesson" data-id="${esc(k)}">
+    <div><span class="symbol ${['teal','gold','violet'][i%3]}">${icon(['book','pen','layers','map','cards'][i%5])}</span>${read?tag('Okundu'):''}</div>
+    <small>${esc(engine.TYPES[k])}</small><h2>${esc(l.title)}</h2><p>${esc(l.objective)}</p>
+    <span class="lesson-open">${review} ${icon('arrow',15)}</span>
+  </button>`;
+}
 function lessonsPage(){
+  if(state.run?.mode==='simulation')return heading('Dersler','Deneme sürerken ders alıştırmaları ve çözümler kapalı.')+
+    `<section class="panel">${link('Denemeye dön','pratik','arrow','btn primary')}</section>`;
   const keys=Object.keys(lessons),completed=state.lessonsRead||[],n=keys.indexOf(lessonPicked);
   if(n>=0){
     const l=lessons[lessonPicked],read=completed.includes(lessonPicked);
     const adjacent=(position,text)=>keys[position]?button(text,'pick-lesson','linkbtn','',`data-id="${esc(keys[position])}"`):'';
-    return heading(l.title,l.objective,button('Tüm dersler','lesson-list','btn subtle','book'))+
-      `<article class="panel lesson-body">
-        <div class="lesson-nav">${adjacent(n-1,'‹ Önceki ders')}<span class="eyebrow">${n+1} / ${keys.length} · ${esc(engine.TYPES[lessonPicked])}</span>${adjacent(n+1,'Sonraki ders ›')}</div>
-        <h2>Çözüm adımları</h2><ol class="steps">${(l.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
+    const status=checkStatus(lessonPicked),recall=lessonRecall(status);
+    const review=status.attempts>0||!!status.pendingMethod;
+    const material=`<h2>Çözüm adımları</h2><ol class="steps">${(l.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
         ${workedExample(l.example,'Çözümlü örnek')}
         ${l.trap?`<h3>Sık karşılaşılan tuzak</h3><p>${esc(l.trap)}</p>`:''}
         ${workedExample(l.transfer,'Şimdi sen dene')}
-        ${l.practice?`<h3>Uygulama</h3><p>${esc(l.practice)}</p>`:''}
+        ${l.practice?`<h3>Uygulama</h3><p>${esc(l.practice)}</p>`:''}`;
+    return heading(l.title,l.objective,button('Tüm dersler','lesson-list','btn subtle','book'))+
+      `<article class="panel lesson-body">
+        <div class="lesson-nav">${adjacent(n-1,'‹ Önceki ders')}<span class="eyebrow">${n+1} / ${keys.length} · ${esc(engine.TYPES[lessonPicked])}</span>${adjacent(n+1,'Sonraki ders ›')}</div>
+        ${review?`${recall}<details class="lesson-material"><summary>Ders anlatımı ve çözümlü örnekler</summary>${material}</details>`:material+recall}
         <label class="lesson-note">Bu dersten aklımda kalan <small>(isteğe bağlı)</small>
           <textarea id="lesson-note" rows="3" maxlength="3000" placeholder="Bir sonraki soruda hangi ipucuna bakacağım?">${esc(lessonDraft)}</textarea></label>
         <div class="actions">${button('Notumu kaydet','lesson-save','linkbtn','bookmark')}
-        ${button(read?'Okundu · Plana işle':'Dersi tamamla','lesson-done','btn subtle','check')}
+        ${button(read?'Okundu · Plana işle':'Dersi okudum','lesson-done','btn subtle','check')}
         ${button('Bu türde soru çöz','lesson-quiz','btn primary','pen')}</div>
       </article>`;
   }
-  const next=keys.find(k=>!completed.includes(k));
-  return heading('Dersler','Çözüm adımlarını incele, örnek üzerinde dene ve kısa bir setle pekiştir.')+
-    `<section class="panel lesson-progress"><div><h2>${completed.length} / ${keys.length} ders tamamlandı</h2>${meter(completed.length,keys.length)}</div>
-      ${next?button(`${engine.TYPES[next]} dersini aç`,'pick-lesson','btn subtle','book',`data-id="${esc(next)}"`):link('Soru atölyesi','pratik','arrow','btn subtle')}</section>`+
-`<div class="lesson-grid">${Object.entries(lessons).map(([k,l],i)=>`<button class="lesson-card" data-action="pick-lesson" data-id="${esc(k)}"><div><span class="symbol ${['teal','gold','violet'][i%3]}">${icon(['book','pen','layers','map','cards'][i%5])}</span>${(state.lessonsRead||[]).includes(k)?tag('Okundu'):''}</div><small>${esc(engine.TYPES[k])}</small><h2>${esc(l.title)}</h2><p>${esc(l.objective)}</p><span class="lesson-open">Dersi aç ${icon('arrow',15)}</span></button>`).join('')}</div>`;
+  const next=keys.find(k=>!completed.includes(k)),due=lessonDueLink();
+  return heading('Dersler','Dersi okuyabilir, bir örneği kendi başına deneyebilir ve sonra tekrar edebilirsin. Okuma ve alıştırma ayrı kaydedilir.')+
+    `<section class="panel lesson-progress"><div><h2>${completed.length} / ${keys.length} ders okundu</h2>${meter(completed.length,keys.length)}</div>
+      ${due||(next?button(`${engine.TYPES[next]} dersini aç`,'pick-lesson','btn subtle','book',`data-id="${esc(next)}"`):link('Soru atölyesi','pratik','arrow','btn subtle'))}</section>`+
+    `<div class="lesson-grid">${Object.entries(lessons).map(([k,l],i)=>lessonCard(k,l,i)).join('')}</div>`;
+}
+function confidencePanel(){
+  const c=learning.confidenceSummary(state,Date.now(),bank);
+  return `<section class="confidence-panel">
+    <h2>Güvenim ve doğruluğum</h2>
+    <p class="form-hint">${c.total?'Güven düzeyi belirttiğin ilk, ipucusuz yanıtlar. Boşlar ve tekrarlar hariç. Az sayıda yanıtla oranlar hızla değişebilir.':'Bir soru çözerken güven düzeyini seçersen ilk, ipucusuz yanıtlarını burada karşılaştırabilirsin.'}</p>
+    <table class="confidence-table">
+      <caption>Güven düzeyine göre doğru yanıtlar · Tüm zamanlar</caption>
+      <thead><tr><th scope="col">Güven</th><th scope="col">Doğru / Yanıt</th><th scope="col">Doğruluk</th></tr></thead>
+      <tbody>${c.groups.map(g=>`<tr><th scope="row">${esc(g.label)}</th>
+        <td>${g.correct} / ${g.total}</td><td>${pct(g.accuracy)}</td></tr>`).join('')}</tbody>
+    </table>
+    ${c.highWrong||c.lowCorrect?`<div class="confidence-actions">
+      ${c.highWrong?button(`Emin olduğum ${c.highWrong} yanlışı incele`,'first-confident-errors','linkbtn','list'):''}
+      ${c.lowCorrect?button(`Emin olmadan verdiğim ${c.lowCorrect} doğruyu incele`,'first-uncertain-correct','linkbtn','check'):''}
+    </div>`:''}
+  </section>`;
 }
 function historyRows(){
   const week=historyWindow==='week'?engine.weeklySummary(state,bank):null;
   const hidden=new Set(state.run?.mode==='simulation'?state.run.ids:[]);
+  const first=historyGroup?new Set(learning.confidenceSummary(state,Date.now(),bank)[historyGroup]):null;
   return state.attempts.slice().reverse().filter(a=>
     questionMap.has(a.questionId)&&!hidden.has(a.questionId)&&
     (analyticsTab!=='errors'||!a.correct)&&(!historyType||a.type===historyType)&&
-    (!historyCause||a.reportedError===historyCause)&&(!historyConfidence||(!a.correct&&a.confidence===3&&!a.assisted&&a.choice!=null))&&
+    (!historyCause||a.reportedError===historyCause)&&(!historyConfidence||(!a.correct&&a.confidence===3&&!a.assisted&&!a.hinted&&a.choice!=null))&&
+    (!first||first.has(a))&&
     (!week||localDay(a.at)>=week.startDate&&localDay(a.at)<=week.endDate));
 }
 function errorNotebook(){
@@ -698,7 +937,10 @@ function errorNotebook(){
   const controls=`<div class="history-filters"><label>Soru türü<select id="history-type">${typeOptions(historyType,true).replace('Karma','Tümü')}</select></label>
     <label>Dönem<select id="history-window"><option value="all">Tüm zamanlar</option><option value="week" ${historyWindow==='week'?'selected':''}>Son 7 gün</option></select></label>
     <label>Belirttiğim neden<select id="history-cause"><option value="">Tümü</option>${Object.entries(engine.ERROR_CODES).map(([k,v])=>`<option value="${k}" ${historyCause===k?'selected':''}>${esc(v)}</option>`).join('')}</select></label>
-    <label class="checkline"><input type="checkbox" id="history-confidence" ${historyConfidence?'checked':''}> Emin olduğum yanlışlar</label></div>`;
+    ${historyGroup?`<div class="history-group">
+      <p>${historyGroup==='lowCorrectAttempts'?'Yalnızca güveninin düşük olduğu doğru ilk yanıtlar. Kararını hangi ifade destekledi?':'Yalnızca güveninin yüksek olduğu yanlış ilk yanıtlar.'} İpucu kullandığın yanıtlar ve tekrarlar hariç.</p>
+      ${button('Güven filtresini kaldır','clear-confidence-filter','linkbtn','close')}</div>`:
+      `<label class="checkline"><input type="checkbox" id="history-confidence" ${historyConfidence?'checked':''}> Emin olduğum yanlışlar</label>`}</div>`;
   const body=rows.slice(0,historyLimit).map(a=>{
     const q=questionMap.get(a.questionId);
     return `<details class="error-item" ${a.choice==null?`data-history-solution="${esc(q.id)}"`:''}><summary><div><strong>${esc(q.label||engine.TYPES[q.type])}</strong>
@@ -709,7 +951,6 @@ function errorNotebook(){
       <p><strong>Doğru cevap ${letters[q.answer]}</strong> · ${esc(q.options[q.answer])}</p>
       <p>${esc(q.explanations?.[q.answer]||q.rationale)}</p>
       ${a.choice!=null&&!a.correct?`<p>${esc(q.explanations?.[a.choice])}</p>`:''}
-      ${!a.reportedError&&a.errorCode?`<small>Soru türüne göre öneri · ${esc(errorLabel(a.errorCode))}</small>`:''}
       ${a.assisted?' <small>İpucuyla yanıtlandı</small>':''}
       ${causeSelector(q,{choice:a.choice,attemptId:a.id})}
       <div class="actions">${button('Dersi aç','pick-lesson','btn small','book',`data-id="${esc(q.type)}"`)}
@@ -741,12 +982,9 @@ function analyticsPage(){
     `<div class="metrics">${metric('target','İlk yanıtta doğruluk',pct(s.firstAccuracy),`${s.firstCorrect} / ${s.firstTotal} doğru`,'teal')}${metric('repeat','Tekrar yanıtları',s.repeatTotal,'yanıt','gold')}${metric('cards','Tekrarı gelen',s.dueCount,'kayıt','violet')}</div>
     ${analyticsTab==='overview'?weekCard(w,true):''}
     <section class="panel analysis"><div class="tabs">${tabs.map(([k,l])=>button(l,'analysis-tab',`tab ${analyticsTab===k?'on':''}`,'',`data-k="${k}" aria-pressed="${analyticsTab===k}"`)).join('')}</div>
-    ${analyticsTab==='overview'?studyProfile(s,w):errorNotebook()}</section>`;
+    ${analyticsTab==='overview'?confidencePanel()+studyProfile(s,w):errorNotebook()}</section>`;
 }
 let historyLimit=40;
-function errorLabel(code){return engine.ERROR_CODES?.[code]||({'blank':'Boş yanıt','incorrect':'Yanlış yanıt'})[code]||String(code).replaceAll('_',' ');}
-
-
 function settingsPage(){
  const c=state.config,p=profile,t=p.baselineTotal,v=p.baselineCorrect;
  return heading('Profil ve ayarlar','Çalışma süreni, sınav hedefini ve kişisel başlangıç bilgilerini düzenle.')+
@@ -760,7 +998,7 @@ function settingsPage(){
  <label>Önceki toplam soru<input type="number" name="baselineTotal" min="1" max="80" value="${esc(t??'')}" placeholder="Örn. 80"></label>
  <label class="wide">Sınav deneyimi<textarea name="examExperience" rows="3" maxlength="10000" placeholder="Süre, zorlandığın türler veya çalışma notun">${esc(typeof p.examExperience==='string'?p.examExperience:'')}</textarea></label></div>
  <div class="actions"><button class="btn primary" type="submit">${icon('check',17)}Ayarları kaydet</button></div></form>
- ${profileExtras(p)}</section><div class="stack"><section class="panel" id="offline-panel">${offlinePanel()}</section><section class="panel backup"><div class="section-head"><h2>Çalışma yedeği</h2>${icon('download')}</div><p class="form-hint">Yedek, profilini ve bu çalışma alanındaki ilerlemeni içerir. Dosyada sınav bilgilerin ve kişisel notların olabilir. Güvenli bir yerde sakla. İçe aktarmadan önce dosyanın özeti gösterilir.</p><div class="actions">${button('Yedeği indir','export','btn subtle','download')}${button('İçe aktar','import','btn subtle','upload')}</div>${state.unreadableHistory?.length?`<p class="form-hint">${state.unreadableHistory.length} eski kayıt istatistik dışında tutuldu. İndirdiğin yedekte özgün değerler korunur.</p>`:''}<input id="backup-input" type="file" accept="application/json,.json"></section><section class="panel"><div class="section-head"><h2>${identity?'Hesap kaydı':'Cihaz kaydı'}</h2>${icon('lock')}</div><p class="form-hint">${identity?'Değişiklikler internet üzerinden hesabına kaydedilir. Bu cihaza ayrı bir ilerleme kopyası yazılmaz.':'Bu tarayıcıdaki kayıt aynı cihazı kullanan kişilerce görülebilir. Kendi özel çalışma alanın için giriş yapabilirsin.'}</p><div class="actions">${link(identity?'Hesabı aç':'Hesaba giriş yap','hesap','user','btn subtle')}</div></section></div></div>`;
+ ${profileExtras(p)}</section><div class="stack"><section class="panel"><h2>Başlama planım</h2><div id="intention-card" class="intention">${intentionContent()}</div></section><section class="panel" id="offline-panel">${offlinePanel()}</section><section class="panel backup"><div class="section-head"><h2>Çalışma yedeği</h2>${icon('download')}</div><p class="form-hint">Yedek, profilini ve bu çalışma alanındaki ilerlemeni içerir. Dosyada sınav bilgilerin ve kişisel notların olabilir. Güvenli bir yerde sakla. İçe aktarmadan önce dosyanın özeti gösterilir.</p><div class="actions">${button('Yedeği indir','export','btn subtle','download')}${button('İçe aktar','import','btn subtle','upload')}</div>${state.unreadableHistory?.length?`<p class="form-hint">${state.unreadableHistory.length} eski kayıt istatistik dışında tutuldu. İndirdiğin yedekte özgün değerler korunur.</p>`:''}<input id="backup-input" type="file" accept="application/json,.json"></section><section class="panel"><div class="section-head"><h2>${identity?'Hesap kaydı':'Cihaz kaydı'}</h2>${icon('lock')}</div><p class="form-hint">${identity?'Değişiklikler internet üzerinden hesabına kaydedilir. Bu cihaza ayrı bir ilerleme kopyası yazılmaz.':'Bu tarayıcıdaki kayıt aynı cihazı kullanan kişilerce görülebilir. Kendi özel çalışma alanın için giriş yapabilirsin.'}</p><div class="actions">${link(identity?'Hesabı aç':'Hesaba giriş yap','hesap','user','btn subtle')}</div></section></div></div>`;
 }
 const fieldNames={baselineDate:'Sınav tarihi',baselineScore:'Doğru oranından hesaplanan karşılık (resmî puan değil)',baselineWrong:'Yanlış sayısı',baselineBlank:'Boş sayısı',preparationNotes:'Hazırlık notları',baselineMapping:'Tür eşlemesinin dayanağı',baselineBreakdown:'Soru türlerine göre önceki sonuç',baselineByType:'Başlangıç düzeyi',basis:'Dayanak',notes:'Notlar',correct:'Doğru',total:'Toplam',wrong:'Yanlış',confidence:'Güven',source:'Kaynak',inferred:'Çıkarım',questionRange:'Soru aralığı',label:'Soru türü',accuracy:'Doğruluk',examExperience:'Sınav deneyimi',baselineCorrect:'Doğru sayısı',baselineTotal:'Toplam soru'};
 function dataView(value,level=0){
@@ -828,7 +1066,7 @@ function render(){
   const restore=focused?.closest('main')&&focused.tagName==='BUTTON'?Array.from(focused.attributes)
     .filter(a=>a.name.startsWith('data-')).map(a=>`[${a.name}="${CSS.escape(a.value)}"]`).join(''):'';
   renderShell();
-  renderedDay=localDay();
+  renderedDay=localDay();nextCheckAt=Infinity;
   $('main').innerHTML=`<div id="save-banner">${saveBanner()}</div>`+pages[route]();
   if(restore){
     const next=$('main').querySelector(restore);
@@ -847,6 +1085,7 @@ function routeChange(){
   if(!ready||restoreBusy)return;
   if(location.hash==='#main'){$('main').focus();return;}
   const key=location.hash.slice(1);
+  persistRepair();
   if(route==='dersler')persistLesson();
   if(route==='kelime'){activeAudio?.pause();activeAudio=null;}
   captureTime();
@@ -877,7 +1116,7 @@ function download(text,name){
 }
 function exportBackup(){
   if(!available())return;
-  persistLesson();captureTime();startClock();
+  persistRepair();persistLesson();captureTime();startClock();
   download(JSON.stringify({format:'yds90-backup',version:1,exportedAt:new Date().toISOString(),profile,progress:state},null,2),'yedek');
 }
 async function readBackup(file){
@@ -1090,6 +1329,8 @@ async function clicked(e){
   switch(act){
     case 'menu':modal('Menü',navContent());return;
     case 'dismiss':closeModal();return;
+    case 'edit-intention':editIntention();return;
+    case 'clear-intention':saveIntention(null);return;
     case 'update-app':
       if(unsaved()||state.run){toast('Önce oturumunu ve kaydı tamamla.');return;}
       if(!await requestOfflineUpdate())toast('Hazır bir güncelleme bulunamadı.');
@@ -1137,26 +1378,40 @@ async function clicked(e){
     case 'resume-run':if(!r)return;r.paused=false;scheduleSave();break;
     case 'finish-prompt':if(r)finishPrompt();return;
     case 'finish':finishRun();return;
-    case 'direction':direction=direction==='en-tr'?'tr-en':'en-tr';revealed=false;wordDraft='';break;
+    case 'direction':
+      if(state.learning?.pendingWords?.[wordId])return;
+      activeAudio?.pause();activeAudio=null;
+      direction=direction==='en-tr'?'tr-en':'en-tr';wordDraft='';break;
     case 'word-filter':resetWords(b.dataset.k);break;
     case 'pick-word':
-      wordId=b.dataset.id;revealed=wordDone=false;wordDraft='';break;
+      if(!vocabulary.some(w=>w.id===b.dataset.id))return;
+      activeAudio?.pause();activeAudio=null;wordId=b.dataset.id;wordDone=false;wordDraft='';break;
     case 'word-continue':resetWords();break;
     case 'word-audio':playWord(b.dataset.id,b.dataset.kind);return;
-    case 'reveal':revealed=true;break;
-    case 'grade':gradeWord(Number(b.dataset.i));break;
+    case 'reveal':revealRecall('word','typed');return;
+    case 'word-spoken':revealRecall('word','spoken');return;
+    case 'word-miss':revealRecall('word','miss');return;
+    case 'grade':gradeWord(Number(b.dataset.i));return;
     case 'pick-lesson':pickLesson(b.dataset.id);return;
     case 'lesson-list':pickLesson('');return;
+    case 'lesson-reveal':revealRecall('lesson','typed');return;
+    case 'lesson-spoken':revealRecall('lesson','spoken');return;
+    case 'lesson-miss':revealRecall('lesson','miss');return;
+    case 'lesson-grade':gradeLesson(Number(b.dataset.i));return;
     case 'lesson-save':persistLesson();toast('Notun dersine eklendi.');return;
     case 'lesson-done':
+      if(route!=='dersler'||!lessonPicked||r?.mode==='simulation')return;
       persistLesson();state.lessonsRead=[...new Set([...(state.lessonsRead||[]),lessonPicked])];
       if(origin?.kind==='lesson'&&origin.type===lessonPicked){creditOrigin(origin);origin=null;}
       else if(tasksOf(currentDay()).type===lessonPicked)completeActivity('lesson');
-      scheduleSave();toast('Ders tamamlandı.');break;
+      scheduleSave();toast('Ders okundu olarak işaretlendi.');break;
     case 'lesson-quiz':persistLesson();beginQuiz('adaptive',{type:lessonPicked,count:5});return;
-    case 'analysis-tab':analyticsTab=b.dataset.k;historyLimit=40;break;
-    case 'confident-errors':
-      analyticsTab='errors';historyWindow='week';historyCause=historyType='';historyConfidence=true;historyLimit=40;
+    case 'analysis-tab':analyticsTab=b.dataset.k;historyGroup='';historyLimit=40;break;
+    case 'clear-confidence-filter':historyGroup='';historyLimit=40;break;
+    case 'first-uncertain-correct':case 'first-confident-errors':case 'confident-errors':
+      historyGroup=act==='first-uncertain-correct'?'lowCorrectAttempts':act==='first-confident-errors'?'highWrongAttempts':'';
+      analyticsTab=historyGroup==='lowCorrectAttempts'?'history':'errors';
+      historyWindow=historyGroup?'all':'week';historyCause=historyType='';historyConfidence=!historyGroup;historyLimit=40;
       go('ilerleme');return;
     case 'more-history':historyLimit+=40;break;
     case 'export':exportBackup();return;
@@ -1220,6 +1475,7 @@ document.addEventListener('submit',e=>{
   if(f.id==='auth-form'){submitAuth(f).catch(actionError);return;}
   if(!available())return;
   if(f.id==='start-form')startStudy(f,e.submitter?.value||'diagnostic');
+  else if(f.id==='intention-form')saveIntention(f);
   else if(f.id==='quiz-config'){
     const d=new FormData(f);selectedType=d.get('type')||'';
     practiceCount=Number(d.get('count')||practiceCount);enduranceMinutes=Number(d.get('duration')||enduranceMinutes);examForm=d.get('form')||examForm;
@@ -1238,7 +1494,12 @@ document.addEventListener('input',e=>{
   if(!available()||restoreBusy)return;
   const target=e.target;
   if(target.id==='word-search'){wordSearch=target.value;$('word-list').innerHTML=wordRows();}
-  else if(target.id==='word-draft')wordDraft=target.value;
+  else if(target.id==='word-draft'){wordDraft=target.value;updateRecallButtons('word',wordDraft);}
+  else if(target.id==='lesson-check-draft'){lessonCheckDraft=target.value;updateRecallButtons('lesson',lessonCheckDraft);}
+  else if(target.dataset?.repairNote){
+    pendingRepair={id:target.dataset.repairNote,question:target.dataset.question,text:target.value};
+  }
+  else if(target.form?.id==='intention-form')target.setCustomValidity('');
   else if(target.id==='lesson-note'){lessonDraft=target.value;lessonDirty=true;}
 });
 document.addEventListener('change',e=>{
@@ -1248,7 +1509,12 @@ document.addEventListener('change',e=>{
     const code=t.value;if(code&&!Object.hasOwn(engine.ERROR_CODES,code))return;
     const {errorAttempt,question}=t.dataset;
     state.attempts=state.attempts.map(a=>a.id===errorAttempt&&a.questionId===question?{...a,reportedError:code||null}:a);
+    const recipe=t.closest?.('.attempt-review')?.querySelector('.repair-recipe');
+    if(recipe)recipe.innerHTML=repairContent(code);
     scheduleSave();
+  }else if(t.dataset?.repairNote){
+    pendingRepair={id:t.dataset.repairNote,question:t.dataset.question,text:t.value};
+    persistRepair();
   }else if(id==='backup-input'){readBackup(t.files[0]);t.value='';}
   else if(id==='lesson-note'){persistLesson();}
   else if(['history-type','history-window','history-cause','history-confidence'].includes(id)){
@@ -1256,6 +1522,7 @@ document.addEventListener('change',e=>{
     if(id==='history-window')historyWindow=t.value;
     if(id==='history-cause')historyCause=t.value;
     if(id==='history-confidence')historyConfidence=t.checked;
+    historyGroup='';
     historyLimit=40;render();$(id)?.focus({preventScroll:true});
   }
 });
@@ -1271,7 +1538,8 @@ document.addEventListener('toggle',e=>{
 },true);
 document.addEventListener('keydown',e=>{
   if(!available()||e.repeat||e.defaultPrevented||e.isComposing||$('dialog')?.open||e.altKey||e.metaKey||restoreBusy)return;
-  if(e.target.id==='word-draft'&&e.key==='Enter'&&!revealed){e.preventDefault();revealed=true;render();return;}
+  if(e.target.id==='word-draft'&&e.key==='Enter'){e.preventDefault();revealRecall('word','typed');return;}
+  if(e.target.id==='lesson-check-draft'&&e.ctrlKey&&e.key==='Enter'){e.preventDefault();revealRecall('lesson','typed');return;}
   if(e.target.closest?.('input,textarea,select,[contenteditable],a,summary'))return;
   const r=state.run;
   if(!r||route!=='pratik'||r.paused||expired())return;
@@ -1307,12 +1575,12 @@ window.addEventListener('yds-password-recovery',()=>{
   if(ready)go('hesap');
 });
 window.addEventListener('beforeunload',e=>{
-  if(unsaved()||restoreBusy||lessonDirty){e.preventDefault();e.returnValue='';}
+  if(unsaved()||restoreBusy||lessonDirty||pendingRepair){e.preventDefault();e.returnValue='';}
 });
 document.addEventListener('visibilitychange',()=>{
   if(!available()||restoreBusy)return;
   if(document.hidden){
-    persistLesson();
+    persistRepair();persistLesson();
     if(state.run&&elapsedStart){captureTime();scheduleSave();}
     return;
   }
@@ -1322,11 +1590,14 @@ document.addEventListener('visibilitychange',()=>{
 });
 window.addEventListener('pagehide',()=>{
   if(!available()||restoreBusy)return;
-  persistLesson();
+  persistRepair();persistLesson();
   if(state.run&&elapsedStart){captureTime();if(!identity)scheduleSave();}
 });
 setInterval(()=>{
-  if(!available()||!state.run||restoreBusy||expired())return;
+  if(!available()||restoreBusy)return;
+  if(Date.now()>=nextCheckAt&&!$('dialog')?.open&&!document.hidden&&
+    !document.activeElement?.matches('input,textarea,select,[contenteditable]'))render();
+  if(!state.run||expired())return;
   const clock=$('run-clock'),v=clockValue();
   if(clock){clock.textContent=timerText(v,!!state.run.limitMinutes);clock.classList.toggle('ending',Boolean(state.run.limitMinutes)&&v<5*60000);}
   // Avoid losing a long, otherwise idle reading interval on an abrupt reload.

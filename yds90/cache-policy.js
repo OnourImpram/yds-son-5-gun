@@ -1,7 +1,7 @@
 // Only this public teaching bundle may enter the offline cache.
 // Never extend this list to account endpoints, exports, or arbitrary JSON URLs.
 export const PUBLIC_ASSETS = Object.freeze([
-  './index.html', './app.js', './engine.js', './study-session.js', './styles.css',
+  './index.html', './app.js', './engine.js', './learning-psychology.js', './study-session.js', './styles.css',
   './icons.js', './api.js', './auth.js', './config.js', './vendor/supabase-auth.js',
   './offline.js', './cache-policy.js', './manifest.webmanifest',
   './app-icon.svg', './app-icon-192.png', './app-icon-512.png',

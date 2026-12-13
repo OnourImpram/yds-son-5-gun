@@ -57,6 +57,20 @@ Normal bir erken tekrar basamak ilerletmez. İpucuyla gelen erken bir doğru, da
 
 ## İçerik dökümü
 
+### Dersin yeni bir örnekte uygulanması
+
+On dersin her birinde üç ayrı kısa uygulama vardır. Önce yanıtınızı yazın veya zihninizden/sesli ürettiğinizi belirtin; ardından örnek yanıt ve gerekçeyle karşılaştırın. Açık yanıtlar otomatik puanlanmaz. Kendi değerlendirmesini yaptığınız bu görevler çoktan seçmeli soruların doğruluk hesabından ayrıdır. Dersi okundu olarak işaretlemek de uygulama başarısı oluşturmaz.
+
+Hatırlayamadığınız görev on dakika sonra, kısmen tamamladığınız görev bir gün sonra aynı örnekle yeniden gelir. Yardımsız yaptığınızı belirttiğinizde başka örneğe geçilir; ardışık değerlendirmelerde bekleme bir, yedi ve yirmi bir güne çıkar. Üç örnek bittikten sonraki dönüşler yeniden hatırlama çalışmasıdır. Bunlar uygulamanın açık çalışma kurallarıdır; kişiye göre doğrulanmış en uygun aralık veya unutma eğrisi tahmini değildir. Vadesi gelen uygulamalar Bugün ekranında görünür. Başlanmamış dersler gecikmiş iş olarak gösterilmez.
+
+### Güven ve hata notları
+
+Güven tablosu yalnızca yanıt öncesinde düşük, orta veya yüksek güven seçilmiş bağımsız ilk cevapları karşılaştırır. Boşlar, tekrarlar, ipucuyla verilen cevaplar ve çözümü önceden görülmüş maddeler bu tablonun dışında kalır. Güven sözcükleri olasılığa çevrilmez. Her satırdaki doğru/toplam sayısı görünür; az gözlemle kalıcı bir özelliğiniz hakkında sonuç çıkarılmaz.
+
+Hata nedeni, sizin seçiminizdir. Sistem yalnız soru türüne bakarak dikkatsizlik, süre sorunu veya öğrenme güçlüğü tanımlamaz. Seçtiğiniz nedene uygun bir düzeltme adımı ve kendi açıklamanız için kısa bir not alanı sunar. Bu not diğer kişisel çalışmalarınızla saklanır. Kaynakların ve uygulama kararlarının dayanağı [öğrenme psikolojisi tasarımında](learning-psychology-v7.md) açıklanır.
+
+### Çoktan seçmeli soru envanteri
+
 | Tür | Tarama | Normal pratik | Her bir tam form |
 | --- | ---: | ---: | ---: |
 | Kelime | 1 | 70 | 6 |

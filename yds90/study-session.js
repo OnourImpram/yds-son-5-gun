@@ -1,6 +1,7 @@
 // Session rules shared by the screen, local restores, cloud loads and JSON imports.
 // No storage, DOM or network access in this module.
 import * as engine from './engine.js';
+import {restoreLearning} from './learning-psychology.js';
 
 const minute = 60000;
 export const modes = Object.freeze({
@@ -210,7 +211,7 @@ export function normalizeStudy(data, profile, {defaults,questions,bank}) {
   if (rejected.length) out.unreadableHistory = [
     ...(Array.isArray(raw.unreadableHistory) ? raw.unreadableHistory : []), ...rejected
   ];
-  return engine.restoreHistory(out,bank);
+  return restoreLearning(engine.restoreHistory(out,bank));
 }
 
 export function parseBackup(x, context, cloud = false) {
@@ -224,15 +225,14 @@ export function parseBackup(x, context, cloud = false) {
       !Array.isArray(p.attempts) || !object(p.reviews) || !object(p.completed) ||
       (Object.hasOwn(x.profile,'displayName') && (typeof x.profile.displayName !== 'string' ||
         [...x.profile.displayName].length > 120))) return null;
-  if (cloud) {
-    const bytes = value => new TextEncoder().encode(JSON.stringify(value)).length;
-    if (bytes(x.profile) > 32768 || bytes(p) > 4194304) return null;
-  }
+  const bytes = value => new TextEncoder().encode(JSON.stringify(value)).length;
+  if (cloud && (bytes(x.profile) > 32768 || bytes(p) > 4194304)) return null;
   const progress = normalizeStudy(p,x.profile,context);
   // Legacy reviews may have just a due date and no lastAt. The engine validates
   // those records using the same rules on all three restore paths.
   if (progress.attempts.length !== p.attempts.length ||
       Object.keys(progress.reviews).length !== Object.keys(p.reviews).length ||
-      (p.run && !progress.run) || (p.lastRun && !progress.lastRun)) return null;
+      (p.run && !progress.run) || (p.lastRun && !progress.lastRun) ||
+      (cloud && bytes(progress) > 4194304)) return null;
   return {profile:x.profile,progress};
 }

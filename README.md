@@ -14,11 +14,23 @@
 | Düzey taraması | 20 soru |
 | Tam deneme | A, B, C ve D formlarında 80’er soru; her form için 180 dakika |
 | Kelime çalışması | 176 görselli kart, iki yönde hatırlama, telaffuz ve örnek cümle sesleri |
-| Çözüm dersleri | 10 soru türü için Türkçe yönergeler, çözümlü örnekler ve yeni uygulamalar |
+| Çözüm dersleri | 10 soru türü, çözümlü örnekler ve farklı günlere yayılan 30 yeni hatırlama/uygulama görevi |
 
 Bankadaki **717 soru** bu üç alana ayrılır. Tarama ve tam deneme soruları günlük karma setlere sızmaz. Yeni planlarda tam denemeler 24., 45., 64. ve 80. gündedir. Daha önce başlanmış planların tamamlanan işleri ve kelime atamaları korunur; ek denemeler atölyeden açılabilir.
 
 Soru seçimi hataları, yanıt güvenini, ipucu kullanımını ve tekrar tarihlerini birlikte değerlendirir. Günlük plan yeni soruları kalan günlere yayar; yanlış sorulara zamanı geldiğinde yeniden dönülür. Serbest çalışmada havuzun daha hızlı tüketilmesi mümkündür. Soru güçlükleri psikometrik olarak kalibre edilmemiştir. Çalışma yüzdelerinden resmî sınav puanı veya hedefe ulaşma olasılığı hesaplanmaz. [Programın ve ölçümün ayrıntıları](docs/ogrenme-programi.md)
+
+## Öğrenme psikolojisiyle çalışma
+
+**Önce hatırla, sonra karşılaştır.** Kelime kartlarında cevabı yazabilir veya zihninden/sesli yanıtladığını belirtebilirsin. Hatırlayamadığında yanıtı hemen görebilirsin; bu yol yardımsız başarı olarak kaydedilmez. Yazmak zorunlu değildir. Yanıtlar otomatik olarak dil modeliyle değerlendirilmez; örnek yanıtla karşılaştırıp kendin değerlendirirsin.
+
+**Okumayı uygulamadan ayır.** Her derste üç farklı görev vardır. Cevabı gördükten sonra değerlendirme yapmadan sayfadan ayrılırsan o adım korunur. Bir sonraki görev zamanı geldiğinde Bugün ekranından açılır. Aynı görev tekrarlandığında yeni uygulama sayılmaz. Bu kayıtlar kişinin kendi değerlendirmesidir ve çoktan seçmeli soruların doğru yüzdesine eklenmez.
+
+**Güvenini yanıtlarınla karşılaştır.** İlerlemem ekranı düşük, orta ve yüksek güvenle verilmiş ilk bağımsız yanıtların doğru/toplam sayılarını gösterir. Yüksek güvenli yanlışları ve düşük güvenli doğruları ayrı inceleyebilirsin. Hata nedenini kendin seçtiğinde kısa bir düzeltme adımı açılır. Kararını değiştiren kanıtı sorunun özel notuna yazabilirsin.
+
+**Başlamayı somutlaştır.** Bugün veya ayarlardan “Ne zaman / ilk ne yapacağım?” planı yazabilirsin. Bu, çalışma alanında görünen bir kişisel plandır; bildirim veya dışarıya mesaj göndermez. Kayıtlar diğer kişisel ilerleme verileriyle aynı hesap/cihaz ve yedekleme kurallarına tabidir.
+
+Araştırmaların desteklediği ilkeler, uygulamadaki seçimler ve henüz sınanmamış YDS etkileri [bilimsel tasarım kaydında](docs/learning-psychology-v7.md) ayrılmıştır.
 
 ## Oturuma devam etme ve çevrimdışı çalışma
 
@@ -36,7 +48,7 @@ Doğrulanmış üyeyle giriş, buluta kayıt ve yönetici erişimi önceki sür�
 
 ## Doğrulama
 
-48 otomatik test ve canlı sitede dokuz Chromium senaryosu geçti. Soru oturumu, yedek aktarımı, dört deneme, mobil görünüm ve çevrimdışı yenileme kontrollerinin kapsamı [doğrulama kaydında](docs/dogrulama.md) açıklanır. Uygulama veya içerik değiştiğinde GitHub Actions, beklenen paket yayına geldikten sonra canlı misafir akışlarını yeniden sınar. Hesap e-postalarının üretim kurulumu bu kontrollerden ayrı olarak tamamlanmayı bekler.
+66 otomatik test geçti. 14 gerçek Chromium senaryosu için yayın öncesi ve canlı denetim akışları tanımlıdır. Güncel sonuçlar ve sınırlar [doğrulama kaydında](docs/dogrulama.md) açıklanır. Pull request önce derlenmiş paketle sınanır; ana dala geçince aynı akışlar canlı yayında çalışır. Hesap e-postalarının üretim kurulumu bu kontrollerden ayrı olarak tamamlanmayı bekler.
 
 ## Beş günlük çalışma kitabı
 

@@ -270,6 +270,166 @@ async function expiryFlow(){
     return {simulatedClock:true,openAtMinute179:true,automaticSubmission:true,selected:1,blanks:79};
   });
 }
+async function psychologyFlow(){
+  const {buildBank}=await import('../yds90/engine.js');
+  const data=await Promise.all(['../kaynak/assessment.json','../yds90/content/questions.json','../kaynak/enrichment_v2.json']
+    .map(path=>readFile(new URL(path,import.meta.url),'utf8').then(JSON.parse)));
+  const questions=new Map(buildBank(...data).map(q=>[q.id,q]));
+  let study;
+  const openLesson=async()=>{
+    await sidebar('dersler');
+    await visible('.lesson-grid, .lesson-body');
+    if(await action('lesson-list').count())await action('lesson-list').click();
+    await visible('.lesson-grid');
+    await l('.lesson-card[data-id="grammar"]').click();await visible('.lesson-recall');
+  };
+  await step('retrieval-effort-and-start-plan',async()=>{
+    study=await openPage(false,true);
+    await l('#start-form [value="plan"]').click();
+    await sidebar('bugun');await visible('.week-bars');
+    await action('edit-intention').click();await visible('#intention-form');
+    await l('#intention-form [name="cue"]').fill('Kahvaltıdan sonra');
+    await l('#intention-form [name="response"]').fill('Üç kartı yardımsız yanıtlayacağım.');
+    await l('#intention-form button[type="submit"]').click();
+    assert.equal((await guest()).learning.intention.cue,'Kahvaltıdan sonra');
+    await current.reload({waitUntil:'domcontentloaded'});await visible('.week-bars');
+    assert.equal((await guest()).learning.intention.response,'Üç kartı yardımsız yanıtlayacağım.');
+    await sidebar('kelime');await visible('.flashcard');
+    const missed=await l('.card-meta .audio').getAttribute('data-id');
+    assert.ok(await action('reveal').isDisabled());
+    await action('word-miss').click();await visible('.word-back');
+    assert.equal(await l('.grade[data-i="2"]').count(),0);
+    assert.equal((await guest()).learning.pendingWords[missed].method,'miss');
+    await current.reload({waitUntil:'domcontentloaded'});await visible('.word-back');
+    assert.equal(await l('.grade[data-i="2"]').count(),0,'Reload must not turn a missed recall into independent credit');
+    await l('[data-action="grade"][data-i="0"]').click();await visible('.flashcard');
+    assert.equal((await guest()).reviews[missed].grade,0);
+    assert.equal((await guest()).reviews[missed].method,'miss');
+    const spoken=await l('.card-meta .audio').getAttribute('data-id');
+    assert.notEqual(spoken,missed);
+    await action('word-spoken').click();await visible('.word-back');
+    await l('[data-action="grade"][data-i="2"]').click();
+    assert.equal((await guest()).reviews[spoken].method,'spoken');
+    assert.equal((await guest()).reviews[spoken].grade,2);
+    const typed=await l('.card-meta .audio').getAttribute('data-id');
+    await l('#word-draft').fill('Hatırladığım yanıt');await action('reveal').click();
+    await l('[data-action="grade"][data-i="2"]').click();
+    assert.equal((await guest()).reviews[typed].method,'typed');
+    await noOverflow();await picture('retrieval-cards');
+    return {startPlanPersisted:true,failedRecallCannotEarnIndependentCredit:true,pendingRevealSurvivedReload:true,
+      retrievalMethods:['miss','spoken','typed']};
+  });
+  await step('lesson-retrieval-and-delayed-return',async()=>{
+    await openLesson();
+    assert.ok(await action('lesson-reveal').isDisabled());
+    await action('lesson-miss').click();
+    assert.equal(await l('[data-action="lesson-grade"][data-i="2"]').count(),0);
+    const first=(await guest()).learning.lessons.grammar.pending;
+    assert.equal(first.method,'miss');
+    await current.reload({waitUntil:'domcontentloaded'});await openLesson();
+    assert.equal((await guest()).learning.lessons.grammar.pending.id,first.id);
+    assert.equal(await l('[data-action="lesson-grade"][data-i="2"]').count(),0);
+    await l('[data-action="lesson-grade"][data-i="0"]').click();await visible('.check-due');
+    assert.equal((await guest()).learning.lessons.grammar.attempts.length,1);
+    await study.clock.fastForward(10*60000+1000);
+    await openLesson();await action('lesson-spoken').click();
+    assert.equal((await guest()).learning.lessons.grammar.pending.id,first.id,'Failed recall should revisit the same prompt');
+    await l('[data-action="lesson-grade"][data-i="2"]').click();await visible('.check-due');
+    await study.clock.fastForward(24*60*60000+1000);
+    await sidebar('bugun');await visible('.week-bars');
+    assert.ok(await l('[data-action="pick-lesson"][data-id="grammar"]').count()>0,'Due lesson must be actionable from Today');
+    await l('[data-action="pick-lesson"][data-id="grammar"]').first().click();
+    await visible('#lesson-check-draft');
+    await l('#lesson-check-draft').fill('Kuralı yeni cümlede uyguladım.');
+    await action('lesson-reveal').click();
+    const second=(await guest()).learning.lessons.grammar.pending;
+    assert.notEqual(second.id,first.id,'A spaced independent response should rotate to a distinct application');
+    await l('[data-action="lesson-grade"][data-i="2"]').click();await visible('.check-due');
+    const rows=(await guest()).learning.lessons.grammar.attempts;
+    assert.equal(rows.length,3);assert.deepEqual(rows.map(r=>r.grade),[0,2,2]);
+    assert.equal(new Set(rows.map(r=>r.id)).size,2);
+    await noOverflow();await picture('lesson-retrieval',true);
+    return {selfRatedChecks:3,distinctPrompts:2,retryDelayMinutes:10,spacedReturnHours:24,
+      clockAdvanced:true,pendingRevealSurvivedReload:true,separateFromScoredAnswers:(await guest()).attempts.length===0};
+  });
+  await step('confidence-feedback-and-repair-note',async()=>{
+    await sidebar('pratik');await visible('#quiz-config');
+    await l('#quiz-config [name="type"]').selectOption('grammar');
+    await l('#quiz-config [name="count"]').selectOption('5');
+    await l('#quiz-config button[type="submit"]').click();await visible('.runner');
+    let wrongId;
+    for(let i=0;i<3;i++){
+      const state=await guest(),id=state.run.ids[state.run.index],q=questions.get(id);
+      assert.ok(q);
+      const choice=i===2?(q.answer+1)%q.options.length:q.answer;
+      await l(`.option[data-choice="${choice}"]`).click();
+      await l(`[data-action="confidence"][data-n="${i+1}"]`).click();
+      await action('check-answer').click();await visible('.feedback');
+      assert.equal((await guest()).attempts.at(-1).confidence,i+1);
+      if(i<2)await action('next').click();
+      else{
+        wrongId=id;
+        await l('.feedback [data-error-attempt]').selectOption('Y');await visible('.feedback .repair-recipe');
+        await l('.feedback [data-repair-note]').fill('Ana özneyi yan cümledeki isimden ayıracağım.');
+        await l('.feedback [data-repair-note]').press('Tab');
+        assert.equal((await guest()).attempts.at(-1).repairNote,'Ana özneyi yan cümledeki isimden ayıracağım.');
+      }
+    }
+    await finish();await sidebar('ilerleme');await visible('.confidence-table');
+    const totals=await current.evaluate(async()=>{
+      const {confidenceSummary}=await import(new URL('./learning-psychology.js',location.href).href);
+      return confidenceSummary(JSON.parse(localStorage.getItem('yds90.guest.study.v1')).progress);
+    });
+    assert.equal(totals.total,3);assert.equal(totals.highWrong,1);assert.equal(totals.lowCorrect,1);
+    assert.deepEqual(totals.groups.map(g=>[g.total,g.correct]),[[1,1],[1,1],[1,0]]);
+    await picture('confidence-calibration',true);
+    await action('first-confident-errors').click();await visible('.history-filters');
+    assert.equal(await l('.error-item').count(),1);
+    await l('.error-item summary').click();await visible('.error-item .repair-recipe');
+    assert.equal(await l('.error-item [data-repair-note]').inputValue(),'Ana özneyi yan cümledeki isimden ayıracağım.');
+    await l(`.error-item [data-action="retry-one"][data-id="${wrongId}"]`).click();await visible('.runner');
+    await l(`.option[data-choice="${questions.get(wrongId).answer}"]`).click();
+    await l('[data-action="confidence"][data-n="3"]').click();
+    await action('check-answer').click();await finish();
+    await sidebar('ilerleme');await l('[data-action="analysis-tab"][data-k="overview"]').click();
+    await visible('.confidence-table');
+    const after=await current.evaluate(async()=>{
+      const {confidenceSummary}=await import(new URL('./learning-psychology.js',location.href).href);
+      return confidenceSummary(JSON.parse(localStorage.getItem('yds90.guest.study.v1')).progress);
+    });
+    assert.equal(after.total,3,'Correcting a repeated item must not inflate first-answer confidence accuracy');
+    assert.equal(after.highWrong,1);
+    await action('first-uncertain-correct').click();await visible('.history-filters');
+    assert.equal(await l('.error-item').count(),1,'Only the fresh low-confidence correct answer should be selected');
+    await l('.error-item summary').click();
+    assert.ok((await textOf('.error-item')).includes('Doğru cevap'));
+    return {independentFirstAnswers:3,confidenceGroups:3,highConfidenceErrors:1,lowConfidenceCorrect:1,
+      privateRepairNotePersisted:true,repeatedCorrectionExcluded:true,lowConfidenceCorrectFeedbackAccessible:true};
+  });
+  await step('psychology-backup-and-offline-state',async()=>{
+    await sidebar('ayarlar');await visible('.backup');
+    const [download]=await Promise.all([current.waitForEvent('download'),action('export','.backup').click()]);
+    const backup=JSON.parse(await readFile(await download.path(),'utf8'));await download.delete();
+    assert.equal(backup.progress.learning.lessons.grammar.attempts.length,3);
+    assert.ok(backup.progress.learning.intention.cue);
+    assert.ok(backup.progress.attempts.some(a=>a.repairNote));
+    await l('#backup-input').setInputFiles({name:'synthetic-learning-backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});
+    await visible('#dialog[open] [data-action="confirm-import"]');await action('confirm-import','#dialog').click();
+    await visible('#profile-form');
+    await current.waitForFunction(()=>navigator.serviceWorker?.controller?.state==='activated',null,{timeout:40000});
+    await current.waitForFunction(()=>document.getElementById('offline-panel')?.innerText.includes('Çevrimdışı kullanım için hazır'));
+    await sidebar('bugun');await visible('.week-bars');
+    await study.context().setOffline(true);
+    try{
+      await current.reload({waitUntil:'domcontentloaded'});await visible('.week-bars');
+      const saved=await guest();
+      assert.deepEqual(saved.learning,backup.progress.learning);
+      assert.equal(saved.attempts.find(a=>a.repairNote)?.repairNote,backup.progress.attempts.find(a=>a.repairNote)?.repairNote);
+      await openLesson();await visible('.check-due');await noOverflow();
+    }finally{await study.context().setOffline(false);}
+    return {actualDownloadedBackup:true,confirmedImport:true,offlineReloadPreservedLearning:true,privateReflectionPreserved:true};
+  });
+}
 async function mobileFlow(){
   await step('mobile-390-onboarding-and-touch',async()=>{
     mobile=await openPage(true);
@@ -296,6 +456,29 @@ async function mobileFlow(){
     return {width:390,overflowPx:0,answerTargetHeight:Math.round(box.height),
       screens:['onboarding','question','feedback','result','plan','dashboard']};
   });
+  await step('mobile-learning-psychology',async()=>{
+    await l('#mobile-nav [data-action="menu"]').tap();
+    await l('#dialog[open] a[href="#dersler"]').tap();await visible('.lesson-grid');
+    await l('.lesson-card[data-id="reading"]').tap();await visible('.lesson-recall');
+    assert.equal(await noOverflow(),390);
+    const recall=action('lesson-spoken'),target=await recall.boundingBox();
+    assert.ok(target&&target.height>=44);
+    await recall.tap();await visible('.check-answer');
+    assert.equal(await noOverflow(),390);
+    await l('[data-action="lesson-grade"][data-i="1"]').tap();await visible('.check-due');
+    assert.equal((await guest()).learning.lessons.reading.attempts[0].grade,1);
+    await picture('mobile-lesson',true);
+    await l('#mobile-nav [data-action="menu"]').tap();
+    await l('#dialog[open] a[href="#ilerleme"]').tap();await visible('.confidence-table');
+    assert.equal(await noOverflow(),390);
+    await l('#mobile-nav a[href="#kelime"]').tap();await visible('.flashcard');
+    await action('word-miss').tap();await visible('.word-back');
+    assert.equal(await l('[data-action="grade"]').count(),1);
+    assert.equal(await noOverflow(),390);
+    await l('[data-action="grade"][data-i="0"]').tap();
+    return {width:390,overflowPx:0,recallTouchTargetHeight:Math.round(target.height),
+      screens:['lesson-recall','model-answer','scheduled-return','confidence','word-feedback']};
+  });
 }
 async function offlineFlow(){
   current=desktop;
@@ -321,7 +504,7 @@ async function offlineFlow(){
     assert.deepEqual(cache.names,[namespace+ASSET_REVISION]);
     assert.equal(cache.scope,base.href);assert.equal(cache.active,'activated');
     assert.equal(cache.revision,ASSET_REVISION);assert.equal(cache.ready,true);
-    assert.equal(cache.urls.length,21);
+    assert.equal(cache.urls.length,PUBLIC_ASSETS.length);
     assert.deepEqual(cache.urls,PUBLIC_ASSETS.map(p=>new URL(p,base).href).sort());
     return {ready:true,revision:cache.revision,publicAssets:cache.urls.length};
   });
@@ -358,9 +541,11 @@ async function offlineFlow(){
 }
 
 try{
-  browser=await chromium.launch({headless:true,timeout:30000});
+  browser=await chromium.launch({headless:true,timeout:30000,
+    ...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});
   report.chromium=browser.version();
   await desktopFlow();
+  await psychologyFlow();
   await mobileFlow();
   await offlineFlow();
   await expiryFlow();

@@ -1,6 +1,6 @@
 {
   "name": "yds-90-learning-platform",
-  "version": "6.0.0",
+  "version": "7.0.0",
   "private": true,
   "type": "module",
   "description": "YDS için kişisel, 90 günlük öğrenme platformu",

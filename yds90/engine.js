@@ -54,13 +54,18 @@ function dayStart(date) {
   const [hours,minutes] = istanbulTime.format(utc).split(':').map(Number);
   return utc - (hours*60+minutes)*MINUTE;
 }
+// Numeric backups must round-trip through the same four-digit ISO years as
+// string backups. Otherwise a legitimate Date limit can overflow on scheduling.
+const earliestStudyTime = Date.parse('0000-01-01T00:00:00Z'), latestStudyTime = Date.parse('9999-12-31T23:59:59.999Z');
+const studyTime = ms => ms >= earliestStudyTime && ms <= latestStudyTime ? ms : NaN;
 function timestamp(value) {
-  if (typeof value === 'number' || value instanceof Date) return +new Date(value);
+  if (typeof value === 'number' || value instanceof Date) return studyTime(+new Date(value));
   if (typeof value !== 'string' || !isStudyDate(value.slice(0,10))) return NaN;
-  if (value.length === 10) return dayStart(value);
+  if (value.length === 10) return studyTime(dayStart(value));
   if (!/^T\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:?\d\d)$/i.test(value.slice(10))) return NaN;
-  return Date.parse(value);
+  return studyTime(Date.parse(value));
 }
+export {timestamp as studyTimestamp};
 function bounded(value, fallback, min, max) {
   const numeric = typeof value === 'number' || (typeof value === 'string' && value.trim() !== '');
   const n = numeric && Number.isFinite(Number(value)) ? Math.round(Number(value)) : fallback;
@@ -77,7 +82,7 @@ export function createProgress(config = {}) {
   const startDate = isStudyDate(config.startDate) ? config.startDate : studyDate();
   return {config:{...config,planVersion:planVersion({config}),startDate,
     dailyMinutes:bounded(config.dailyMinutes,60,10,240),target:bounded(config.target,90,0,100)},
-    attempts:[],reviews:{},completed:{}};
+    attempts:[],reviews:{},completed:{},learning:{intention:null,lessons:{},pendingWords:{}}};
 }
 
 // Invalid entries remain available in the private backup. Unknown historical question IDs are allowed.
@@ -202,6 +207,7 @@ export function recordAttempt(state, question, response = {}) {
   const when = iso(timestamp(at)), correct = choice === question.answer, helped = Boolean(hinted || response.assisted);
   const confidence = choice !== null && [0,1,2,3].includes(response.confidence) ? response.confidence : null;
   const elapsedMs = elapsed(Number(response.elapsedMs ?? Number(response.timeSpent || 0)*1000));
+  // Preserve v6 suggestions for compatibility. Only reportedError records a learner's attribution.
   const errorCode = correct ? null : own(ERROR_CODES,response.errorCode) ? response.errorCode : choice === null ? 'Z' : DEFAULT_ERROR[question.type];
   const first = !previous.some(a=>a.questionId===question.id) && !exposedBefore(state,question.id,Date.parse(when),choice===null);
   const attempt = {id:attemptId || question.id + '/' + when + '/' + previous.length,questionId:question.id,type:question.type,choice,
@@ -217,7 +223,8 @@ export function recordAttempt(state, question, response = {}) {
 // Restrict only after identifying firsts, so last week's items do not look new this week.
 function observations(state,now) {
   const end = +new Date(now), seen = new Set();
-  const rows = (state.attempts || []).map(a=>({a,time:+new Date(a.at)})).filter(r=>r.time<=end);
+  const rows = (Array.isArray(state.attempts) ? state.attempts : [])
+    .map(a=>({a,time:timestamp(a?.at)})).filter(r=>r.time<=end);
   rows.sort((x,y)=>x.time-y.time);
   for (const row of rows) {
     const {a,time} = row;
@@ -226,6 +233,7 @@ function observations(state,now) {
   }
   return rows;
 }
+export {observations as attemptObservations};
 function median(values) {
   if (!values.length) return null;
   const sorted = [...values].sort((a,b)=>a-b), mid = Math.floor(sorted.length/2);
@@ -465,6 +473,7 @@ export function mockSchedule(state,bank) {
   return new Map(forms.map((f,i)=>[days[i],f]));
 }
 const wordId = id => /^V\d{3}$/.test(id) && Number(id.slice(1))>=1 && Number(id.slice(1))<=176;
+export {wordId as isWordId};
 function assignedWords(day,mocks) {
   if (mocks.has(day)) return [];
   const index = day-[...mocks.keys()].filter(d=>d<day).length, regular = 90-mocks.size;

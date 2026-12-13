@@ -18,7 +18,7 @@ async function walk(dir) {
 await walk(dist);
 assert(files.length < 20000, 'Cloudflare Free file count exceeded');
 for (const file of files) assert((await stat(file)).size <= 25 * 1024 * 1024, 'Oversized asset: ' + file);
-for (const required of ['index.html','kitap.html','yds90/index.html','yds90/app.js','yds90/engine.js','yds90/api.js','yds90/auth.js','yds90/config.js','yds90/content/questions.json','yds90/content/lessons.json','kaynak/assessment.json','kaynak/vocabulary.json']) {
+for (const required of ['index.html','kitap.html','yds90/index.html','yds90/app.js','yds90/engine.js','yds90/learning-psychology.js','yds90/api.js','yds90/auth.js','yds90/config.js','yds90/content/questions.json','yds90/content/lessons.json','kaynak/assessment.json','kaynak/vocabulary.json']) {
   assert((await stat(path.join(dist, required))).isFile(), 'Missing ' + required);
 }
 assert(!(await readdir(dist)).includes('backend'), 'Server SQL must not be in the web build');
@@ -90,7 +90,17 @@ assert.deepEqual(Object.keys(lessons).sort(),Object.keys(TYPES).sort(),'Every qu
 for(const [type,lesson] of Object.entries(lessons)){
   for(const field of ['stem','answer','explanation'])assert(typeof lesson.transfer?.[field]==='string' && lesson.transfer[field].trim().length>0,'Missing transfer '+field+' in '+type);
   assert.notEqual(lesson.transfer.stem,lesson.example?.stem,'Transfer example must be new: '+type);
+  assert.equal(lesson.transferChecks?.length,3,'Three separate retrieval/application checks required: '+type);
+  assert.equal(new Set(lesson.transferChecks.map(check=>check.id)).size,3,'Repeated check ID in '+type);
+  assert.equal(new Set(lesson.transferChecks.map(check=>check.prompt)).size,3,'Repeated check prompt in '+type);
+  for(const check of lesson.transferChecks){
+    for(const field of ['id','prompt','answer','explanation','focus']){
+      assert(typeof check[field]==='string' && check[field].trim().length>0,'Missing check '+field+' in '+type);
+    }
+    assert.notEqual(check.prompt,lesson.example?.stem,'Check must differ from worked example: '+type);
+    assert.notEqual(check.prompt,lesson.transfer?.stem,'Check must differ from open transfer example: '+type);
+  }
 }
-console.log('Education inventory verified: 717 questions, 377 routine, 20 diagnostic, 4 full mocks, 176 word cards and 10 transfer lessons.');
+console.log('Education inventory verified: 717 questions, 377 routine, 20 diagnostic, 4 full mocks, 176 word cards, 10 lessons and 30 retrieval/application checks.');
 
 console.log(`Release verified: ${files.length} deployable files, private/server artifacts excluded.`);

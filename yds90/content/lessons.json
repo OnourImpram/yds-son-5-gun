@@ -18,7 +18,30 @@
       "stem": "The second survey did not overturn the original finding. It did, however, ___ it by showing that the pattern occurred only among first-time visitors. Would you choose “verify”, “qualify” or “withdraw”?",
       "answer": "qualify",
       "explanation": "İlk bulgu bütünüyle geri çekilmiyor. Only among first-time visitors, bulgunun kimler için geçerli olduğunu daraltıyor. Qualify burada bir iddiaya sınır koyar. Verify doğrulamayı, withdraw ise geri çekmeyi öne çıkarır. Those results qualify our claim ifadesi bu bağlamda “Bu sonuçlar iddiamıza bir sınır getiriyor” demektir."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "vocab-1",
+        "prompt": "“The new timetable ___ the wait from 25 minutes to 8.” Boşluk için “eliminated” ve “shortened” arasından seçim yap. Kararını hangi sayı belirledi?",
+        "answer": "The new timetable shortened the wait from 25 minutes to 8.",
+        "explanation": "Sekiz dakikalık bekleme sürüyor. “Shorten” süreyi kısaltır. “Eliminate” seçseydik bekleme süresinin sıfıra inmesi gerekirdi.",
+        "focus": "Anlamın derecesi"
+      },
+      {
+        "id": "vocab-2",
+        "prompt": "“The grant enabled the team to hire a translator.” Cümleyi “allow” ile yeniden kur. “Let” kullansaydın son bölüm nasıl değişirdi?",
+        "answer": "The grant allowed the team to hire a translator. The grant let the team hire a translator.",
+        "explanation": "“Allow” ile eylemi yapacak kişiden sonra “to hire” gelir. “Let” ise burada yalın fiil alır. Bu yüzden “let the team hire” deriz.",
+        "focus": "Fiil ve tamamlayıcısı"
+      },
+      {
+        "id": "vocab-3",
+        "prompt": "“The gallery ___ two portraits from a private collector and returned them in June.” “Lent” ve “borrowed” arasından seç. Sonra olayı koleksiyoncunun ağzından İngilizce anlat.",
+        "answer": "The gallery borrowed two portraits from a private collector. “I lent two portraits to the gallery and got them back in June.”",
+        "explanation": "“From” kaynağı gösterir. Portreleri iade eden galeri onları ödünç aldı. Koleksiyoncu ise ödünç verdi. Onun cümlesinde “lent” ve alıcıyı gösteren “to” kullanılır.",
+        "focus": "Bakış açısı"
+      }
+    ]
   },
   "grammar": {
     "title": "Cümlenin iskeletini görünür kıl",
@@ -39,7 +62,30 @@
       "stem": "By the time the doors that ___ new locks were inspected last Friday, the spare keys ___ to the manager two days earlier. Which pair fits? A) needs / have been sent   B) needed / had been sent   C) needed / had sent",
       "answer": "B) needed / had been sent",
       "explanation": "Önce that needed new locks bölümünü kapat. Kapılar cuma günü denetlenmiş, yedek anahtarlar iki gün önce gönderilmiş. Anahtarlar gönderilen nesne olduğu için had been sent gerekir. C seçeneğinde anahtarlar eyleyen olur. A’da needs çoğul doors ile uyuşmaz, have been sent ise geçmişteki cuma gününü referans almaz."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "grammar-1",
+        "prompt": "“The price of the tickets that include lunch ___ risen.” “Has” ve “have” arasından seçim yap. İki yüklemin öznelerini ayrı ayrı göster.",
+        "answer": "The price of the tickets that include lunch has risen. Ana öznenin çekirdeği “price”, yan cümlenin öznesi “that”.",
+        "explanation": "Tekil “price” ana yüklemde “has” gerektirir. Yan cümlede “that” çoğul “tickets” sözcüğüne gönderme yaptığı için “include” kullanılır.",
+        "focus": "Ana yüklem"
+      },
+      {
+        "id": "grammar-2",
+        "prompt": "“The editor had already corrected the proofs when the author called.” Cümleye “The proofs” ile başla. Hangi olay daha önce oldu?",
+        "answer": "The proofs had already been corrected by the editor when the author called.",
+        "explanation": "Yazar aramadan önce editör baskı provalarını düzeltmişti. “The proofs” eylemden etkilenen öge olduğu için “had corrected” edilgende “had been corrected” olur.",
+        "focus": "Olay sırası ve çatı"
+      },
+      {
+        "id": "grammar-3",
+        "prompt": "“The photographs that were taken at dawn reveal the cracks.” “That were” kısmını çıkarıp cümleyi yeniden kur. Ana yüklem hangisi?",
+        "answer": "The photographs taken at dawn reveal the cracks. Ana yüklem “reveal”.",
+        "explanation": "“Taken at dawn” fotoğrafların ne zaman çekildiğini anlatır. “Taken” bir ortaçtır. Cümlenin zamanını ve özneyle uyumu “reveal” gösterir.",
+        "focus": "Yan cümleyi kısaltma"
+      }
+    ]
   },
   "cloze": {
     "title": "Boşluğun iki yanını birlikte oku",
@@ -60,7 +106,30 @@
       "stem": "The team recorded every sale made at the front desk. (1) ___, online orders were missing. To estimate total sales, the manager insisted (2) ___ adding those orders before publishing the figures. Choose between “Therefore” and “However” for (1), then “on” and “to” for (2).",
       "answer": "(1) However  ·  (2) on",
       "explanation": "İlk boşluk metnin yönüne bağlıdır. Gişedeki bütün satışların kayda alınmış olması, çevrim içi satışların eksik olmasına yol açmaz. However kapsamdaki boşluğu gösterir. İkinci karar yereldir. Insist on + -ing, bir şeyin yapılmasında ısrar etmek demektir. İki sözcüğü yerleştirince yöneticinin neden ekleme istediği anlaşılır."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "cloze-1",
+        "prompt": "“The guide lists every trail. ___, it gives no walking times. Hikers must estimate how long each route takes.” “Therefore” ve “However” arasından seç. Son cümle hangi eksikliğe dayanıyor?",
+        "answer": "However. Rehberde yürüyüş süreleri yer almıyor.",
+        "explanation": "Tüm rotaların listelenmesi, sürelerin verilmemesine yol açmaz. “However” bu iki bilgi arasındaki karşıtlığı kurar. Süreleri yürüyüşçülerin tahmin etmesi gerekir.",
+        "focus": "Cümleler arasındaki ilişki"
+      },
+      {
+        "id": "cloze-2",
+        "prompt": "“Only local volunteers knew the paths. The surveyors relied ___ them to reach the old wells. Without their help, the team would have had to turn back.” Boşluğu tek sözcükle doldur. “Them” kim?",
+        "answer": "The surveyors relied on them to reach the old wells. “Them” yerel gönüllülere gönderme yapıyor.",
+        "explanation": "“Rely on” birine ya da bir şeye güvenmek demektir. “Upon” da burada geçerlidir. Yolları bilen gönüllülerle son cümledeki “their help” birbirini tamamlar.",
+        "focus": "Bağlam ve kalıp"
+      },
+      {
+        "id": "cloze-3",
+        "prompt": "“The first bus arrived after the shift began. (1) ___, workers asked (2) ___ an earlier service. The company agreed to run a bus at six.” İlk boşlukta “As a result” veya “In contrast” kullan. İkinciye uygun edatı ekle.",
+        "answer": "As a result, workers asked for an earlier service.",
+        "explanation": "İlk otobüs vardiya başladıktan sonra geliyor. “As a result” bunun sonucunu, “ask for” ise işçilerin talebini anlatır. Şirketin kabul ettiği de daha erken bir sefer düzenlemektir.",
+        "focus": "İki boşluğu birlikte sınama"
+      }
+    ]
   },
   "sentence": {
     "title": "Yarım cümlenin açıklık bıraktığı ilişkiyi bul",
@@ -81,7 +150,30 @@
       "stem": "Unless the publisher obtains permission to reproduce the map, ___. Which ending follows? A) the publisher will reproduce it precisely because permission was refused   B) permission has already been granted   C) the map will have to be omitted",
       "answer": "C) the map will have to be omitted",
       "explanation": "Unless bölümünü if the publisher does not obtain permission olarak aç. İzin çıkmazsa haritanın çıkarılması anlamlı bir sonuçtur. B bitmiş bir kararı koşul gibi sunar. A ise iznin reddini çoğaltma gerekçesi yapar. İzin çıkması tek başına haritanın basılacağı güvencesini de vermez."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "sentence-1",
+        "prompt": "“Although the hall had twice as many seats as last year, ___.” Biletlerin ilk saat içinde yine tükendiğini ekleyerek cümleyi İngilizce tamamla. Hangi beklenti bozuluyor?",
+        "answer": "Although the hall had twice as many seats as last year, the tickets still sold out within an hour.",
+        "explanation": "Koltuk sayısı artınca biletlerin daha uzun süre satışta kalmasını bekleriz. “Still” bu beklentinin yine karşılanmadığını vurgular.",
+        "focus": "Beklentiyi belirleme"
+      },
+      {
+        "id": "sentence-2",
+        "prompt": "“You can enter the reading room only if you have a pass.” Aynı kuralı “If you do not have a pass, ___” diye tamamla. Kartı olan herkesin içeri gireceği kesin mi?",
+        "answer": "If you do not have a pass, you cannot enter the reading room. Hayır, başka koşullar da olabilir.",
+        "explanation": "“Only if” kartı zorunlu kılar. Kartı olan biri salon doluysa dışarıda kalabilir. Bu durum verilen kuralla çelişmez.",
+        "focus": "Koşulun yönü"
+      },
+      {
+        "id": "sentence-3",
+        "prompt": "“The curator moved the drawings away from the window so that ___.” Amacın güneş ışığının çizimleri soldurmasını önlemek olduğunu İngilizce yaz. Bu cümleden önlemin işe yaradığını öğrenir miyiz?",
+        "answer": "The curator moved the drawings away from the window so that sunlight would not fade them. Önlemin sonucunu bilmiyoruz.",
+        "explanation": "“Would not fade them” küratörün amacını bildirir. Çizimlerin daha sonra nasıl göründüğünü anlatan bir gözlem yok.",
+        "focus": "Amaç ve sonuç"
+      }
+    ]
   },
   "translation": {
     "title": "İki dil arasında anlam bileşenlerini koru",
@@ -102,7 +194,30 @@
       "stem": "“Bütün taslakların yeniden incelenmesi, her birinin değiştirildiği anlamına gelmez.” Which version is closer? A) Reviewing all the drafts does not mean that every one of them was changed.   B) Reviewing all the drafts means that none of them was changed.",
       "answer": "A) Reviewing all the drafts does not mean that every one of them was changed.",
       "explanation": "A’da olumsuzluk does not mean bölümündedir. Her taslağın incelendiği bilinse bile kaçının değiştirildiğini bu bilgiden çıkaramayız. B’de olumsuzluk none ile taslaklara kayar ve hiçbirinde değişiklik yapılmadığı ileri sürülür. Beş taslaktan ikisi değişmişse B yanlış olurken kaynak cümle geçerliliğini korur."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "translation-1",
+        "prompt": "“The courier may have left the parcel at the wrong address.” Türkçeye çevir. “Yanlış adrese bıraktı” deseydik hangi bilgi kaybolurdu?",
+        "answer": "Kurye paketi yanlış adrese bırakmış olabilir.",
+        "explanation": "“May have left” geçmişte gerçekleşmiş olabilecek bir eylemi anlatır. “Bıraktı” dersek henüz kesinleşmemiş bir olayı olmuş gibi aktarırız.",
+        "focus": "Geçmişe ilişkin olasılık"
+      },
+      {
+        "id": "translation-2",
+        "prompt": "“Katılımcıların bir bölümü ikinci oturuma döndü, bir bölümü dönmedi.” Bu anlamı İngilizcede “some” ile ifade et. Neden “none” kullanmazsın?",
+        "answer": "Some participants returned for the second session, but others did not.",
+        "explanation": "İki grubun da varlığını koruduk. “None of the participants returned” dersek dönenlerin sayısını sıfıra indirmiş oluruz.",
+        "focus": "Miktar ve olumsuzluk"
+      },
+      {
+        "id": "translation-3",
+        "prompt": "“Rapor ancak kurulun onayından sonra yayımlandı.” İngilizceye “The report” ile başlayarak çevir. Çevirin, onay ile yayın arasındaki süreyi belirtiyor mu?",
+        "answer": "The report was published only after the board had approved it. Aradaki süre belirtilmiyor.",
+        "explanation": "“Only after” önce onayın, ardından yayının gerçekleştiğini gösterir. “Immediately after” kullanmak kaynakta bulunmayan bir zaman ayrıntısı ekler.",
+        "focus": "Zaman sınırı"
+      }
+    ]
   },
   "reading": {
     "title": "Çıkarımın sınırını metin belirler",
@@ -123,7 +238,30 @@
       "stem": "A theatre sold 600 tickets in April and 800 in May. In May, two new matinees were added, and some people attended more than once. Which claim follows? A) It gained exactly 200 new customers.   B) The theatre sold 200 more tickets in May.   C) The matinees accounted for the whole increase.",
       "answer": "B) The theatre sold 200 more tickets in May.",
       "explanation": "800 − 600 = 200 hesaplamasında birim bilettir. A, satılan bileti tekil kişi gibi sayıyor. Bir seyirci birden çok gösteriye katılmış olabilir. C, aynı ay başlayan ek gösterileri artışın tek nedeni sayıyor. Seans bazında satış veya başka olası nedenlere ilişkin veri verilmemiş."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "reading-1",
+        "prompt": "“The museum asked visitors leaving its Friday evening tour whether they wanted the museum to stay open later. Most said yes.” “Most museum visitors want later hours” iddiasını hangi ifadeye dayanarak sınırlandırırsın?",
+        "answer": "Cuma akşamı turundan çıkarken soruyu yanıtlayanların çoğu müzenin daha geç kapanmasını istiyor.",
+        "explanation": "“Leaving its Friday evening tour” kimlere soru sorulduğunu gösterir. Başka günlerde ya da başka saatlerde gelenlerin tercihini bilmiyoruz.",
+        "focus": "Örneklemin sınırı"
+      },
+      {
+        "id": "reading-2",
+        "prompt": "“Complaints fell after the town introduced quieter buses. That same week, several busy routes were suspended.” Şikâyetlerin neden azaldığı kesin mi? Metinden iki olası açıklama göster.",
+        "answer": "Hayır. Yeni otobüslerin daha sessiz olması da yoğun hatların bir bölümünde seferlerin durması da düşüşe katkıda bulunmuş olabilir.",
+        "explanation": "“After” zaman sırasını, “that same week” ise iki değişikliğin aynı dönemde gerçekleştiğini gösterir. Metin her birinin etkisini ayrı ayrı sınamıyor.",
+        "focus": "Alternatif açıklamalar"
+      },
+      {
+        "id": "reading-3",
+        "prompt": "“On Monday, 30 of 60 riders used a day pass. On Tuesday, 40 of 100 did so.” Günlük kart kullananların sayısı ve oranı aynı yönde mi değişti? “Did so” hangi eylemin yerini tutuyor?",
+        "answer": "Hayır. Sayı 30’dan 40’a çıktı, oran %50’den %40’a indi. “Did so” burada “used a day pass” yerine kullanılmış.",
+        "explanation": "Pazartesi 30’u 60’a, salı 40’ı 100’e bölmek gerekir. Salı günü toplam yolcu sayısı daha hızlı arttığından kart kullananların payı düştü.",
+        "focus": "Karşılaştırmanın birimi"
+      }
+    ]
   },
   "dialogue": {
     "title": "Boşluğun her iki yanına yanıt ver",
@@ -144,7 +282,30 @@
       "stem": "Jo: Can I borrow the camera until Monday?\nSam: ___\nJo: Then I’ll return the lens on Friday and keep the camera body for the weekend.\nWhich reply fits? A) Yes, but someone has booked the lens for Saturday.   B) Yes, but the camera body is needed on Saturday.   C) No, the whole kit is due back tomorrow morning.",
       "answer": "A) Yes, but someone has booked the lens for Saturday.",
       "explanation": "Jo’nun son sözünü iki karara böl. Cuma günü geri verilen parça objektif, hafta sonu kalan parça gövde. A bu ikisini birlikte açıklar. B’de cumartesi gereken parça gövdedir. C’de ise setin tümünün iadesi gerekir. İlk soru tek başına A ile B’yi ayırmaz."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "dialogue-1",
+        "prompt": "Nora “Could we meet at nine?”\nEmre “___”\nNora “Half past nine works for me. See you then.”\nEmre’nin saat dokuzda gelemeyeceğini söyleyip başka bir saat önerdiği İngilizce bir yanıt yaz. Önerdiği saati nereden biliyorsun?",
+        "answer": "I can’t make it at nine. Could we meet at half past nine instead?",
+        "explanation": "Nora’nın “Half past nine works for me” sözü hangi saati kabul ettiğini gösteriyor. “Instead” yeni saatin ilk önerinin yerini aldığını belirtiyor.",
+        "focus": "Talep ve karşı teklif"
+      },
+      {
+        "id": "dialogue-2",
+        "prompt": "Mina “Should I send the invoice to the old address?”\nLeo “___”\nMina “Right, I’ll email it to the new accountant instead.”\nLeo’nun hem yöntemi hem alıcıyı belirttiği bir İngilizce düzeltme yaz.",
+        "answer": "No, please email it to the new accountant.",
+        "explanation": "“Instead” önceki plandan vazgeçildiğini gösterir. Yalnızca “No” demek, Mina’nın e-postayı kime göndereceğini nasıl öğrendiğini açıklamaz.",
+        "focus": "Yanlış anlamayı düzeltme"
+      },
+      {
+        "id": "dialogue-3",
+        "prompt": "Ada “The tour starts at ten.”\nEce “___”\nAda “At the side entrance, just past the café.”\nEce’nin sorusunu İngilizce kur. “What time should we meet?” neden uymaz?",
+        "answer": "Where should we meet for the tour?",
+        "explanation": "“At the side entrance” bir yer bildirir. Ece saat sorsaydı son yanıt sorulan bilgiyi vermemiş olurdu.",
+        "focus": "Yanıtın gerektirdiği soru"
+      }
+    ]
   },
   "restatement": {
     "title": "Yeniden ifadede mantık yönünü denetle",
@@ -165,7 +326,30 @@
       "stem": "The committee need not have postponed the vote. Which sentence preserves the meaning? A) The committee decided not to postpone the vote.   B) The committee was required to postpone the vote.   C) The vote was postponed, although this was unnecessary.",
       "answer": "C) The vote was postponed, although this was unnecessary.",
       "explanation": "Need not have postponed yapılan bir işin aslında gerekli olmadığını bildirir. İki ayrı bilgi korunur. Oylama ertelendi ve erteleme gereksizdi. B gereksizliği zorunluluğa çevirir. A ise gerçekleşmiş ertelemeyi ortadan kaldırır. “There was no need to postpone” tek başına okunduğunda kararın uygulanıp uygulanmadığı bağlamdan anlaşılabilir."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "restatement-1",
+        "prompt": "“Visitors are not required to leave their coats at reception.” Anlamı “need” ile yeniden ifade et. “Visitors must not leave their coats at reception” aynı anlama gelir mi?",
+        "answer": "Visitors need not leave their coats at reception. Hayır, “must not” burada yasak getirir.",
+        "explanation": "“Not required” zorunluluğu kaldırır. Montunu bırakmak istemeyen ziyaretçi bu cümleye göre onu yanında tutabilir. “Must not” ise montunu bırakmak isteyen kişiyi de engeller.",
+        "focus": "Kip ve olumsuzluk"
+      },
+      {
+        "id": "restatement-2",
+        "prompt": "“No fewer than twelve teams entered the race.” Aynı bilgiyi “at least” ile yaz. Tam on iki takımın katıldığını söyleyebilir miyiz?",
+        "answer": "At least twelve teams entered the race. Kesin sayıyı bilmiyoruz.",
+        "explanation": "“No fewer than twelve” alt sınırı belirler. On iki takım da on üç takım da cümleyi doğru kılar. “Exactly twelve” ikinci olasılığı dışlar.",
+        "focus": "Sayı sınırı"
+      },
+      {
+        "id": "restatement-3",
+        "prompt": "“The coastal route takes less time than the inland route.” “The inland route” ile başlayarak aynı bilgiyi ver. “Covers a greater distance” neden fazla iddialı?",
+        "answer": "The inland route takes more time than the coastal route.",
+        "explanation": "Karşılaştırılan özellik yolculuk süresi. Daha uzun süren bir yolculukta daha az mesafe katedilebilir. Metin iki yolun uzunluklarını vermiyor.",
+        "focus": "Karşılaştırmanın yönü"
+      }
+    ]
   },
   "paragraph": {
     "title": "Boşluğun öncesiyle sonrasını bağla",
@@ -186,7 +370,30 @@
       "stem": "The choir tried two seating arrangements before the concert. ___. The latter made it easier for singers at the ends to see the conductor. Which sentence fits? A) The conductor had asked them to arrive early.   B) First they sat in a straight line, then in a semicircle.   C) Everyone brought a copy of the score.",
       "answer": "B) First they sat in a straight line, then in a semicircle.",
       "explanation": "Önce two seating arrangements için iki ayrı düzen bul. Ardından the latter ile bunların ikincisine, yarım daireye dön. B hem önceki sayıyı hem sonraki gönderimi karşılar. A ve C koro hakkında makul ayrıntılardır ama ikinci düzenin ne olduğunu söylemez."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "paragraph-1",
+        "prompt": "“The pianist wanted to practise without waking the neighbours. ___. With them on, she could hear the digital piano while the room stayed quiet.” Boşluğa kulaklıkları tanıtan bir İngilizce cümle yaz. “Them” hangi nesneye gönderme yapıyor?",
+        "answer": "She plugged her headphones into the piano. “Them” kulaklıkları gösteriyor.",
+        "explanation": "İlk cümlede sessiz çalışma ihtiyacı var. Kulaklık bu ihtiyaca yanıt veriyor. “With them on” ifadesi de piyanistin ne taktığını artık açıkça anlatıyor.",
+        "focus": "Gönderimin dayanağı"
+      },
+      {
+        "id": "paragraph-2",
+        "prompt": "“The class wanted to compare the temperatures of two courtyards. ___. They then compared the readings taken at noon.” Boşlukta her iki yerde aynı saatte ölçüm yapıldığını İngilizce anlat. Son cümlede hangi ifade bu adımı gerektiriyor?",
+        "answer": "The students measured the temperature in both courtyards at noon.",
+        "explanation": "“The readings taken at noon” öğlen yapılan ölçümlere gönderme yapar. “Both courtyards” ise karşılaştırma için iki avluda da ölçüm yapıldığını gösterir.",
+        "focus": "İki aşama arasında bağ"
+      },
+      {
+        "id": "paragraph-3",
+        "prompt": "“The new ferry cut the crossing time in half. ___. For passengers on a tight budget, that extra cost outweighed the time saved.” Daha pahalı bileti anlatan bir İngilizce geçiş yaz. İki komşu cümle geçişi nasıl sınırlıyor?",
+        "answer": "However, tickets for the new ferry were more expensive than tickets for the old one.",
+        "explanation": "İlk cümle zaman kazancını, son cümle ise ek ücreti gündeme getirir. Biletin pahalandığını söylemek yeterli. Fiyatın ne kadar arttığını bilmiyoruz.",
+        "focus": "Karşıtlığın iki ucu"
+      }
+    ]
   },
   "irrelevant": {
     "title": "Kopuk cümleyi çıkarıp metni yeniden oku",
@@ -207,6 +414,29 @@
       "stem": "(I) The town’s bell had once marked the end of the market day. (II) An engineer was asked why the bell now sounded faint in the square. (III) She found that a new wooden screen stood between the bell and the square. (IV) The caretaker removed the screen for one afternoon. (V) Shopkeepers could then hear the bell clearly again. Which sentence interrupts the investigation?",
       "answer": "I",
       "explanation": "II kendi başına bir araştırma sorusu açar. III olası nedeni, IV bu açıklamanın nasıl sınandığını, V gözlenen sonucu verir. I de çandan söz ettiği için ilk bakışta ilgili görünür. Ancak çanın eskiden hangi amaçla kullanıldığını bilmek sesin neden zayıfladığını açıklamıyor."
-    }
+    },
+    "transferChecks": [
+      {
+        "id": "irrelevant-1",
+        "prompt": "“(I) The drawers kept sticking. (II) The carpenter rubbed wax along the runners. (III) The wax was sold in boxes designed by a local artist. (IV) This reduced friction and the drawers slid smoothly.” Hangi cümleyi çıkarırsın? “This” geriye kalan hangi eyleme dönüyor?",
+        "answer": "III çıkar. “This” marangozun kızaklara balmumu sürmesine gönderme yapar.",
+        "explanation": "II ile IV yan yana geldiğinde uygulama ve sonuç bağlanır. Kutunun tasarımı çekmecelerin neden daha rahat açıldığını açıklamıyor.",
+        "focus": "Gönderim zinciri"
+      },
+      {
+        "id": "irrelevant-2",
+        "prompt": "“(I) The baker mixed flour and water. (II) The bakery had won a prize for its window display. (III) She kneaded the dough until it was smooth. (IV) She then left it to rest.” Hangi cümle işlem sırasını kesiyor? Çıkardığında kalan üç adımı sırala.",
+        "answer": "II çıkar. Fırıncı önce unla suyu karıştırır, sonra hamuru yoğurur ve dinlenmeye bırakır.",
+        "explanation": "“The dough” ilk adımda oluşan hamuru, “it” yine aynı hamuru gösterir. Vitrin ödülü bu hazırlık aşamalarına bir adım eklemiyor.",
+        "focus": "İşlem sırası"
+      },
+      {
+        "id": "irrelevant-3",
+        "prompt": "“(I) The projector shut down halfway through each film. (II) A technician found dust blocking its air vents. (III) She cleaned the vents. (IV) The next film ran without interruption. (V) The film was based on a novel set in Lisbon.” Hangi cümle konuyu değiştiriyor? Bir önceki cümlenin işlevini söyle.",
+        "answer": "V çıkar. IV, temizlikten sonraki gösterimde kesinti olmadığını bildirir.",
+        "explanation": "İlk dört cümle arızayı, olası nedeni, müdahaleyi ve sonrasındaki gözlemi anlatır. V aynı filmden söz etse de artık konu, filme kaynaklık eden romandır.",
+        "focus": "Ortak sözcük ve konu"
+      }
+    ]
   }
 }
