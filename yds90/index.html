@@ -3,10 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src 'self' https://jmxsbwtwyrzimeynsxzr.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#153a3b">
 <meta name="description" content="İngilizce YDS için 90 günlük kişisel çalışma alanı. Sorular, dersler, kelime tekrarı ve ilerleme takibi.">
 <title>YDS 90 · Çalışma alanı</title>
 <link rel="stylesheet" href="./styles.css">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./app-icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -14,7 +19,7 @@
 <aside id="sidebar" class="sidebar" aria-label="Ana menü"></aside>
 <div class="workspace">
 <header id="topbar" class="topbar"></header>
-<main id="main" tabindex="-1"><div class="loading">Çalışma alanın açılıyor…</div></main>
+<main id="main" tabindex="-1"><div class="loading"><div><p>Çalışma alanın açılıyor…</p><p class="form-hint">Açılmazsa bağlantını kontrol et veya <a href="./repair.html">uygulama dosyalarını yeniden aç</a>.</p></div></div></main>
 </div>
 </div>
 <nav id="mobile-nav" class="mobile-nav" aria-label="Mobil gezinme"></nav>
