@@ -174,7 +174,7 @@ async function desktopFlow(){
     await action('start-exam','#dialog').click();await visible('.runner');
     const exam=(await guest()).run;
     assert.equal(exam.mode,'simulation');assert.equal(exam.form,'D');
-    assert.equal(exam.ids.length,80);assert.equal(new Set(exam.ids).size,80);
+    assert.deepEqual(exam.ids,Array.from({length:80},(_,i)=>'D'+String(i+1).padStart(2,'0')));
     assert.equal(exam.limitMinutes,180);
     assert.equal(exam.deadline-Date.parse(exam.startedAt),180*60000);
     assert.equal(await l('.question-map button').count(),80);
@@ -189,7 +189,7 @@ async function desktopFlow(){
     await finish();
     const result=await guest(),attempts=result.attempts.filter(a=>a.mode==='simulation');
     assert.equal(result.lastRun.answered,0);assert.equal(result.lastRun.correct,0);
-    assert.equal(attempts.length,80);assert.ok(attempts.every(a=>a.choice===null&&!a.correct));
+    assert.deepEqual(attempts.map(a=>a.questionId),exam.ids);assert.ok(attempts.every(a=>a.choice===null&&!a.correct));
     assert.equal(await l('.result-item').count(),80);
     const stats=await current.evaluate(async key=>{
       const engine=await import(new URL('./engine.js',location.href).href);
@@ -209,7 +209,7 @@ async function desktopFlow(){
     assert.equal((await guest()).exposed?.[exam.ids[2]],undefined);
     await action('new-session').click();await visible('#quiz-config');
     await l('[data-action="mode"][data-mode="simulation"]').click();
-    assert.match(await l('#quiz-config [name="form"] option[value="D"]').textContent(),/2 soru görüldü/);
+    assert.match(await l('#quiz-config [name="form"] option[value="D"]').textContent(),/^Form D · 2 soru görüldü$/);
     return {form:'D',questions:80,deadlineMinutes:180,clockAdvanced:true,deadlineSurvivedReload:true,
       hints:0,...stats,seenAfterOpeningOneUnvisitedSolution:2};
   });
