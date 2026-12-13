@@ -296,3 +296,93 @@ More careful records would certainly have revealed the precise cause of the dela
 The delay could have been prevented altogether if more accurate records had been kept.|Gecikmenin yerini belirlemek yerine gecikmeyi önleme sonucunu getirir.
 It may be possible to keep better records now that the source of the delay has been identified.|Koşulla sonucu ters kurar ve kaynağın bulunduğunu söyler.
 
+@D-r1|For forty years, rainfall at a mountain hostel was measured by the caretaker at eight each morning. On taking over, a new caretaker began reading the gauge at six, before hikers gathered for breakfast. A volunteer digitising the records noticed a curious feature of the transition. The total for the first month scarcely differed from the sum recorded at a nearby station, yet several daily entries now disagreed sharply with their counterparts there. The volunteer consulted the logbooks. At both sites, rainfall was assigned to the calendar date on which the gauge was read. A shower at seven in the morning would therefore be entered on that day at the neighbouring station, which still read its gauge at eight, but on the following day at the hostel. The volunteer retained the daily values as written and added the observation times to the digital file. Users interested in individual storms, she argued, needed to know where each recorded day began and ended.
+
+Gözlem aralığı|Which change at the hostel gave rise to the problem discussed in the passage?|Araç, saat ve toplam arasından metinde gerçekten değiştirilen unsuru bul.^İlk iki cümlede yeni görevlinin farklı yaptığı işlemi belirle.
+The caretaker began to measure rainfall two hours earlier.|Okuma saati sekizden altıya çekilmiştir.
+The gauge was moved closer to the neighbouring station.|İstasyonun yeri değiştirilmemiştir.
+Rainfall was first recorded on a monthly basis rather than daily.|Günlük kayıt sürmüştür. Aylık toplam ayrıca karşılaştırılır.
+The hostel started assigning showers to the date on which they began.|Kayıt tarihi yağışın başladığı güne göre seçilmiyor.
+The caretaker replaced a manual gauge with an automatic one.|Cihaz değişikliğinden söz edilmiyor.
+
++Örneği uygulama|Suppose a shower fell at 7 a.m. on 12 May after the change. Under which dates would it be recorded?|Her istasyon için yağıştan sonraki ilk okumanın tarihini belirle.^Saat yedide hostelin o günkü ölçümü tamamlanmıştır. Diğer istasyonun ölçümü henüz yapılmamıştır.
+13 May at the hostel and 12 May at the neighbouring station|Hostelin sonraki ölçümü 13 Mayıs altıda, diğerininki 12 Mayıs sekizdedir.
+12 May at the hostel and 13 May at the neighbouring station|Erken ölçüm yapan istasyonun kaydı bir gün sonraya sarkar. Burada sıra ters.
+12 May at both sites, because the shower began on that date|Tarihi yağışın başlangıcı değil sonraki okuma belirler.
+13 May at both sites, because both gauges are read in the morning|İkinci ölçüm 12 Mayıs sabahı yediden sonra yapılıyor.
+11 May at the hostel and 12 May at the neighbouring station|Yağış, gerçekleşmesinden önceki güne bu kuralla yazılamaz.
+
++Ölçek ve toplam|How can the similar monthly totals be reconciled with the discrepancies between individual dates?|Bir gün ötelenen yağışın aynı ayın toplamına etkisini düşün.^Bitişik günler aynı ay içinde kaldığında bir günün eksiği diğer günün fazlasıyla dengelenebilir.
+A shower may shift to another date within the same month on paper.|Yağış ay sınırını aşmadan komşu güne aktarılabilir. Günler farklı, toplamlar yakın kalır.
+The volunteer replaced the daily figures with monthly averages.|Günlük değerler olduğu gibi tutuldu.
+The neighbouring station ceased measuring rainfall on stormy mornings.|Fırtınalı günlerde kesinti anlatılmıyor.
+The hostel recorded each shower on two successive dates.|İki kere sayma değil farklı tarihe yazma söz konusu.
+Each daily discrepancy was corrected before the monthly sums were calculated.|Gönüllü değerleri değiştirmedi. Farklar gözlendiği hâliyle korundu.
+
+Amaç ve bakış açısı|Why did the volunteer add observation times to the file?|Veriyi değiştirmek ile yorumlamaya yarayan bilgi eklemek arasındaki ayrımı bul.^Ölçüm aralığının bilinmesi aynı olaya ilişkin iki kaydın karşılaştırılmasını sağlar.
+To let users interpret the periods covered by the original readings|Özgün sayıların ait olduğu aralık kullanıcılarca anlaşılabilir.
+To make both stations appear to have read their gauges at eight|Saat farkını gizlemek yerine kayda geçirir.
+To identify which showers the caretaker had failed to measure|Atlanmış yağışları bulduğu söylenmez.
+To establish that the mountain had become wetter over forty years|Uzun dönem iklim eğilimi sınanmıyor.
+To replace the original logbooks with estimates of storm duration|Fırtına süreleri tahmin edilmedi. Ölçüm zamanı eklendi.
+
+@D-r2|A conservator was asked to remove a dark stripe from the lower edge of a stage curtain painted to resemble a city square. Early photographs appeared to show an evenly lit pavement with no stripe. Yet the conservator found that the dark paint lay beneath a transparent coating known to have been applied before the curtain’s first public performance. An account of the opening night supplied another clue. The front row, it said, had been dazzled by light reflected from a row of brass fittings at the foot of the stage. When the theatre reconstructed the original lighting, the fittings cast a bright band across the very area in question. With the lamps on, the stripe all but disappeared from view. The conservator recommended leaving it in place. A surface examined in a workshop, she observed, may look quite different under the conditions for which it was designed.
+
+İlk kanıt|Why did the early photographs initially favour removal of the stripe?|Fotoğrafların gösterdiği görünüş ile boyanın maddi varlığını ayır.^Fotoğraflarda çizginin seçilememesi, ilk bakışta onun sonradan eklenmiş olabileceğini düşündürür.
+They seemed to show the pavement without the dark band.|Fotoğraflarda döşeme eşit aydınlanmış, koyu çizgi görünmemiştir.
+They showed a painter adding the stripe after the opening night.|Boyanın uygulanma anını gösteren fotoğraflar yoktur.
+They documented damage caused by the brass fittings.|Pirinç parçaların perdeye zarar verdiği gösterilmez.
+They placed the stripe higher up on the curtain than it is today.|Çizginin konum değiştirdiği belirtilmez.
+They made the transparent coating appear completely black.|Saydam kaplama, fiziksel incelemede tarih ipucudur.
+
++Kanıt sıralaması|What does the position of the dark paint beneath the coating suggest?|Üstteki katmanın tarihi biliniyorsa alttaki boya için hangi sınır konabilir?^Kaplama ilk gösteriden önce uygulanmışsa onun altında kalan koyu boya da daha önceki bir aşamaya aittir.
+The paint was already present before the first public performance.|Katmanların sırası boyayı ilk gösteri öncesine tarihler.
+The stripe was added in response to the opening-night review.|Eleştiri yayımlandığında boya üst katmanın altındaydı.
+The coating was first applied during the recent restoration.|Kaplamanın ilk gösteriden önce uygulandığı biliniyor.
+The dark paint was a deposit left by the modern lamps.|Yeni lambalar eski kaplama altındaki boyayı oluşturamaz.
+The stripe had been removed and repainted after every performance.|Tek bir katman bulgusundan her gösteri için işlem çıkarılamaz.
+
++Bağlamda derece|The expression “all but disappeared” indicates that the stripe ----.|All but sonrasında fiil geldiğine dikkat et. Bir kümeden istisna mı, derece mi anlatılıyor?^All but + fiil, olayın neredeyse tamamlandığını anlatır.
+became almost impossible to see|Işık açıkken çizgi neredeyse görünmez olur.
+remained visible to everyone except the front row|All but burada izleyici gruplarını ayırmaz.
+was physically stripped from most of the curtain|Kaybolan boya değil görünürlüktür.
+was the only part of the image still visible|Neredeyse görünmez ifadesini tersine çevirir.
+grew more distinct as the lamps warmed up|Görünürlüğün yönü terstir. Isınma süreci de belirtilmez.
+
++Ana ilke|Which principle best captures the conservator’s recommendation?|Son cümleyi uygulama kararıyla birlikte değerlendir.^Atölye görüntüsüyle sahne görüntüsü arasındaki fark, kullanım koşullarının yorumdaki önemini gösterir.
+An apparent flaw should be assessed in the setting in which the object was intended to be seen.|Kusur gibi görünen çizgi özgün aydınlatmada farklı bir görsel işlev kazanabilir.
+An old photograph should always take precedence over material evidence.|Fotoğraflar farklı aydınlatma koşullarında yanıltıcı olabilir.
+All additions made to a painting before its first display must be removed.|Çizginin korunması önerilmiştir.
+Restoration should reproduce a workshop view regardless of the audience’s perspective.|Sahne ve izleyici koşullarını dışarıda bırakır.
+The artist’s exact intentions can always be recovered from contemporary reviews.|Metin kesin sanatçı niyeti veya evrensel kural ileri sürmez.
+
+@D-r3|An island cooperative used to order packing cases as soon as the stock fell below fifty. The rule worked well while a mainland supplier delivered within a week. Later the cooperative switched to a cheaper supplier who filled orders just as quickly on average. Twice in the first season, however, the islanders ran out of cases before the next consignment arrived. The secretary plotted the delivery records. The new supplier sometimes delivered an order the very next day but occasionally took nearly three weeks, whereas the old supplier’s deliveries had clustered around six days. An early arrival could do little to compensate for a late one once fruit had been left unpacked. The cooperative retained the new supplier and began placing orders while more cases remained in stock. Whether the arrangement would still save money, the secretary warned, depended in part on the cost of storing the extra cases.
+
+Ana ayrım|What did the secretary’s plot reveal that the average had concealed?|İki tedarikçinin hızını tek sayı dışında hangi özellik bakımından karşılaştırabilirsin?^Altı gün çevresinde toplanan sürelerle bir gün ile yaklaşık üç hafta arasında değişen süreleri karşılaştır.
+Delivery times varied more widely under the new supplier.|Benzer ortalamalara karşın yeni teslimat sürelerinin dağılımı daha geniştir.
+The new supplier consistently took longer than the old one.|Yeni tedarikçi bazen ertesi gün teslimat yapar.
+The islanders ordered a fixed quantity every six days.|Altı gün eski teslimat süresidir. Sipariş aralığı değildir.
+The mainland supplier charged different prices for every consignment.|Fiyatların sevkiyat bazında değişimi incelenmiyor.
+The cooperative used fewer cases after the change.|Tüketim miktarının düştüğü bildirilmez.
+
++Asimetrik sonuç|Why could an early delivery do little to offset a late one?|Sipariş süresi ortalamasıyla geciken paketlemenin fiilî sonucunu ayır.^Bir sevkiyatın erken gelişi, diğer bir sevkiyat beklenirken meyvenin ambalajsız kaldığı zamanı geri getirmez.
+It could not undo a period during which fruit had already gone unpacked.|Daha önce paketlenmemiş meyve için yaşanan bekleme geriye dönük giderilemez.
+It had to be returned if more than fifty cases were in stock.|Fazla kolilerin iadesine ilişkin bir kural bulunmuyor.
+The cooperative could accept deliveries on only one day of the week.|Belirli teslim günü şartı verilmez.
+It increased the time required to manufacture the next batch.|Erken teslimatın sonraki üretimi yavaşlattığına dair kanıt yok.
+The island had stopped growing fruit during the first season.|İlk sezonda meyvelerin paketlenmesi sürüyor.
+
+Kuralı uygulama|Which revision is most consistent with the cooperative’s response?|Fifty eşiğinin toplam sipariş miktarını mı tetikleme noktasını mı gösterdiğini belirle.^Stok daha yüksekken sipariş vermek, stok azalırken daha erken harekete geçmek demektir.
+Raise the reorder point from fifty cases to eighty.|Seksen eşiği stok azalırken elliden önce geçilir. Daha geniş bekleme payı bırakır.
+Wait until only ten cases remain before ordering.|Daha az stokta sipariş, gecikmeye karşı güvenceyi azaltır.
+Switch back immediately to the mainland supplier.|Yeni tedarikçiyle çalışmaya devam edilmiştir.
+Order only after all the previous cases have been used.|Stok boşaldıktan sonra sipariş vermek açıklanan yönün tersidir.
+Keep the fifty-case threshold and ignore occasional delays.|Aynı eşikle devam edilmemiştir.
+
+Ekonomik çıkarım|What remains unresolved at the end of the passage?|Düşük satın alma fiyatına hangi ek maliyetin karşılık geldiğini bul.^Son kararda tedarikçinin fiyatıyla yeni stok politikasının toplam maliyetini ayır.
+Whether the lower purchase price will outweigh the expense of holding more stock|Ek depolama giderinin ucuzluk avantajını silip silmeyeceği hesaplanmalıdır.
+Whether the cooperative has selected a cheaper supplier|Tedarikçi değişikliği ve daha düşük fiyat açıkça bildirilir.
+Whether the old supplier generally delivered within one week|Eski teslimat süresi bilinmektedir.
+Whether the new supplier has ever delivered the next day|Ertesi gün teslimat yaptığı metinde kayıtlıdır.
+Whether the islanders ran short of cases in the first season|İlk sezonda iki kez koli kalmadığı belirtilir.
+
