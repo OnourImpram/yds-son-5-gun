@@ -1,35 +1,62 @@
-# YDS 90 sürüm doğrulaması
+# YDS 90 · 6.0.0 doğrulama kaydı
 
-Bu kayıt, 5.0.0 sürümünde uygulama, öğrenme motoru ve özel hesap hizmeti için yapılan kontrolleri açıklar. E-posta teslimi ve gerçek hesap sahibinin ilk girişi ayrı doğrulama gerektirir.
+Bu kayıt eğitim içeriğinin, öğrenme motorunun, arayüz denetleyicisinin ve kişisel kayıt kurallarının sınanan davranışlarını açıklar. Testlerde sentetik kullanıcılar ve yanıtlar kullanıldı. Gerçek hesap sahibinin özel bilgileri genel depoya alınmadı.
 
-## Otomatik testler
+## Otomatik doğrulama
 
-**13 testin 13’ü geçti.** On bir test öğrenme motoru ve içerik bütünlüğünü, iki test tarayıcıdaki hesap API’sinin istek ve hata davranışını kapsadı. Test takımı depo kökünde `npm test` ile yeniden çalıştırılır. [Öğrenme motoru testleri](../yds90/tests/engine.test.mjs) · [Hesap API’si testleri](../backend/tests/account-api.test.mjs)
+**48 testin 48'i geçti; başarısız veya atlanan test yok.** Ana dala alınan sürümün [GitHub Actions çalışması](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49057415782) testleri, derlemeyi, yayın paketini ve commit edilmiş çevrimdışı manifesti birlikte doğruladı. Depo kökünde `npm run verify` komutu aynı denetimleri yeniden çalıştırır.
 
-- 317 sorunun kimlikleri, seçenekleri ve gerekçeleri kontrol edildi. İki tam formun 80’er sorusu, grup sıraları ve ortak pasajları korundu. Cloze maddelerinin işaretleri ve boşlukları eşleşti.
-- İlk, tekrar, yardımlı, boş ve hiç görülmemiş yanıtların kaydı sınandı. Özel başlangıç dökümünün yeni yanıtlara eklenmeden çalışma önceliğini etkilediği denetlendi.
-- Aralıklı tekrarın zaman sınırları, 90 günün görevleri, 176 kelimeye erişim, iki deneme günü, sınav öncesi ek tekrar aralığı ve ardışık karma pratik oturumları sınandı.
+| Test alanı | Sayı | Sınanan davranış |
+| --- | ---: | --- |
+| Motor ve içerik | 27 | Soru bütünlüğü, uyarlama, takvim, geçmiş, tekrar aralıkları, dört tam deneme ve 90 günlük plan |
+| Oturum kuralları | 7 | Sayaçlar, kaldığı yerden devam, seçilmiş yanıtın teslimi, boşlar ve yedek doğrulama |
+| Arayüz denetleyicisi | 7 | Ekran üretimi, çözümün görülmesi, çakışan kayıtlar, hesap değişimi ve atomik geri yükleme |
+| Hesap API'si ve çevrimdışı paket | 7 | Oturum sınırı, kaybolan kayıt onayı, önbellek izinleri ve paket bütünlüğü |
+| **Toplam** | **48** | |
 
-- Eski veya bozuk yanıt/tekrar satırlarının ekranı durdurmadan ayrılması, geçerli geçmişin korunması ve ham satırların kişisel yedekte çoğalmadan saklanması sınandı.
+[Motor testleri](../yds90/tests/engine.test.mjs), [öğrenme testleri](../yds90/tests/learning.test.mjs), [oturum testleri](../yds90/tests/study-session.test.mjs) ve [arayüz testleri](../yds90/tests/app.test.mjs) gerçek 717 soruluk bankayı kullanır. Arayüz testleri 68 ekran durumunu, on dersi, dört denemeyi ve 326 sentetik yanıtı kapsar. Bu testlerde DOM ve hesap aktarımı taklit edilir. Bunlar gerçek tarayıcıda yapılan kullanıcı akışı testlerinden ayrı değerlendirilir.
 
-## Canlı veritabanı
+### Öğrenme ve kayıt ayrımları
 
-Ayrılmış Supabase projesinde sentetik kullanıcılarla satır düzeyinde erişim ve RPC izinleri sınandı. Bir öğrenci başka bir öğrencinin kaydını okuyamadı. Yetkili yönetici üye kaydını inceleyebildi. Doğrulanmamış hesap ve geri alınan yetki kontrolleri geçti. Çakışan revizyon reddedildi. Profil ve ilerlemeyi birlikte değiştiren içe aktarmada ikinci revizyon çakıştığında iki kayıt da önceki durumunu korudu. Bu denetimde Supabase Security Advisor uyarı bildirmedi. [Veritabanı test senaryoları](../backend/tests/rls.sql)
+- İlk, tekrar, yardımlı, boş ve hiç açılmamış yanıtlar ayrılır. Önceki sınav dökümü çalışma önceliğini etkileyebilir; yeni çözülmüş sorulara veya doğru sayısına eklenmez.
+- Bir sorunun ipucunu alıp boş bırakmak veya sonradan çözümünü açmak, yeni denemede bağımsız ilk başarı oluşturmaz.
+- Haftalık özet, önceki haftalarda verilmiş ilk yanıtları da dikkate alır. Aynı soruya bu hafta dönmek onu yeni soru yapmaz.
+- Bir tekrarın vadesinden önce doğru çözülmesi sonraki tekrar tarihini ileri taşımaz. Boş yanıt tek başına belirli bir dil becerisindeki hata kanıtı olarak kullanılmaz.
+- İstanbul gece yarısı, artık gün ve 90 günlük programın iki sınırı test edilir. Önceden görev, not veya günlük kart çalışması bulunan planların tarihleri korunur.
+- Geçerli eski yanıtlar korunur. Bozuk geçmiş satırları, kişisel yedekte ham biçimde saklanarak çalışma istatistiğinden ayrılır.
 
-## Chromium ile gözlenen akışlar
+### 90 günlük örnek koşular
 
-| Senaryo | Gözlenen sonuç |
-| --- | --- |
-| Misafir pratiği | İki uyarlamalı soru üzerinde ipucu, yanlış yanıt geri bildirimi, süre ve oturuma devam akışı çalıştı. |
-| Öğrenci hesabı | Doğrulanmış öğrenciyle giriş yapıldı. Çalışma buluta kaydedildi ve sayfa yeniden yüklendiğinde geri geldi. Öğrenci yönetici ekranında üye kayıtlarını açamadı. |
-| Yönetici hesabı | Yetkili hesap üye listesini açtı ve seçilen öğrencinin özel çalışma kaydını görüntüledi. |
-| Dar ekran | 390 piksel genişliğindeki Chromium görünümünde mobil gezinme çalıştı. İncelenen ekranda yatay taşma görülmedi. Bu kontrol fiziksel telefon testi değildi. |
-| Kelime kartı | Hatırlama, yanıtı açma ve ses denetimi kullanıldı. Bu kontrol seslerin dilbilimsel doğruluğunu ölçmez. |
-| Tam deneme | Form B, 80 soru ve 180 dakikalık sayaçla açıldı. Pasajlar gösterildi ve deneme sırasında ipucu sunulmadı. Oturuma dönüldü ve boş yanıtların teslimdeki puanlaması kontrol edildi. Üç saatlik gerçek zamanlı bekleme yapılmadı. |
-| Sekmeler arası çıkış | Bir sekmede hesaptan çıkılınca diğer sekmedeki özel ekran temizlendi. |
+Aşağıdaki koşularda bütün yanıtlar doğru verildi. Yalnızca planın ürettiği çalışma setleri yürütüldü. Her planda 176 farklı kart atandı.
 
-## Açık doğrulamalar ve yorum sınırı
+| Günlük süre | Toplam rutin yanıt | Farklı rutin soru | Yeni soru içeren gün | Vadesinden erken tekrar |
+| --- | ---: | ---: | ---: | ---: |
+| 10 dakika | 134 | 74 | 74 | 0 |
+| 45 dakika | 860 | 377 | 86 | 0 |
+| 240 dakika | 2.078 | 377 | 86 | 0 |
 
-- Üretim için özel SMTP, Site URL ve izinli dönüş adresleri tamamlanmayı bekliyor. Yeni üyenin kayıt e-postasını alıp doğrulaması ve parola kurtarma e-postasını alıp yeni parola belirlemesi uçtan uca gösterilmedi. Mevcut doğrulanmış hesapla başarılı giriş, e-posta teslimini sınamaz. [Üretim kurulum adımları](yayinlama.md)
-- Özel başlangıç profilinin gerçek hesap sahibinin doğrulanmış hesabına ilk girişte bağlanması bekleniyor. Veritabanındaki rol bağlama kuralı sentetik hesaplarla sınandı.
-- Rutin kullanım için 137 soru ayrılmıştır. Diğer 20 soru taramaya, 160 soru iki tam denemeye aittir. Rutin setler birkaç hafta içinde önceden görülen maddeler içerebilir. Testler seçim kurallarını ve kayıt davranışını doğrular. Öğrenme etkisi, gerçek YDS başarısı ve puan tahmin geçerliği için sonuç sunmaz. [Program ve ölçüm kuralları](ogrenme-programi.md)
+Bu sayılar seçim kurallarına ilişkin teknik örneklerdir. Bir kişinin gerçekleştireceği çalışma miktarını, öğrenme kazanımını veya resmî sınav puanını tahmin etmez. Daha fazla serbest oturum açılması yeni soru havuzunu daha erken tüketebilir. [Programın kuralları](ogrenme-programi.md) · [İçerik incelemesi](content-review-v6.md)
+
+## Kişisel kayıt ve hesap sınırları
+
+Hesap API'si testleri, yanıtı kaybolmuş bir kaydı yalnızca aynı hesapta, aynı içerikle ve tam sonraki revizyonda bulunduğunda başarılı kabul eder. Başka bir güncelleme aynı kabulü alamaz. Arayüz testleri gecikmiş isteklerin yeni hesaba taşınmadığını, ardışık kayıtların revizyon sırasını koruduğunu ve hesabın özel verisinin misafir kaydına yazılmadığını denetler.
+
+Yedek geri yüklemede açık profil ve ilerleme, sunucu iki kaydı birlikte kabul etmeden değiştirilmez. Çakışma veya hata halinde önceki belge ekranda kalır. Daha önce başlatılmış dosya okuması, sonradan seçilen dosyayı veya başka hesabı değiştiremez. Diğer sekmede çıkış yapıldığında özel ekran içeriği temizlenir.
+
+Ayrılmış canlı Supabase projesinde [SQL izolasyon testleri](../backend/tests/rls.sql) sentetik kullanıcılarla yeniden çalıştırıldı ve işlemler geri alındı. Bir öğrenci başka öğrencinin kaydını okuyamadı; yetkili yönetici özel çalışma kaydını açabildi. Doğrulanmamış hesap, geri alınmış yönetici yetkisi, eski revizyon ve iki kaydın birlikte içe aktarılması kontrolleri geçti. Bu sürüm veritabanı şemasını değiştirmedi.
+
+## Yayın ve çevrimdışı paket
+
+Yayın denetimi **1.753 dağıtılabilir dosyayı** kontrol etti. Sunucu SQL dosyaları ve özel başlangıç kayıtları web paketine girmedi. Envanter kontrolü 717 soru, 377 rutin soru, 20 tarama sorusu, dört tam form, 176 kart ve on dersin aktarım örneğini doğruladı.
+
+Çevrimdışı paket, yalnız izin listesindeki genel eğitim dosyalarını kabul eder. Her dosyanın SHA-256 özeti ve bütün paketin sürümü denetlenir. Eksik veya farklı sürümlerden oluşan paket kabul edilmez. Yetkilendirme başlıklı istekler, hesap yanıtları, sorgu parametreli dönüş adresleri ve kişisel yedekler önbelleğe alınmaz. Uygulama yolu dışındaki önbellekler silinmez.
+
+Sesler, kart görselleri ve eski kitap çevrimdışı ders paketine dahil değildir. Hesapla çalışan kullanıcının internet kesintisindeki değişiklikleri için kalıcı çevrimdışı hesap veritabanı yoktur. Arayüz kaydedilmemiş değişikliği bildirir. Cihazda çalışma ise tarayıcı kaydını kullanır. [Yayınlama ve kurtarma adımları](yayinlama.md)
+
+## Açık üretim hesabı adımları
+
+Önceki 5. sürümde doğrulanmış test öğrencisi ve yöneticiyle tarayıcıdan giriş, buluta kayıt, yeniden yükleme ve yetki ayrımı gözlendi. Bu gözlem yeni kayıt e-postasının teslimini sınamaz.
+
+- Özel SMTP, üretim Site URL ve izinli Auth dönüş adresleri tamamlanmayı bekliyor. Yeni üyelik doğrulama ve parola kurtarma e-postasının alıcıya teslimi uçtan uca doğrulanmadı.
+- Hesap sahibinin özel başlangıç kaydının gerçek doğrulanmış hesabına ilk girişte bağlanması bekleniyor. Rol bağlama kuralı sentetik hesaplarla sınandı.
+- Soru güçlükleri aday yanıtlarıyla kalibre edilmedi; tam denemeler arasında psikometrik eşitleme yapılmadı. Başarı yüzdesi resmî YDS puanı veya 90 puana ulaşma olasılığı olarak sunulmaz.

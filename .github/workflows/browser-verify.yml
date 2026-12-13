@@ -1,0 +1,45 @@
+name: Verify live YDS 90 browser flows
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yds90-live-browser
+  cancel-in-progress: false
+
+jobs:
+  browser:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install pinned browser test dependency
+        run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.66.0
+      - name: Install Chromium and system dependencies
+        run: npx playwright install --with-deps chromium
+      - name: Verify the deployed guest study workflows
+        env:
+          BASE_URL: https://onourimpram.github.io/yds-son-5-gun/yds90/
+          BROWSER_PREVIEWS: '1'
+        run: node scripts/browser-smoke.mjs
+      - name: Preserve browser evidence
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: yds90-browser-results
+          path: browser-results/
+          retention-days: 30
+          if-no-files-found: ignore
