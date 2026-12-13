@@ -386,3 +386,63 @@ Why Irregular Shifts Became Less Common|Vardiyaların görülme sıklığında d
 A Guaranteed Return on Every Discounted Booking|Gelir sonucu henüz bilinmiyor.
 Why Musicians Rejected Last-Minute Reservations|İkinci uygulamayla sabah rezervasyonları artmıştır.
 
+@C-r4|A historian studying a former weaving district noticed that the earliest factory plans showed wide spaces between the looms. A later set showed the same rooms packed with machines. One tempting account was that factory owners had gradually sacrificed working space to raise output. Before accepting it, the historian compared the titles printed on the drawings. The earlier sheets were proposals submitted in support of an application for a building permit. The later ones were inventories prepared for an auction. An insurance inspection carried out a month after the factory opened listed almost as many looms as the auction inventory twenty years later. The historian did not dismiss the plans as worthless. They offered unusually clear evidence of what the owners had been willing to show the authorities. Treating them as a record of daily working conditions, however, would require evidence that the proposed arrangement had actually been adopted.
+
+Kanıtın niteliği|What assumption underlies the “tempting account” of the drawings?|İki belgeyi zaman içindeki değişim olarak okuyabilmek için ikisi de neyi göstermeli?^Tasarlanan ilk düzenin gerçekten kurulmuş olması, anlatının örtük varsayımıdır.
+The first plans show the arrangement used at opening.|İlk çizim fiilî düzeni göstermediyse zaman içinde sıkışma çıkarımı kurulamaz.
+The auction took place before the permit application.|Önerilen yorum açık artırmayı daha sonraki bir ana yerleştirir.
+The factory grew by adding rooms to the original building.|Metin aynı odalardaki tezgâh yoğunluğunu karşılaştırır.
+The owners intended to reduce output over time.|Önerilen açıklamada amaç üretimi artırmaktır.
+The inspector designed the plans for the owners.|Denetçi çizimleri hazırlayan kişi olarak tanıtılmaz.
+
++Karşı kanıt|Why is the insurance inspection particularly relevant?|Denetim tarihini ve kaydedilen tezgâh sayısını birlikte değerlendir.^Açılışa yakın bağımsız sayı, yıllara yayılan büyük artış yorumunu sınar.
+It suggests that the high number of looms may date back almost to the opening.|Açılıştan bir ay sonra sayı yirmi yıl sonraki düzeye yakındır.
+It confirms that all the looms stood exactly where the permit plans showed them.|Denetim tezgâh sayısını verir, kesin yerleri doğrulamaz.
+It records a steady annual rise in output.|Tek tarihli sayım yıllık üretim dizisi sunmaz.
+It shows that the auction inventory excluded most of the machines.|İki belgedeki sayılar birbirine yakındır.
+It establishes that a permit was never granted.|Ruhsat başvurusunun sonucu açıklanmaz.
+
+Belge işlevi|What can the historian most confidently learn from the earlier sheets?|Yazarın belgelerin değerini kabul ettiği cümleyi bul.^Bir belgenin hangi amaçla hazırlandığını gösterdiği şeyden ayırmadan değerlendir.
+What the owners presented to the authorities|Planlar, başvuruda yetkililere gösterilen düzeni doğrudan belgeler.
+How much room each worker had on a typical day|Gündelik çalışma alanı ayrıca doğrulanmalıdır.
+How many looms were sold at auction|Açık artırma sonraki belgenin konusudur. Satış sonucu bile verilmez.
+Which workers objected to the new layout|İşçi itirazlarına ilişkin bilgi bulunmaz.
+When the owners first increased their production targets|Üretim hedeflerinin tarihi bu çizimlerden çıkmaz.
+
++Çıkarım sınırı|Which discovery would most directly support the view that the proposed layout was initially used?|Uygulama kanıtını ikinci bir tasarımdan ayır.^Gerekli kayıt, açılışta gerçekten çalışan tezgâhların yerini doğrudan göstermeli.
+A dated photograph of the operating rooms on opening day matching the plans|Açılışta çalışan alanların görüntüsü düzenin uygulandığına doğrudan destek verir.
+A second copy of the proposal signed by the architect|Onaylı bir tasarım da uygulamayı göstermeyebilir.
+A later letter describing the owners’ wish to sell the looms|Satış isteği açılıştaki yerleşime kanıt olmaz.
+A price list for machines of the kind shown in both sets|Fiyatlar konum ya da kullanım belirtmez.
+A sketch of the exterior made shortly before the auction|Dış görünüş başlangıçtaki iç düzeni göstermez.
+
+@C-r5|Editors of a local dictionary asked readers to submit words they believed were disappearing. The word for a narrow path between two fields attracted dozens of nominations, most from older residents who remembered hearing it as children. Yet a trainee editor recorded the same word several times in one afternoon at a youth football match. The players used it for the gap between two defenders. Some had never encountered the agricultural sense. The editors faced a choice. If they counted speakers using the word in any sense, the nominations seemed mistaken. If they asked specifically about paths, the concern looked more plausible. Rather than put a single label beside the headword, they attached notes to the individual senses. They also kept the date and setting of each observation, since a term common on one football pitch need not be current throughout the district.
+
+Sözcük ve anlam|What difficulty did the football match reveal for the editors?|Bir sözcüğün biçimi ile kullanıldığı anlam arasındaki farkı izle.^Aynı biçimin başka bir anlamda kullanılması, eski anlamın ne kadar yaygın olduğunu tek başına göstermez.
+A word can survive as one of its meanings becomes less common.|Sözcük kullanılmaya devam ederken tarımsal anlamı daha az tanınıyor olabilir.
+The same agricultural practice may have several local names.|Farklı adlar değil, aynı adın farklı kullanımları tartışılır.
+The players had invented a new term unrelated in form to the old one.|Oyuncuların kullandığı sözcük aynıdır.
+Older readers were unable to recall the expression itself.|Yaşlı okurlar sözcüğü bildirmişlerdir.
+The editors could not agree on the spelling used by the players.|Yazım konusunda bir anlaşmazlık yoktur.
+
+Bağlamsal ayrıntı|At the match, what did the expression refer to?|Eski ve yeni bağlamda işaret edilen iki farklı yeri ayır.^Players used it for ifadesinden sonra verilen karşılığı seç.
+The space separating two defensive players|Savunmadaki iki oyuncunun arasını belirtir.
+The path leading from the fields to the ground|Maça giden patikadan söz edilmez.
+The strip between two neighbouring pitches|Boşluk sahaların değil oyuncuların arasındadır.
+A break between the two halves of play|Zaman aralığı değil mekânsal boşluk anlatılır.
+The line dividing a field into two equal parts|Sabit bir çizgiden çok oyuncular arasındaki açıklıktır.
+
+Gönderim|In the sentence beginning “If they asked specifically about paths”, what does “the concern” refer to?|Katılımcıların başlangıçta hangi nedenle sözcük gönderdiğini hatırla.^The concern ilk çağrının gerekçesini, patika bağlamıyla daraltarak geri çağırır.
+The possibility that the word was falling out of use in its agricultural sense|Patika anlamının kullanım dışı kalıyor olabileceğine ilişkin kaygı kastedilir.
+The risk of confusing two different football positions|Mevkileri birbirine karıştırma sorunu aktarılmaz.
+The possibility that the match had been held in the wrong district|Maçın nerede yapıldığına dair kuşku yoktur.
+The fear that the dictionary would omit all sports vocabulary|Spor sözcüklerinin dışlanacağına yönelik bir kaygı bildirilmiyor.
+The difficulty of recruiting older readers for the project|Birçok yaşlı okur zaten katkıda bulunuyor.
+
++Genelleme sınırı|What most clearly explains the decision to preserve details of when and where the word was heard?|Son cümledeki one ve throughout ifadelerinin kapsamına bak.^Yer ve zaman bilgisi, sınırlı bir gözlemin daha geniş bir topluluğa genellenmesini denetler.
+The editors wanted the limits of each observation to remain visible.|Bir sahada güncel olan ifade tüm bölgede aynı ölçüde kullanılmayabilir.
+They wanted to prove that footballers had coined the original word.|İlk türeten kişilerin kim olduğu araştırılmıyor.
+They planned to exclude all evidence based on childhood memories.|Çocukluk anılarını tümden dışlama kararı belirtilmez.
+They had established that every village used the term at different times.|Köyler arasında böyle bir karşılaştırma yapılmadı.
+They had decided to assign one usage label to the entire entry.|Tercih tam tersidir. Notlar ayrı anlamlara eklenir.
+
