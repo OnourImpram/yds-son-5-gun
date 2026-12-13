@@ -1,0 +1,111 @@
+-Başlangıç tarihini netleştirme|Rina: I signed up in April, but the studio had no space for me until June.~Paul: ----~Rina: So the twelve months run from my first class?~Paul: Exactly. The waiting period doesn’t come out of your membership.|Son sorunun, üyeliğin başlangıcı için hangi iki olay arasında ayrım yaptığını bul.^Üyeliğin başvuru tarihinden değil, derslere fiilen katılınca başladığını anlatan yanıt bekleniyor.
+Your membership only took effect when you started attending.|İlk derse katılımı başlangıç sayar. Bekleme süresinin üyelikten düşülmemesiyle uyumludur.
+You became a full member the day you registered.|Nisan ayındaki kaydı başlangıç alır. Beklenen iki ay üyeliğe dahil olurdu.
+Everyone’s membership expires at the end of the calendar year.|Haziranda başlayan on iki aylık süre aralıkta bitmez.
+The first twelve classes are included in your fee.|Üyelik süresi yerine ücrete dahil ders sayısını verir.
+You have to attend every week to keep your place.|Yeri koruma koşulu, on iki ayın başlangıcını açıklamaz.
+
++İtirazın gerekçesi|Maya: The evening bus seems to be carrying fewer people since the route changed.~Joel: But the conductor counted exactly as many tickets as last month.~Maya: ----~Joel: Ah, so we need to add the journeys made with passes in both months.|Son konuşmacının hesaba katmak istediği yolculukların önceki sayımda nasıl temsil edildiğini düşün.^Bilet sayısı değişmeden yolcu sayısının değişebilmesi için yolcuların bir bölümünün bu sayıma girmemesi gerekir.
+Pass holders don’t get a ticket, and far fewer of them use the new route.|Biletsiz yolcuların azalması, sabit bilet sayısı ile azalan yolcu sayısını bağdaştırır.
+The fare for a single ticket has risen, whereas a pass costs the same.|Ücret farkı, iki aylık yolcu sayımında neyin eksik olduğunu göstermez.
+The conductor included pass holders in both sets of figures.|Son replikte önerilen ekleme aynı yolculukları iki kez saydırır.
+Everyone travelling on a pass has to collect a ticket on boarding.|Kartla yapılan yolculuklar zaten bilet sayımına girmiş olurdu.
+The new route has more stops, but the journey takes just as long.|Durak sayısı, kartlı yolcuları neden ayrıca saymak gerektiğini açıklamaz.
+
+Geriye dönük soru|Tessa: ----~Hugo: Only if the conference programme lists you as a speaker. Being on the organising committee by itself won’t do.~Tessa: In that case I’ll attach the page with my talk to the travel claim.|Only if yapısının hangi uygunluk sorusuna cevap verdiğini belirle.^Son replikte konuşma programı yol giderinin karşılanması için kanıt olarak kullanılıyor.
+Can I claim back my train fare from the conference fund?|Yol giderini geri alma hakkını sorar. Konuşmacı olma koşulu ve eklenecek kanıt anlam kazanır.
+Do we need to reimburse everyone who helped organise the conference?|Kişisel uygunluk yerine tüm görevlilere ödeme yapan tarafın yükümlülüğünü sorar.
+Which page of the programme gives the time of my presentation?|Hugo bir sayfa numarası vermiyor. Konuşmacı olmanın koşulunu açıklıyor.
+Should I book a train before I know when my session starts?|Bilet alma zamanı ile gideri geri alma hakkı farklı kararlar.
+Was my talk left out of the printed programme by mistake?|Bir basım hatası sorusuna konuşmacı olma şartıyla cevap verilemez.
+
+İki kısıtı bağdaştırma|Nico: If we leave the gallery lights on all day, the dyes in these costumes will fade.~Alma: We can hardly ask visitors to inspect them in the dark.~Nico: ----~Alma: That would give people a clear view while keeping exposure down between visits.|Önerinin hem görünürlük hem de toplam ışık süresi açısından ne sağlaması gerektiğini belirle.^Beklenen çözüm, ışığı ziyaretçinin varlığına bağlayarak iki koşulu aynı anda karşılar.
+What if a sensor switched the lights on as people approached the case?|Ziyaretçi yaklaşınca ışığı açar. Ziyaretler arasında ışık süresinin azalmasını açıklar.
+Could we keep the lights at full strength until the gallery closes?|Salon boşken bile aydınlatmayı sürdürür. Aradaki maruziyeti azaltmaz.
+Why don’t we move the case next to a window that gets sun all day?|Gün boyu güneş alan yer, ziyaretçi yokken ışığı sınırlamaz.
+We could put a warning on the case about the risk of fading.|Uyarı yazısı kumaşın aldığı ışık miktarını değiştirmez.
+We could store the costumes in darkness and display an inventory instead.|İzleyiciye kostümleri doğrudan inceleme olanağı bırakmaz.
+
++Ölçütün düzeltilmesi|Iris: The report says the workshop has cut the time needed to repair a chair in half.~Owen: ----~Iris: You’re right. The figures refer to the wait before work begins, not the work itself.~Owen: Then customers may get their chairs back sooner even if the repairs take just as long.|Sonraki iki replikte ayrılan süreleri adlandır.^İtiraz, ölçülen sürenin başlangıç ve bitiş noktalarını sorgulamalı. Kaç sandalye onarıldığı bu ayrımı çözmez.
+Doesn’t the clock stop as soon as a craftsperson picks up the job?|Sayımın işe başlandığında bittiğini belirtir. Ölçülen bölüm bekleme süresidir.
+Do those figures include the cost of replacement parts as well as labour?|Süre yerine maliyet kalemlerini karşılaştırır.
+Has the workshop started taking on twice as many chairs as before?|İş hacmini sorar. Ölçümün hangi zaman aralığını kapsadığını sormaz.
+Isn’t the clock started only after someone has begun the repair?|Ölçümü onarım aşamasında başlatır. Iris tam tersine önceki süreyi açıklıyor.
+Why did the last repair take twice as long as the one before it?|Tek bir onarımın süresini sorar. Raporun ölçütünü sorgulamaz.
+
+-Söz edimi ve öneri|Lea: The public lecture is sold out, and my class was hoping to hear the speaker.~Ben: ----~Lea: That would work. Our classroom already has a projector, and the students could send questions through the chat.|Sonraki yanıtta hangi araçların işlev kazanacağına bak.^Projektörle toplu izleme ve sohbet üzerinden aynı anda soru sorma, canlı uzaktan katılımı gerektirir.
+Could your students join the live broadcast from school?|Canlı yayını sınıftan izlemek hem projektörü hem de anlık soru göndermeyi açıklar.
+Why don’t you ask for a printed copy of the talk afterwards?|Basılı metin, etkinlik sırasında sohbetle soru sormayı sağlamaz.
+Would your class prefer a recording with the discussion edited out?|Daha sonra dinlenen kayıt, canlı soru göndermeye imkân vermez.
+Could you take a smaller group to the lecture hall instead?|Salonda yer kalmaması sorununu çözmez. Sınıftaki araçları da açıklamaz.
+Shall I send the speaker a list of your students’ names?|İsim listesi öğrencilerin konuşmayı nasıl dinleyeceğini açıklamaz.
+
+Düzeltme ve yükümlülük|Ava: The loan agreement says the piano must be insured while it’s here.~Finn: I thought the owner had already arranged that.~Ava: ----~Finn: Then I’ll ask our insurer for cover from the moment it’s unloaded until it goes back on the van.|Son repliğin belirlediği iki zaman sınırını dikkate al.^Mevcut sigortanın taşıma sırasında geçerli olup mekândaki kullanım süresini dışarıda bıraktığı anlaşılmalı.
+Only for the journey. We’re responsible for it throughout its stay.|Taşıma ile mekânda kalış sorumluluğunu ayırır. Finn de aradaki döneme sigorta istiyor.
+Yes, the owner’s policy covers the entire loan period, including transport.|Mekândaki dönemin zaten sigortalı olduğunu söyler. Yeni koruma ihtiyacını açıklamaz.
+The only gap in the policy is the journey back to the owner.|Dönüş yolculuğu, Finn’in istediği sigortanın bittiği andan sonra başlar.
+We only need to insure the van, as the piano belongs to somebody else.|Sözleşmenin açıkça piyanoya yüklediği koşulu ortadan kaldırır.
+The owner has agreed to pay for tuning before the first concert.|Akort masrafı sigortanın hangi zaman aralığında geçerli olduğunu açıklamaz.
+
++Kanıtın kapsamı|Milo: This letter proves that the two poets met in Lisbon in May.~Ruth: ----~Milo: Fair enough. I’ll say that they intended to meet there and leave the outcome open.|Düzeltilen cümlede korunan ve çıkarılan bilgileri ayrı izle.^Bir buluşma niyetini gösteren fakat buluşmanın gerçekleştiğini doğrulamayan bir belge gerekir.
+It confirms their plans, but neither had set off when it was written.|Planı belgeleyebilir. İkisi de yola çıkmadan yazıldığı için gerçekleşmiş bir görüşmenin kaydı olamaz.
+It describes their conversation in Lisbon and even names the café.|Görüşmenin gerçekleştiğine doğrudan destek verir. Milo’nun geri adımını açıklamaz.
+Neither of them ever expressed a wish to meet the other.|Sonraki cümlede kalan ortak buluşma niyetini de reddeder.
+They both wrote afterwards that the meeting had been cancelled.|İptal edildiği biliniyorsa sonuç artık açık bir soru olmaz.
+It was written in June, a month after their meeting in Lisbon.|Yalnız mektubun tarihini düzeltir. Buluşmayı olmuş kabul eder.
+
+Sınıflandırma ölçütü|Nora: I can’t find the survey of mountain villages under geography.~Ari: ----~Nora: That explains it. I’ll look under education, since the authors worked for the schools ministry.|Hangi bilgi Nora’nın arama yerini değiştirmesine neden oluyor?^Yeni arama, araştırmanın konusunu değil çalışmayı üreten kurumun alanını izliyor.
+We group them by the department that produced them.|Çalışmayı hazırlayan bakanlık belirleyici olur. Konusu coğrafya olsa da eğitim altında aranır.
+The surveys are arranged according to the regions they describe.|Dağ köylerinin coğrafi konumu önemli olurdu. Bakanlık bilgisi işe yaramazdı.
+They’re listed by the surname of the principal investigator.|Kişi adıyla arama gerektirir. Eğitim başlığına yöneltmez.
+You’ll find all village surveys in the geography section of the new catalogue.|Nora’yı yine az önce baktığı konuya gönderir.
+We group the reports by publication year and then by language.|Eğitim kurumunda çalışma bilgisi bu iki ölçütten birini bile vermez.
+
+-Koşula bağlı kabul|Ryan: Would you be willing to take the early shift on Friday?~Eve: ----~Ryan: I can take over at eleven, which should give you an hour to get to the station.~Eve: In that case, count me in.|Eve’in son kararını mümkün kılan saat ve yeri bul.^Ryan’ın önerisi, erken vardiyaya başlamaktan çok zamanında ayrılmaya ilişkin bir engeli çözmeli.
+I could, provided I can leave in time for my train at noon.|Saat on birde görevi devretmek öğlen trenine yetişme koşulunu sağlar.
+I could, but my train won’t get in until midday.|Eve öğlene kadar gelmiyorsa on birde görevini devredemez.
+I can stay all day as long as somebody else opens up in the morning.|Erken vardiyada bulunmak istemediğini söyler. Ryan yalnız on birde devralmayı öneriyor.
+I’ll be out of town from Thursday night until Saturday morning.|Cuma sabahı çalışamayacağı için erken ayrılma çözüm olmaz.
+I’ve promised to meet a friend at the station at ten.|Ryan’ın on birde devralması saat on buluşması için geçtir.
+
++Dolaylı itiraz|Jon: I was going to describe the new map as the first ever to show both river channels.~Yasmin: Have you checked the surveyor’s notebooks?~Jon: ----~Yasmin: Then “first published map” would be safer. A sketch in a private notebook could easily predate it.|İlk harita ve ilk yayımlanan harita arasındaki kanıt farkını saptamaya çalış.^Yayınlar konusunda kapsamlı bir inceleme yapılmış olmalı. Özel defterlerin içeriği ise henüz bilinmemeli.
+No. I’ve gone through every map that appeared in print, but nothing unpublished.|Basılı malzemeyi taradığını, yayımlanmamış çizimleri dışarıda bıraktığını bildirir.
+Yes. The earliest notebook contains a map that was printed a year before ours.|Daha eski basılı bir örnek varsa önerilen daraltılmış iddia da geçersiz olur.
+I’ve checked the sketches, but I still have to go through most of the printed maps.|İncelenen ve incelenmeyen kaynakları tersine çevirir.
+Yes, and all the sketches were drawn after our map was published.|Daha eski olabilecek defter çizimleri hakkındaki uyarıyla bağdaşmaz.
+No, and the map I’m writing about has never been published either.|Söz konusu haritanın ilk basılı harita olmasını da olanaksız kılar.
+
+Açıklayıcı benzetme|Mira: How can both translators be right when one writes “you” and the other “we”?~Cal: ----~Mira: Like saying “You never know” when I mean that none of us can be sure?~Cal: Precisely. There’s no particular listener being singled out.|Örnek cümlede you sözcüğünün belirli bir kişiyi gösterip göstermediğini sınamayı dene.^Konuşmacının da dahil olduğu genel bir insan topluluğu iki çeviriyi bağdaştırır.
+Either pronoun can refer to people in general, as the original does.|Genel gönderim hem you hem we ile karşılanabilir. Mira’nın örneği bu kullanımı gösterir.
+One translator assumes that a single reader is being addressed by name.|Son replikte belirli bir dinleyicinin hedeflenmediği açıkça söyleniyor.
+The speaker is deliberately excluding herself from the group in question.|Mira’nın none of us örneğinde konuşmacı da gruba dahildir.
+The original switches between two characters halfway through the sentence.|Zamir ayrımını konuşmacı değişimine bağlar. Sonraki örnekte böyle bir değişiklik yok.
+One version is a direct order, while the other is an apology.|Genel bir belirsizlik anlatan örnek bir emir veya özür değildir.
+
++Alternatif açıklamayı sınama|Dana: Since we put the reading lists online, fewer students have asked for a copy at the desk.~Teo: So the demand for reading lists must have fallen.~Dana: ----~Teo: Good point. I’ll add the online requests before we compare the two terms.|Teo’nun ikinci karşılaştırmada hangi veri kaynağını ekleyeceğine bak.^Bir hizmet noktasındaki düşüş toplam talebin azalmasından ya da isteklerin başka bir kanala kaymasından kaynaklanabilir.
+Or the students may simply have changed the way they obtain them.|Aynı ihtiyacın internet üzerinden karşılanabileceğini belirtir. İki kanalı birlikte inceleme önerisini açıklar.
+The online copies are identical to the ones we print at the desk.|İçerik eşitliğini bildirir. İsteklerin hangi kanala kaydığını sorgulamaz.
+We stopped keeping any record of requests as soon as the website went live.|Çevrim içi kayıtların sonradan toplama eklenebilmesiyle çelişir.
+There were just as many requests at the desk this term as last term.|İlk replikteki düşüşü doğrudan reddeder.
+Quite the opposite. Students are no longer allowed to use the online lists.|İnternetin mevcut alternatif olmasıyla ve bu isteklerin eklenmesiyle uyuşmaz.
+
+Açıklama talebine yanıt|Lin: ----~Bea: By recording the same sentence twice, first with the usual stress and then with the stress on the final word.~Lin: And the listeners knew which word you were correcting?~Bea: Most did, even though we never changed a single word.|By ile başlayan cevabın işlevini ve iki kayıtta değişmeyen özelliği belirle.^Yöntem sorusu, sözcükler sabitken vurgunun dinleyiciye hangi sözcüğün düzeltildiğini iletip iletmediğini araştırmalı.
+How did you test the use of stress to signal a correction?|İki kaydın neden yalnız vurgu bakımından farklılaştığını ve dinleyicilerin neyi ayırt ettiğini açıklar.
+Why did you decide to replace the final word in the second recording?|Son sözcüğün değiştiğini varsayar. Bea aynı sözcükleri kullandığını söylüyor.
+How many listeners failed to recognise the speaker’s voice?|Kişi sayısı ve ses tanıma sorusuna kayıt yöntemiyle yanıt verilmez.
+Which sentence did the listeners find the most difficult to repeat?|Cevapta zor bir cümle seçilmiyor. Aynı cümlenin iki kaydı anlatılıyor.
+When did you discover the mistake in the printed transcript?|Soru yazılı metindeki hata zamanıyla ilgilidir. Cevap ses kaydı yöntemini tarif eder.
+
++Ödün ve sınır|Sam: I thought the theatre had promised to make every performance accessible.~Eda: ----~Sam: Then I’ll book for Thursday. My sister needs the captions, but she can manage without a sign language interpreter.|Sam’in hangi hizmeti zorunlu, hangisini isteğe bağlı gördüğünü ayır.^Perşembe seçimini açıklamak için o gün üst yazı bulunmalı. İki erişim desteğinin aynı seansta bulunması şart değil.
+Only Thursday has captions. The other shows have sign language instead.|Her gösteride destek bulunur. Sam’in kardeşinin ihtiyaç duyduğu üst yazı yalnız perşembe sunulur.
+All the performances have captions except Thursday’s, which has an interpreter.|Perşembe günü tam da ihtiyaç duyulan hizmeti dışarıda bırakır.
+Thursday is the only evening with neither captions nor an interpreter.|Perşembe seçimini açıklamaz ve her seansta destek vaadini de karşılamaz.
+There are interpreters at every performance, but we couldn’t arrange any captions.|Üst yazının hiçbir seansta bulunmadığını ileri sürer.
+Both services are available on Wednesday. Thursday’s performance has been cancelled.|Sam’in bilet almayı seçtiği gösterinin iptal edildiğini söyler.
+
+Sözleşme terimini yorumlama|Eli: The supplier promises to dispatch the spare part within two days. We should have it by Wednesday, then.~Uma: ----~Eli: In that case, I’d better ask the carrier how long the journey usually takes.|Son replikteki süre sorusunun neden hâlâ açık olduğunu düşün.^Dispatch eyleminin bitişi ile ürünün alıcıya ulaşması arasındaki yolculuk süresi ayrı tutulur.
+That’s when it has to leave their warehouse. The delivery date is another matter.|İki gün içinde yapılması gereken işlem sevkiyattır. Taşıma süresi ayrıca öğrenilmelidir.
+They’ve guaranteed that it will reach this address by Wednesday morning.|Teslim zamanını kesinleştirir. Taşıyıcıdan genel yolculuk süresi öğrenme gereğini açıklamaz.
+That means the carrier has exactly two days to deliver it once it leaves the warehouse.|İki günlük süreyi tedarikçinin sevkinden taşıyıcının teslimine kaydırır.
+The part has already been delivered to the workshop next door.|Teslim gerçekleşmişse yolda geçecek süreye göre plan yapma ihtiyacı kalmaz.
+The supplier said we would have to collect it ourselves in person.|Ürünü alıcı alacaksa taşıyıcının yolculuk süresi belirleyici olmaz.
