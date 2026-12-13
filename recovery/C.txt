@@ -446,3 +446,66 @@ They planned to exclude all evidence based on childhood memories.|Çocukluk anı
 They had established that every village used the term at different times.|Köyler arasında böyle bir karşılaştırma yapılmadı.
 They had decided to assign one usage label to the entire entry.|Tercih tam tersidir. Notlar ayrı anlamlara eklenir.
 
+Önvarsayım ve düzeltme|Lena: The catalogue says the letters were returned. Are they back with the family?~Jon: ----~Lena: So it was the envelopes that came back, with the letters still inside them?~Jon: Exactly. None of them reached the person they were addressed to.|Son iki replikte return eyleminin hangi aşamada gerçekleştiğini bul.^Gönderinin teslim edilemeden yazana geri dönmesi, arşivden aileye iade edilmesiyle aynı şey değildir.
+Here “returned” is a postal term. They were sent back to the writer as undeliverable.|Postadaki iade, zarfların içindeki mektuplarla dönmesini ve alıcıya ulaşmamasını açıklar.
+Yes, the family collected them from us last week.|Aileye teslim, sonraki posta açıklamasını hazırlamaz.
+Only the envelopes survived. The letters were destroyed.|Lena içlerindeki mektupların da döndüğünü söylüyor.
+The recipient sent handwritten replies in the original envelopes.|Alıcının cevap verdiğini söyler. Son replikte hiç teslim edilmedikleri açık.
+We had to return the catalogue because the dates were wrong.|İade edilen nesneyi katalog yapar.
+
+Sorunun kapsamı|Ari: ----~Mira: For the recordings, yes. For the photographs, only if we get separate permission.~Ari: Then let’s stream the interviews first and add the pictures later.|Yanıttaki iki materyali ve yes ile verilen onayın kapsamını belirle.^Soru hem ses hem fotoğrafı içermeli ve yayına izin konusunu açmalı.
+May we publish both parts online under our agreement?|Mevcut iznin iki türü kapsayıp kapsamadığını sorar. Yanıt ve yayın sırası buna uyar.
+Which photographs should we select for the opening page?|Fotoğraf seçimi sorusuna kayıtlar için evet yanıtı uymaz.
+Have the interviews already been streamed in full?|Yapılmış yayın sorusu, henüz yayına geçme kararına uymaz.
+How much did it cost to restore the recordings?|Maliyet sorusu izin koşuluyla yanıtlanamaz.
+Do the photographs need a separate display case?|Fiziksel sergileme çevrim içi izin ayrımını açıklamaz.
+
++Öneriye itiraz|Ken: The new scale gives the same reading every time I weigh this parcel.~Eva: ----~Ken: Good point. I’ll try it with a certified weight before I trust the figure.|Sonraki işlemin hangi kuşkuyu gidereceğini belirle.^Tekrarlanabilir ölçüm ile doğru değer arasındaki ayrım, bilinen bir ağırlığın neden gerektiğini açıklar.
+But how do you know it isn’t consistently a little off?|Sabit bir sapma her tartımda aynı sonucu verebilir. Bilinen ağırlıkla sınanır.
+Why do you keep getting different readings for the same parcel?|İlk replikte sonuçlar aynıdır.
+Have you decided which courier to use for the parcel?|Taşıyıcı seçimi doğrulama ağırlığını açıklamaz.
+Then there’s no reason to check it against anything else.|Ken başka bir ölçütle denemeyi kabul ediyor.
+Would it be cheaper to divide the parcel in two?|Ücret hesabı ile ölçüm doğruluğunu karıştırır.
+
+Anlamı daraltma|Zoe: You wrote that the public supported the proposal.~Ilan: That’s what the figures show, isn’t it?~Zoe: ----~Ilan: I see. I’ll change “the public” to “those who attended the meeting”.|Son cümlede değiştirilen öznenin neden daraldığını düşün.^Gerekli itiraz, sayının doğruluğuna değil, sayının temsil ettiği topluluğa yönelmelidir.
+Everyone who voted was in the room, and the meeting was open only to members.|Oy kullananların seçili bir grupta olması halk genellemesini sorunlu kılar.
+The votes were counted twice and both totals agreed.|Sayımın güvenilirliği nüfus kapsamını açıklamaz.
+The meeting was postponed before any vote could take place.|Hiç oylama yapılmadıysa yeni özne de destek bulmaz.
+The figures actually show a majority against the proposal.|Yalnız özneyi değiştirmek destek yönündeki hatayı gidermez.
+The word “proposal” occurs three times in the first paragraph.|Sözcük tekrarı özne daraltmayı gerektirmez.
+
+Zaman ayrımı|Noah: Can you date this photograph from the station clock?~Ada: ----~Noah: Then the timetable might help. It lists the years when that train ran through here at noon.|Noah’nın sonraki önerisi hangi zaman bilgisinin bulunduğunu varsayıyor?^Saatin verebildiği gün içi an ile fotoğrafın hangi yıl çekildiğini birbirinden ayır.
+I can see twelve o’clock but no indication of the year.|Öğle vakti okunabiliyor. Yılı daraltmak için sefer çizelgesi anlamlı hâle geliyor.
+The clock is too blurred to tell whether it says six or eight.|Öğle saatine dayanan aramayı desteklemez.
+The year is engraved below it, so we already have an exact date.|Yıl biliniyorsa çizelgeden yıl arama gerekçesi kalmaz.
+The station had been demolished before the photograph was taken.|Görüntüdeki istasyon saatiyle uyuşmaz.
+That train never stopped here at any time of day.|Durup durmaması, görüntüde okunabilen saati açıklamaz.
+
++Nicelik ve olumsuzluk|Not all the objections raised at the first meeting were addressed in the revised plan.|Not all ifadesini karşılayan en zayıf zorunlu yargıyı bul.^En az bir itirazın ele alınmadığını söylemek yeterlidir. Kaç tanesinin ele alındığı belirlenmez.
+At least one objection from the initial meeting was left unaddressed in the new plan.|Tümünün ele alınmış olması reddedilir. Kesin sayı eklenmez.
+None of the original objections was considered in the revised plan.|Hepsinin dışarıda kaldığı sonucuna varır.
+Most of the objections in the new plan were first raised at the meeting.|Çoğunluk ekler ve hangi kümenin sayıldığını değiştirir.
+Only one of the early objections remained unresolved after revision.|En az biri ifadesini tam olarak bir itiraza indirger. Çözüm ile ele almayı da karıştırır.
+All objections were discussed, although few led to changes in the plan.|Hepsinin ele alındığını ileri sürer ve değişiklik sayısı ekler.
+
++Karşıolgusal çıkarım|But for the unexpected loan of equipment, the survey would have ended a week earlier.|But for ile dışarıda bırakılan gerçek olayın sonuca etkisini düşün.^Daha erken bitecek olan araştırma, ekipmanın ödünç verilmesi sayesinde bir hafta daha sürmüştür.
+An unanticipated offer of equipment on loan allowed the survey to continue for an extra week.|Beklenmeyen ödünç desteği ile bir haftalık ek süreyi korur.
+The survey finished a week early because the borrowed equipment failed.|Ekipman arızası ekler ve zaman yönünü tersine çevirir.
+The team had expected to borrow the equipment a week before the survey ended.|Beklenmedik desteği beklenen bir teslim tarihine dönüştürür.
+Without the loan, the survey could have continued for another week.|Ek sürenin koşulunu ters kurar.
+The equipment was lent to the team a week after the survey was over.|Ekipmanın araştırma sürerken sağladığı katkıyı yok eder.
+
+Karşılaştırma temeli|The later account is no less detailed than the earlier one, though it devotes far fewer pages to the voyage itself.|No less ile far fewer ifadelerinin nitelediği iki ayrı özelliği bul.^Ayrıntı düzeyi metnin bütünü, sayfa azalması yolculuk bölümü içindir.
+The second account is at least as detailed as the first, despite devoting considerably fewer pages to the voyage itself.|Ayrıntı için alt sınır, yolculuk için belirgin sayfa azalması korunur.
+The two accounts devote exactly the same number of pages to the voyage.|Sayfa farkını ortadan kaldırır.
+The later account must be less detailed overall because it is considerably shorter, especially in its treatment of the voyage itself.|Bölümü bütüne yayar ve ayrıntı yönünü ters çevirir.
+In the earlier account, fewer pages were available for the voyage, so the author described that part of the story in less detail.|İlk metnin kısa olduğu ileri sürülmez.
+The second account devotes more pages to the voyage without adding any detail.|Sayfa sayısındaki farkın yönü tersidir.
+
+Kiplik ve fail|The council is said to be considering a ban on overnight parking near the dunes.|Kaynak aktarımı ile kararın hangi aşamada olduğunu ayrı işaretle.^Is said to be considering, bildirilenin bir değerlendirme süreci olduğunu ifade eder.
+According to reports, the council is weighing up whether to prohibit overnight parking near the dunes.|Haber aktarımı, henüz tartışılan yasak ve yer sınırlaması korunur.
+The council has announced that overnight parking is now banned near the dunes.|Aktarım kesin bir resmî açıklamaya, değerlendirme yürürlükteki yasağa döner.
+The council is reportedly reconsidering its decision to allow parking at all hours throughout the town.|Önceden verilmiş izin ekler ve kapsamı bütün kente genişletir.
+Reports suggest that the council has abandoned its plan to ban overnight parking near the dunes.|Değerlendirme sürecini vazgeçme kararıyla değiştirir.
+The council has asked motorists to consider avoiding the dunes at night.|Düşünmesi beklenen tarafı sürücüler yapar ve park yasağını öğüde çevirir.
+
