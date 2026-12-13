@@ -48,7 +48,7 @@ Doğrulanmış üyeyle giriş, buluta kayıt ve yönetici erişimi önceki sür�
 
 ## Doğrulama
 
-66 otomatik test geçti. 14 gerçek Chromium senaryosu için yayın öncesi ve canlı denetim akışları tanımlıdır. Güncel sonuçlar ve sınırlar [doğrulama kaydında](docs/dogrulama.md) açıklanır. Pull request önce derlenmiş paketle sınanır; ana dala geçince aynı akışlar canlı yayında çalışır. Hesap e-postalarının üretim kurulumu bu kontrollerden ayrı olarak tamamlanmayı bekler.
+**66/66 otomatik test, yayın öncesinde 14/14 ve canlı sitede 14/14 gerçek Chromium senaryosu geçti.** İki tarayıcı koşusunda da hata sayısı 0. Masaüstü, 390 piksel mobil görünüm, hatırlama ve geri bildirim, gerçek yedek indirme/geri yükleme, çevrimdışı devam ve deneme süresinin dolması sınandı. Süre kontrolleri ilerletilmiş test saati kullanır. Sonuçlar, commit ve paket kimliği [doğrulama kaydında](docs/dogrulama.md) açıklanır. Hesap e-postalarının üretim kurulumu bu kontrollerden ayrı olarak tamamlanmayı bekler.
 
 ## Beş günlük çalışma kitabı
 

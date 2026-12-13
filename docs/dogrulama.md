@@ -31,7 +31,16 @@
 
 [Yayın öncesi iş akışı](../.github/workflows/verify.yml) pull request’in derlenmiş paketini geçici yerel sunucuda gerçek Chromium ile sınar. [Canlı iş akışı](../.github/workflows/browser-verify.yml) ana dala alınan paketin GitHub Pages’te görünmesini bekler ve aynı senaryoları yayın URL’sinde çalıştırır.
 
-Bu kayıt hazırlanırken 14 senaryonun yayın öncesi ve canlı sonuçları henüz alınmamıştı. İş akışı sonuçları bu bölümde ayrıca kaydedilecektir. Önceki sürümün dokuz başarılı canlı senaryosu [6.0.0 arşivinde](dogrulama-v6.md) tutulur; yeni sürümün sonucu olarak sunulmaz.
+**Yayın öncesinde 14/14, canlı sitede 14/14 senaryo geçti; iki koşuda da tarayıcı hata sayısı 0.** Masaüstü ve 390 piksel mobil görüntüler gözden geçirildi. Mobil akışlarda yatay taşma 0 piksel; hatırlama denetiminin dokunma alanı 44 piksel olarak ölçüldü.
+
+| Kayıt | Sonuç | Bağlantı |
+| --- | --- | --- |
+| Ana dal otomatik doğrulaması | 66/66; 0 başarısız, 0 atlanan test | [49102147522](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49102147522) |
+| Birleştirme öncesi Chromium | 14/14; 0 tarayıcı hatası | [49101785804](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49101785804) |
+| GitHub Pages yayını | Başarılı | [49102146544](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49102146544) |
+| Canlı sitede Chromium | 14/14; 0 tarayıcı hatası | [49102147573](https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49102147573) |
+
+Yayın öncesi denetlenen commit `b9317a7fa41283f6111bb729c5ed28fc684cbbf6`, ana dala alınan commit `633f05dc847fff1b40db8bc9c4b4646fddac0f02`. Her iki ortamda doğrulanan genel paket kimliği `6fd7b8596be3e6360ec0d5f4`. Senaryo sonuçları ve kapsam sınırları [makine tarafından okunabilir kayıtta](browser-verification-v7.json) saklanır. Önceki sürümün doğrulamaları [6.0.0 arşivinde](dogrulama-v6.md) tutulur.
 
 | Akış | Sınanan davranış |
 | --- | --- |

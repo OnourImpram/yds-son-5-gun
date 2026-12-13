@@ -1,0 +1,434 @@
+{
+  "version": "7.0.0",
+  "recordedDate": "2026-12-13",
+  "timeZone": "Europe/Istanbul",
+  "publicRevision": "6fd7b8596be3e6360ec0d5f4",
+  "automated": {
+    "total": 66,
+    "passed": 66,
+    "failed": 0,
+    "skipped": 0,
+    "command": "npm run verify"
+  },
+  "preview": {
+    "run": 49101785804,
+    "job": 151041339112,
+    "commit": "b9317a7fa41283f6111bb729c5ed28fc684cbbf6",
+    "revision": "6fd7b8596be3e6360ec0d5f4",
+    "steps": [
+      {
+        "name": "fresh-desktop",
+        "ok": true,
+        "detail": {
+          "revision": "6fd7b8596be3e6360ec0d5f4",
+          "questions": 717,
+          "forms": 4,
+          "cards": 176,
+          "width": 1440
+        },
+        "ms": 576
+      },
+      {
+        "name": "diagnostic-pause-and-reload",
+        "ok": true,
+        "detail": {
+          "minutes": 10,
+          "questions": 4,
+          "pausedReload": true,
+          "checked": 1,
+          "previouslyUnchecked": 1,
+          "skips": 2
+        },
+        "ms": 503
+      },
+      {
+        "name": "download-and-restore-guest-backup",
+        "ok": true,
+        "detail": {
+          "download": true,
+          "rejectedInvalidVersion": true,
+          "confirmRequired": true,
+          "persistedAfterReload": true,
+          "retainedAttempts": 2
+        },
+        "ms": 464
+      },
+      {
+        "name": "mock-D-timing-and-blank-disclosure",
+        "ok": true,
+        "detail": {
+          "form": "D",
+          "questions": 80,
+          "deadlineMinutes": 180,
+          "clockAdvanced": true,
+          "deadlineSurvivedReload": true,
+          "hints": 0,
+          "denominator": 80,
+          "blanks": 80,
+          "skillMisses": 0,
+          "seenAfterOpeningOneUnvisitedSolution": 2
+        },
+        "ms": 2188
+      },
+      {
+        "name": "lessons-cards-and-progress",
+        "ok": true,
+        "detail": {
+          "lessonCount": 10,
+          "transfer": true,
+          "reflection": true,
+          "gradedCards": 1,
+          "skills": 10
+        },
+        "ms": 484
+      },
+      {
+        "name": "retrieval-effort-and-start-plan",
+        "ok": true,
+        "detail": {
+          "startPlanPersisted": true,
+          "failedRecallCannotEarnIndependentCredit": true,
+          "pendingRevealSurvivedReload": true,
+          "retrievalMethods": [
+            "miss",
+            "spoken",
+            "typed"
+          ]
+        },
+        "ms": 1091
+      },
+      {
+        "name": "lesson-retrieval-and-delayed-return",
+        "ok": true,
+        "detail": {
+          "selfRatedChecks": 3,
+          "distinctPrompts": 2,
+          "retryDelayMinutes": 10,
+          "spacedReturnHours": 24,
+          "clockAdvanced": true,
+          "pendingRevealSurvivedReload": true,
+          "separateFromScoredAnswers": true
+        },
+        "ms": 809
+      },
+      {
+        "name": "confidence-feedback-and-repair-note",
+        "ok": true,
+        "detail": {
+          "independentFirstAnswers": 3,
+          "confidenceGroups": 3,
+          "highConfidenceErrors": 1,
+          "lowConfidenceCorrect": 1,
+          "privateRepairNotePersisted": true,
+          "repeatedCorrectionExcluded": true,
+          "lowConfidenceCorrectFeedbackAccessible": true
+        },
+        "ms": 1266
+      },
+      {
+        "name": "psychology-backup-and-offline-state",
+        "ok": true,
+        "detail": {
+          "actualDownloadedBackup": true,
+          "confirmedImport": true,
+          "offlineReloadPreservedLearning": true,
+          "privateReflectionPreserved": true
+        },
+        "ms": 392
+      },
+      {
+        "name": "mobile-390-onboarding-and-touch",
+        "ok": true,
+        "detail": {
+          "width": 390,
+          "overflowPx": 0,
+          "answerTargetHeight": 100,
+          "screens": [
+            "onboarding",
+            "question",
+            "feedback",
+            "result",
+            "plan",
+            "dashboard"
+          ]
+        },
+        "ms": 808
+      },
+      {
+        "name": "mobile-learning-psychology",
+        "ok": true,
+        "detail": {
+          "width": 390,
+          "overflowPx": 0,
+          "recallTouchTargetHeight": 44,
+          "screens": [
+            "lesson-recall",
+            "model-answer",
+            "scheduled-return",
+            "confidence",
+            "word-feedback"
+          ]
+        },
+        "ms": 665
+      },
+      {
+        "name": "verified-public-bundle",
+        "ok": true,
+        "detail": {
+          "ready": true,
+          "revision": "6fd7b8596be3e6360ec0d5f4",
+          "publicAssets": 22
+        },
+        "ms": 55
+      },
+      {
+        "name": "offline-directory-and-index-reloads",
+        "ok": true,
+        "detail": {
+          "paths": [
+            "directory",
+            "index.html"
+          ],
+          "fromServiceWorker": true,
+          "preservedAttempts": 82,
+          "online": false
+        },
+        "ms": 486
+      },
+      {
+        "name": "isolated-180-minute-auto-submit",
+        "ok": true,
+        "detail": {
+          "simulatedClock": true,
+          "openAtMinute179": true,
+          "automaticSubmission": true,
+          "selected": 1,
+          "blanks": 79
+        },
+        "ms": 507
+      }
+    ],
+    "result": {
+      "ok": true,
+      "steps": 14,
+      "errors": 0,
+      "revision": "6fd7b8596be3e6360ec0d5f4"
+    },
+    "runUrl": "https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49101785804",
+    "baseUrl": "http://127.0.0.1:8080/yds90/"
+  },
+  "live": {
+    "run": 49102147573,
+    "job": 151042510675,
+    "commit": "633f05dc847fff1b40db8bc9c4b4646fddac0f02",
+    "revision": "6fd7b8596be3e6360ec0d5f4",
+    "steps": [
+      {
+        "name": "fresh-desktop",
+        "ok": true,
+        "detail": {
+          "revision": "6fd7b8596be3e6360ec0d5f4",
+          "questions": 717,
+          "forms": 4,
+          "cards": 176,
+          "width": 1440
+        },
+        "ms": 999
+      },
+      {
+        "name": "diagnostic-pause-and-reload",
+        "ok": true,
+        "detail": {
+          "minutes": 10,
+          "questions": 4,
+          "pausedReload": true,
+          "checked": 1,
+          "previouslyUnchecked": 1,
+          "skips": 2
+        },
+        "ms": 569
+      },
+      {
+        "name": "download-and-restore-guest-backup",
+        "ok": true,
+        "detail": {
+          "download": true,
+          "rejectedInvalidVersion": true,
+          "confirmRequired": true,
+          "persistedAfterReload": true,
+          "retainedAttempts": 2
+        },
+        "ms": 497
+      },
+      {
+        "name": "mock-D-timing-and-blank-disclosure",
+        "ok": true,
+        "detail": {
+          "form": "D",
+          "questions": 80,
+          "deadlineMinutes": 180,
+          "clockAdvanced": true,
+          "deadlineSurvivedReload": true,
+          "hints": 0,
+          "denominator": 80,
+          "blanks": 80,
+          "skillMisses": 0,
+          "seenAfterOpeningOneUnvisitedSolution": 2
+        },
+        "ms": 2072
+      },
+      {
+        "name": "lessons-cards-and-progress",
+        "ok": true,
+        "detail": {
+          "lessonCount": 10,
+          "transfer": true,
+          "reflection": true,
+          "gradedCards": 1,
+          "skills": 10
+        },
+        "ms": 483
+      },
+      {
+        "name": "retrieval-effort-and-start-plan",
+        "ok": true,
+        "detail": {
+          "startPlanPersisted": true,
+          "failedRecallCannotEarnIndependentCredit": true,
+          "pendingRevealSurvivedReload": true,
+          "retrievalMethods": [
+            "miss",
+            "spoken",
+            "typed"
+          ]
+        },
+        "ms": 1144
+      },
+      {
+        "name": "lesson-retrieval-and-delayed-return",
+        "ok": true,
+        "detail": {
+          "selfRatedChecks": 3,
+          "distinctPrompts": 2,
+          "retryDelayMinutes": 10,
+          "spacedReturnHours": 24,
+          "clockAdvanced": true,
+          "pendingRevealSurvivedReload": true,
+          "separateFromScoredAnswers": true
+        },
+        "ms": 811
+      },
+      {
+        "name": "confidence-feedback-and-repair-note",
+        "ok": true,
+        "detail": {
+          "independentFirstAnswers": 3,
+          "confidenceGroups": 3,
+          "highConfidenceErrors": 1,
+          "lowConfidenceCorrect": 1,
+          "privateRepairNotePersisted": true,
+          "repeatedCorrectionExcluded": true,
+          "lowConfidenceCorrectFeedbackAccessible": true
+        },
+        "ms": 1266
+      },
+      {
+        "name": "psychology-backup-and-offline-state",
+        "ok": true,
+        "detail": {
+          "actualDownloadedBackup": true,
+          "confirmedImport": true,
+          "offlineReloadPreservedLearning": true,
+          "privateReflectionPreserved": true
+        },
+        "ms": 423
+      },
+      {
+        "name": "mobile-390-onboarding-and-touch",
+        "ok": true,
+        "detail": {
+          "width": 390,
+          "overflowPx": 0,
+          "answerTargetHeight": 54,
+          "screens": [
+            "onboarding",
+            "question",
+            "feedback",
+            "result",
+            "plan",
+            "dashboard"
+          ]
+        },
+        "ms": 795
+      },
+      {
+        "name": "mobile-learning-psychology",
+        "ok": true,
+        "detail": {
+          "width": 390,
+          "overflowPx": 0,
+          "recallTouchTargetHeight": 44,
+          "screens": [
+            "lesson-recall",
+            "model-answer",
+            "scheduled-return",
+            "confidence",
+            "word-feedback"
+          ]
+        },
+        "ms": 657
+      },
+      {
+        "name": "verified-public-bundle",
+        "ok": true,
+        "detail": {
+          "ready": true,
+          "revision": "6fd7b8596be3e6360ec0d5f4",
+          "publicAssets": 22
+        },
+        "ms": 61
+      },
+      {
+        "name": "offline-directory-and-index-reloads",
+        "ok": true,
+        "detail": {
+          "paths": [
+            "directory",
+            "index.html"
+          ],
+          "fromServiceWorker": true,
+          "preservedAttempts": 82,
+          "online": false
+        },
+        "ms": 421
+      },
+      {
+        "name": "isolated-180-minute-auto-submit",
+        "ok": true,
+        "detail": {
+          "simulatedClock": true,
+          "openAtMinute179": true,
+          "automaticSubmission": true,
+          "selected": 1,
+          "blanks": 79
+        },
+        "ms": 505
+      }
+    ],
+    "result": {
+      "ok": true,
+      "steps": 14,
+      "errors": 0,
+      "revision": "6fd7b8596be3e6360ec0d5f4"
+    },
+    "runUrl": "https://github.com/OnourImpram/yds-son-5-gun/actions/runs/49102147573",
+    "baseUrl": "https://onourimpram.github.io/yds-son-5-gun/yds90/"
+  },
+  "boundaries": [
+    "Synthetic guest records only; no personal learner data or live account login.",
+    "Chromium desktop and emulated 390px touchscreen viewport; no physical Android device test.",
+    "Delays and 180-minute expiry use a simulated clock; no three-hour real-time wait.",
+    "Automated checks verify implementation behavior, not learning effects or YDS score improvement.",
+    "Production SMTP, Auth redirects and owner verified login remain separate setup steps."
+  ]
+}
