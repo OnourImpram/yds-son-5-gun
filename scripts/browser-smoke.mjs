@@ -51,7 +51,7 @@ async function picture(name,preview=false){
   if(parts>30)return;
   for(let i=0;i<parts;i++)console.log(`YDS90_SCREENSHOT ${name} ${i+1}/${parts} ${data.slice(i*size,(i+1)*size)}`);
 }
-async function openPage(isMobile=false){
+async function openPage(isMobile=false,clock=false){
   const context=await browser.newContext({
     viewport:isMobile?{width:390,height:844}:{width:1440,height:960},
     isMobile,hasTouch:isMobile,deviceScaleFactor:1,locale:'tr-TR',timezoneId:'Europe/Istanbul',
@@ -59,6 +59,7 @@ async function openPage(isMobile=false){
   });
   const page=await context.newPage();
   current=page;
+  if(clock)await page.clock.install();
   page.setDefaultTimeout(12000);page.setDefaultNavigationTimeout(30000);
   page.on('pageerror',err=>report.errors.push({step:stepName,kind:'pageerror',name:err.name||'Error'}));
   page.on('dialog',async dialog=>{
@@ -243,6 +244,32 @@ async function desktopFlow(){
     return {lessonCount:10,transfer:true,reflection:true,gradedCards:1,skills:10};
   });
 }
+async function expiryFlow(){
+  await step('isolated-180-minute-auto-submit',async()=>{
+    // Install the clock before loading the application in a fresh context.
+    // One choice should survive a simulated laptop sleep past the deadline.
+    const timed=await openPage(false,true);
+    await sidebar('pratik');await visible('#quiz-config');
+    await l('[data-action="mode"][data-mode="simulation"]').click();
+    await l('#quiz-config [name="form"]').selectOption('D');
+    await l('#quiz-config button[type="submit"]').click();
+    await action('start-exam','#dialog').click();await visible('.runner');
+    await l('.option[data-choice="1"]').click();
+    const r=(await guest()).run;
+    assert.equal(r.answers[r.ids[0]].choice,1);
+    await timed.clock.fastForward(179*60000);
+    assert.equal((await guest()).run?.deadline,r.deadline);
+    await timed.clock.fastForward(65000);
+    await visible('.results-panel');
+    const state=await guest();
+    assert.equal(state.run,null);assert.equal(state.attempts.length,80);
+    assert.equal(state.lastRun.answered,1);assert.equal(state.lastRun.form,'D');
+    assert.equal(state.attempts.filter(a=>a.choice===null).length,79);
+    assert.equal(state.attempts.find(a=>a.questionId===r.ids[0])?.choice,1);
+    assert.ok(Date.parse(state.lastRun.endedAt)>=r.deadline);
+    return {simulatedClock:true,openAtMinute179:true,automaticSubmission:true,selected:1,blanks:79};
+  });
+}
 async function mobileFlow(){
   await step('mobile-390-onboarding-and-touch',async()=>{
     mobile=await openPage(true);
@@ -336,6 +363,7 @@ try{
   await desktopFlow();
   await mobileFlow();
   await offlineFlow();
+  await expiryFlow();
   stepName='page-health';
   assert.equal(report.errors.length,0,'Unexpected page errors or native dialogs');
   report.ok=true;
