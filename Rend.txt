@@ -225,13 +225,13 @@ Visitors have to obtain written approval before photographing objects in the per
 Çıkarımın sınırı|The findings do not necessarily imply that students who read faster understand more of what they read.|Not necessarily hangi çıkarıma sınır koyuyor?^Bulgular, hızlı okuyanların daha iyi anladığı sonucunu zorunlu kılmıyor. Bu ilişkinin olmadığını da kanıtlamıyor.
 These findings need not mean that quicker readers comprehend the text better.|Olasılığı açık bırakır ve zorunlu çıkarımı reddeder.
 The findings suggest that students with a good grasp of a text always read it more quickly.|Yönü ters çevirir ve her zaman geçerli bir kural kurar.
-The findings rule out any link between a student's reading speed and comprehension.|Bir sonucu zorunlu görmemeyi ilişkiyi kesinlikle dışlamakla karıştırır.
+No link between reading speed and understanding is possible, the results show.|Bir sonucu zorunlu görmemeyi ilişkiyi kesinlikle dışlamakla karıştırır.
 According to these results, the slower students read a passage, the better they grasp it.|Metnin desteklemediği ters yönlü bir ilişki öne sürer.
 For students to understand a passage fully, these findings show they must first learn to read faster.|Hızı tam anlamanın ön koşulu sayar.
 
 Gelecekte zaman sınırı|By the time the new terminal opens, the airport will have completed work on both access roads.|By the time ile çizilen sınırdan önce hangi iş bitecek?^Terminalin açılışı son sınırdır. O sırada iki bağlantı yolunun da işi bitmiş olacaktır.
 Work on the two access roads will be finished by the opening of the new terminal.|İki yolu da kapsar ve açılışa kadar tamamlanma anlamını korur.
-The airport will begin work on both access roads as soon as the new terminal opens.|Açılışa kadar bitmesi gereken çalışmayı açılışta başlatır.
+Work on both roads will start as soon as the new terminal opens.|Açılışa kadar bitmesi gereken çalışmayı açılışta başlatır.
 The new terminal will have opened before work on either of its two access roads is completed.|İki yolun bitişini de terminalin açılışından sonraya taşır.
 Only one of the two roads leading to the new terminal is due to be ready on opening day.|Her iki yol yerine yalnız birini hazır kabul eder.
 Work on the two access roads and construction of the new terminal must end on the same day.|Aynı gün bitirme zorunluluğu ekler. Yollar daha erken de bitebilir.
@@ -241,7 +241,7 @@ Unless residents object again, the council expects to endorse the plans next wee
 Even if local residents raise fresh objections, the council will approve the plans next week.|İtirazları etkisiz sayarak koşulu ve belirsizliği kaldırır.
 The council hopes residents will approve its plans next week and withdraw all their earlier objections.|Onay verecek tarafı değiştirir ve eski itirazların çekilmesini ister.
 The council has resolved to postpone its decision until all residents agree to the plans.|Yeni itiraz gelmemesini tam uzlaşı koşuluna dönüştürür ve erteleme ekler.
-Residents are expected to challenge the plans once more when the council meets next week.|Meclisin onay beklentisini yeni bir itiraz beklentisiyle değiştirir.
+Residents are likely to object when the council meets next week.|Meclisin onay beklentisini yeni bir itiraz beklentisiyle değiştirir.
 
 Amaç ve sonuç|The committee released the figures early in an effort to prevent unfounded rumours from spreading.|In an effort to eylemin sonucunu mu, amacını mı bildiriyor?^Komite dayanaksız söylentilerin yayılmasını engellemek için verileri erken açıkladı. Ne kadar başarılı olduğu bilinmiyor.
 Hoping to stop baseless rumours from circulating, the committee made the figures public ahead of schedule.|Erken açıklama eylemini ve bunu yönlendiren amacı korur.
@@ -254,19 +254,19 @@ Ettirgen yapı|The publisher had the illustrations redrawn by a local artist aft
 When the author objected to the artwork, the publisher got a local artist to redo it.|Üç tarafın rollerini ve eylem sırasını korur.
 After the publisher objected to the drawings, the author hired a local artist to replace them.|İtiraz edenle yeni işi sipariş edenin rollerini değiştirir.
 The author rejected the second set of illustrations the publisher had commissioned from a local artist.|İtirazın ilk çizimlere değil, ikinci çizimlere yöneldiğini söyler.
-A local artist asked the publisher to revise the illustrations before showing them to the writer.|Çizimi yapacak kişiyle siparişi verecek kişiyi tersine çevirir.
+A local artist asked the publisher to revise the drawings before the writer saw them.|Çizimi yapacak kişiyle siparişi verecek kişiyi tersine çevirir.
 The publisher asked the writer to redraw the illustrations that a local artist had complained about.|Yeniden çizme görevini yazara, itirazı sanatçıya yükler.
 
 +İstisnadan bütüne|Of the four proposals considered by the panel, only the one submitted last made no provision for staff training.|Önce eğitim içermeyenleri say, sonra kalan tekliflerin hangi özelliği taşıdığını bul.^Dört teklif içinde son sunulan tek istisnadır. Diğer üçünde personel eğitimine yer verilmiştir.
 Of the four plans the panel considered, all but the last submitted provided for staff training.|All but the last ifadesi aynı üç teklifi eğitim içeren gruba alır.
 The panel considered four proposals, but staff training featured only in the last one to be submitted.|Eğitim içermeyen son teklifi eğitim içeren tek teklif yapar.
 The last of the proposals submitted to the panel was the only one to specify how much staff training would cost.|Eğitimin bulunmasıyla maliyetinin belirtilmesi farklı ölçütlerdir.
-Of the four proposals that reached the panel, none made any allowance for staff training at all.|Tek istisnayı dört teklife yayar.
+None of the four proposals the panel received made provision for staff training.|Tek istisnayı dört teklife yayar.
 The panel rejected the last of the four submissions because it included no plan for further staff training.|Panelin aldığı karara ve gerekçesine ilişkin bilgi ekler.
 
 Henüz gerçekleşmeyen eylem|Despite repeated requests from readers, the newspaper has yet to restore its weekly science column.|Has yet to ifadesini zaman ve olumsuzluk bakımından çöz.^Okurların defalarca istemesine rağmen haftalık bilim köşesi hâlâ geri gelmedi. Geleceğe ilişkin bir karar belirtilmiyor.
 The paper has still not reinstated its weekly science column in spite of readers’ repeated appeals.|Tekrarlanan talebi ve bugün de süren yokluğu verir.
-The newspaper has finally brought back its weekly science column in response to pressure from its readers.|Köşenin geri gelmiş olduğunu söyler.
+Under pressure from readers, the paper has finally restored its weekly science column.|Köşenin geri gelmiş olduğunu söyler.
 After several appeals from readers, the newspaper has decided against ever publishing a science column again.|Henüz gerçekleşmemiş bir eylemden kalıcı ret kararı çıkarır.
 Readers have repeatedly urged the newspaper to replace the science column it currently runs every week.|Köşeyi hâlen yayımlanıyor sayar ve okurların isteğini değiştirir.
 The newspaper intends to resume its science column next week even though very few readers have asked for it.|Gelecek haftaya ilişkin bir yayın kararı ekler.
@@ -276,7 +276,7 @@ The closer the inspection of the two texts, the less credible the theory of a co
 A more thorough study of the manuscripts made it increasingly likely that one person had copied them both.|İnandırıcılıktaki değişimin yönünü tersine çevirir.
 It was only when the two manuscripts were inspected side by side that scholars proved they had different authors.|Kopyacıyı yazarla karıştırır ve kesin ispat iddiası ekler.
 The less plausible the idea of a common copyist became, the less attention scholars paid to the manuscripts.|Daha dikkatli inceleme yerine giderek azalan ilgiden söz eder.
-The claim that one copyist produced both manuscripts was accepted without question after a detailed examination.|İncelemenin sonucuna tartışmasız kabul anlamı verir.
+After close study, the theory of a common copyist was accepted without question.|İncelemenin sonucuna tartışmasız kabul anlamı verir.
 
 Karşılaştırma için dayanak|Conservators noticed a line of tiny holes along the edge of a painted panel. ----. The spacing was identical, suggesting that the two pieces had once been joined by a row of small hinges.|The spacing was identical derken hangi iki sıra karşılaştırılıyor?^Aynı aralıklardan ve iki parçadan söz edilebilmesi için ikinci panodaki delik sırasının da incelemeye girmesi gerekir.
 They compared the holes with a similar row on a second panel|İkinci sırayı tanıtır ve menteşe çıkarımı için karşılaştırma zemini kurar.
@@ -403,3 +403,122 @@ The survey covered only streets that had received their names within the previou
 The researchers had excluded all older streets in order to focus on the present naming policy|Eski sokakların tamamının dışlanması iki küme arasında gereken zaman ayrımını siler.
 Every street bearing a woman’s name had been renamed after a man in the previous year|Kadın adlarının bütünüyle değiştirilmiş olması hem genel orana hem son dönemdeki örneklere ters düşer.
 The city had not assigned a single new street name for more than a decade|On yılı aşkın süredir hiç ad verilmemişse son beş yılda adlandırılan sokakların oranı hesaplanamaz.
+
+Sözcük zinciri|3|This word ile başlayan cümlenin en yakın gerekli öncülünü bul.^Yaprak dibindeki sözün sonraki yaprağın başıyla eşleşmesi sıralamayı sağlar. Ücret bilgisi bu kanıt zincirinin dışında kalır.
+A bundle of loose manuscript leaves reached the archive with all the page numbers trimmed away.|Numarasız yapraklar çözülmesi gereken sıralama sorununu kurar.
+At the foot of all but one leaf the copyist had written a single word in isolation.|Yaprakların sonunda bulunan sözcük, eşleştirmenin ilk parçasını verir.
+The copyist was paid by the line, at a rate negotiated separately for each commission.|Kopyacıya ödenen satır ücreti sözcüklerle sıra bulma işlemini böler.
+In each case this word matched the opening word of another leaf in the bundle.|This word ikinci cümledeki tek başına yazılmış sözcüğe döner.
+By following these matches, the archivist recovered the original order of the text.|Eşleşmeler sayesinde ilk sıranın nasıl bulunduğunu bildirir.
+
+Sorun ve müdahale|1|Geç gelen izleyicilerin hikâyeyi takip edebilmesiyle ilgili cümleleri işaretle.^Geç girişten olay örgüsünü kaçırmaya, ekrandan çözümün etkisine uzanan zincir ikinci cümlede başlar. Tavan resmi bu zincire katılmaz.
+The theatre’s painted ceiling depicts scenes from the town’s maritime past.|Tavanın denizcilik teması seyircilerin ilk sahneyi kaçırmasıyla ilgili değildir.
+At the small theatre in the town centre, latecomers could not enter the auditorium until the first scene ended.|Salona giriş kısıtı temel sorunu tanıtır.
+This meant that they often missed the very events that explained the rest of the plot.|This meant ifadesi giriş yasağının olay örgüsünü anlamaya etkisini verir.
+The management therefore installed a screen in the foyer showing the stage in real time.|Fuayedeki canlı ekranın neden konduğunu açıklar.
+By the time they were shown to their seats, late arrivals could now follow the story as well as everyone else.|Geç gelenlerin artık hikâyeyi izleyebilmesi müdahalenin sonucudur.
+
+Deneme ve karşılaştırma|4|That machine ifadesinin geri döndüğü tek makineyi bul.^Hatalı iptaller, değişen tuş konumları ve yalnız bir makinedeki düzeltmenin sonucu aynı denemeye aittir. Bilet süresi bu denemede rol oynamaz.
+After a ticket machine was redesigned, passengers began cancelling purchases by mistake.|Yeni tasarımdan sonraki yanlış iptal sorununu tanımlar.
+An observer noticed that the new cancel button occupied the spot where the confirm button used to be.|Onay yerine iptal düğmesinin gelmesi olası nedeni verir.
+The designers moved the two controls back to their former positions on one machine.|Yalnız bir makinedeki tuşları geri almak karşılaştırmayı mümkün kılar.
+A ticket bought from any of the machines remains valid for ninety minutes after the first journey begins.|Biletin doksan dakikalık geçerliliği makine tasarımındaki sorunla ilgisizdir.
+Accidental cancellations on that machine fell, while the rate on the others stayed high.|Düzeltilen makineyle ötekilerin iptal oranını karşılaştırır.
+
++Ölçüm başlangıcı|2|Dört metrelik farkı açıklamak için hangi bilgilere ihtiyaç var?^Kılavuzlardaki iki yükseklik farklı başlangıç noktalarına dayanır. Mekanizmayı bağışlayanların kimliği hesaplamaya katılmaz.
+Two guidebooks put the height of a clock tower at thirty and thirty-four metres respectively.|İki ölçümü ve dört metrelik farkı verir.
+The clock face bore the names of the two brothers who had donated the mechanism.|Saatin kadranındaki bağışçı adları kulenin yüksekliğinin nasıl ölçüldüğünü açıklamaz.
+A surveyor noticed that the first measured from the terrace and the second from the street below.|İlk ve ikinci ölçümün farklı başlangıçlarını gösterir.
+The terrace itself stood four metres above street level.|Terasla sokak arasındaki kot farkı iki ölçümün farkına eşittir.
+Once both measurements were expressed relative to the street, the discrepancy disappeared.|Sokak referans alındığında farkın kapanması açıklamayı tamamlar.
+
+Sorun ve ölçek|5|Köprünün maketteki boşluğa sığması için araştırılan ölçüleri izle.^Açıklık doğru çıkınca köprünün ölçeği sorgulanır ve aynı ölçekle yapılan köprü yerine oturur. Nehir adının kökenine ihtiyaç duyulmaz.
+An architectural model of a new footbridge would not fit between the miniature riverbanks.|Köprünün kıyılar arasına sığmaması sorunu tanımlar.
+The students checked the width of the gap against their drawing and found it correct.|Açıklığı çizimle karşılaştırarak olası bir hatayı eler.
+They then discovered that the bridge itself had been made to a different scale.|Farklı ölçeğin saptanması gerçek uyuşmazlığı gösterir.
+A replacement built to the same scale as the river fitted precisely into the gap.|Doğru ölçekli yeni parçanın oturması açıklamayı doğrular.
+The river’s name is thought to derive from an old word for silver.|Nehir adının kökeni ölçek hesaplarıyla ilgisiz bir bilgi getirir.
+
+Sonuç bağlacı|2|Consequently ile başlayan cümleyi doğrudan açıklayan durak özelliğini bul.^Aynı durak adı ve hat numarası yönü ayırt etmeye yetmez. Şirketin ilk aracının finansmanı bu sorunun nedeni değildir.
+Two bus stops opposite each other carried exactly the same route number and stop name.|Aynı iki işaretin karşılıklı duraklarda bulunması yön belirsizliğini doğurur.
+The company had bought its first bus with money borrowed from a local shopkeeper.|İlk otobüsün hangi borçla alındığı durakların karıştırılmasını açıklamaz.
+Visitors consequently kept asking which side of the road to wait on for the harbour.|Consequently ziyaretçilerin yön sormasını ilk cümledeki benzerliğe bağlar.
+The company added the final destination below the number at each stop.|Varış yerini yazmak yön sorununa getirilen çözümdür.
+Once the new signs went up, drivers rarely had to answer that question.|That question ifadesi liman için hangi tarafta bekleneceği sorusunu karşılar.
+
+Sayım birimi|4|Giriş sayısı ile tekil kullanıcı sayısının ayrıldığı noktaya odaklan.^Kapı her geçişi sayar. Aynı öğrencinin geri dönmesi toplamı şişirir. Kapının malzemesi tekil kullanıcı hesabını etkilemez.
+A university reported a sharp rise in the number of people using its reading room.|Bildirilen büyük artışı tartışmaya açar.
+The figure was based on a count of entries through a newly installed gate.|Rakamın kapı geçişlerinden geldiğini belirtir.
+Each student who stepped outside for a break and came back was counted twice.|Aynı kişinin iki kez sayılabildiğini örnekler.
+The gate was finished in oak to match the bookcases along the eastern wall.|Meşe kaplama ve kitaplık uyumu sayımın nasıl yapıldığını açıklamaz.
+When repeat entries were excluded, the estimated increase in users was much smaller.|Tekrarlar çıkarıldığında artışın küçülmesi sayım sorununun etkisini gösterir.
+
++Tarihi belirleme|1|Taken together, these clues ifadesinin kapsadığı tarih ipuçlarını bul.^Maçın sonucu ile 9 Nisan törenine üç gün kalması aynı tarihi işaret eder. Sayfa tasarımı yarışması bu hesabın parçası değildir.
+An evening paper once held a competition to choose a new design for its sports pages.|Spor sayfası tasarımı için düzenlenen yarışma tarihsiz nüshayı konumlandırmaya yardım etmez.
+A historian found an undated newspaper sheet reporting the result of a match played on 6 April.|Tarihsiz sayfayı ve 6 Nisan maç sonucunu tanıtır.
+The same sheet referred to a ceremony scheduled for 9 April as still three days away.|9 Nisan'a kalan süre yayın tarihine ikinci bir ipucu sağlar.
+The historian checked the ceremony date against the town council’s minutes and found no change in the schedule.|Belediye kaydı tören tarihinin değişmediğini denetler.
+Taken together, these clues placed the issue on the day of the match itself.|Önceki zaman ipuçlarından yayın gününü çıkarır.
+
++Gruplar arası fark|3|This difference between the groups hangi özelliği işaret ediyor?^İlk grubun kaynak dili önceden çalışmış olması karşılaştırmayı etkileyebilir. Başkent adının yazımı grupları ayıran bir özellik değildir.
+In a trial of two translations, readers of the first version requested far fewer explanations.|İki çeviri grubunun açıklama isteme sıklığını karşılaştırır.
+All the readers in that group, unlike those in the other, had studied the language of the original.|Kaynak dili bilenlerin ilk grupta toplanması olası farkı gösterir.
+The language of the original has two standard spellings for the name of the capital.|Başkent adının iki yazımı dilin özelliğidir ve gruplar arasındaki farkı açıklamaz.
+To remove this difference between the groups, the reviewers asked a new set of readers to assess both versions.|Aynı okurlara iki metin de verilerek ilk grup farkı giderilmeye çalışılır.
+This time neither translation prompted noticeably more requests for help than the other.|Yeni düzenlemede yardım taleplerinin benzeştiğini gösterir.
+
+Kayıt hatası|5|Kayıt cihazının hangi durumda sözcük kaybettiğini ve bunun nasıl önlendiğini bul.^Sesle açılan cihazın gecikmesi ilk sözcükleri siler. Cihazı açık tutmak sorunu çözer. Katılımcıların mesleki geçmişi bu teknik açıklamanın dışındadır.
+In a collection of recorded interviews, the opening words of each answer were missing.|Görüşmelerde yanıt başlangıçlarının kaybolduğunu bildirir.
+The recorder had been set to start automatically when it detected a voice.|Cihazın ses algılayınca çalışacak şekilde ayarlandığını açıklar.
+A short delay between detection and recording accounted for the lost words.|Algılamayla kaydın başlaması arasındaki gecikme kaybı açıklar.
+Leaving the recorder running between questions preserved the beginnings of all subsequent replies.|Sorular arasında kaydı durdurmamak hatayı ortadan kaldırır.
+Most of the interviewees had learnt their trade from members of their own families.|Mesleğin aileden öğrenilmesi yanıtların nasıl kayda alındığıyla ilgili değildir.
+
+Görsel ayrım|4|These patterns ifadesinin hangi desenlere döndüğünü belirle.^Fotokopide aynı griye dönüşen iki rengi nokta ve çizgilerle ayırmak mümkündür. Bölgelerin sınır tarihçesi desenle çözüm arasına girer.
+On the original chart, two districts were distinguished by shades of red and green.|İki bölgeyi ayıran renkleri tanıtır.
+When the chart was printed in black and white, both shades became the same grey.|Siyah beyaz baskıda renk farkının kaybolduğunu belirtir.
+The designer therefore added a pattern of dots to one district and stripes to the other.|Nokta ve çizgi desenlerini çözüm olarak sunar.
+The boundary between the two districts had been settled in a long dispute over fishing rights.|Balıkçılık anlaşmazlığı baskıdaki renk ayrımına katkı sağlamaz.
+With these patterns in place, readers could tell the districts apart even on a photocopy.|These patterns ifadesi üçüncü cümledeki nokta ve çizgilere döner.
+
+Gönderim ve nesne takibi|2|Kutudaki harflerin sayısı hangi cümlelerde izleniyor?^Bir kutuda iki harf eksik görünür. Kâğıt açılınca ikisi de ortaya çıkar. Okul girişindeki ayrı harfler kutudaki sayıya katılmaz.
+A school received a boxed set of wooden letters, but the teacher counted only twenty-four of the twenty-six listed.|Yirmi altı parçadan yirmi dördünün sayıldığını belirterek eksikliği kurar.
+The school’s name was carved in large wooden letters above the main entrance.|Binanın üzerindeki tahta harfler aynı adı taşısa da kutudaki takıma ait değildir.
+Before contacting the supplier, she unfolded the sheet of paper lining the box.|Öğretmenin ambalajı açması kayıp parçaların bulunmasını hazırlar.
+Two small letters slipped out of a fold in the paper.|İki harfin kâğıttan çıkması tam olarak eksik sayıyı karşılar.
+With these added to the others, the set was complete.|These ile kâğıttan çıkan iki harfi hesaba katar ve sorunu kapatır.
+
++Birbirini destekleyen kanıtlar|3|Together sözcüğünün birleştirdiği iki ayrı kanıtı bul.^İmzanın tekne boyasının üzerinde olması ve ressamın mektubu, teknenin sonradan eklenmediği yorumunu destekler. Dükkândaki çalışanlar bu kanıtları tamamlamaz.
+For years a small boat in the corner of a landscape was thought to be a later addition by a dealer.|Teknenin bir satıcı tarafından eklendiğine ilişkin eski görüşü tanıtır.
+A close examination revealed that the painter’s original signature lay on top of the paint forming the boat.|İmza ile boya arasındaki tabaka sırası fiziksel kanıt verir.
+The dealer’s shop employed two assistants whose duties included transporting large frames.|Dükkânda çerçeve taşıyan yardımcıların sayısı tekneyi kimin resmettiğini aydınlatmaz.
+A letter from the painter also mentioned adding a boat just before signing the picture.|Ressamın mektubu yapım sırasını destekleyen ikinci kanıttır.
+Together, these discoveries led the gallery to attribute the boat to the painter himself.|Galerinin bulgulara dayalı yeni değerlendirmesini açıklar.
+
+Aksaklık ve önlem|1|Marketin fazla iade bedeli ödemesini açıklayan mekanizmayı izle.^Geri yuvarlanan şişe iki defa sayılabilir. Kapak eklemek bu hareketi durdurur. Şişelerin geçmişte nasıl taşındığı iade sisteminden bağımsızdır.
+The first glass bottles made in the valley were shipped to distant ports in baskets lined with straw.|İlk cam şişelerin saman döşeli sepetlerde taşınması marketin sayım sorununa bağlanmaz.
+A supermarket found that its return machine sometimes credited customers for more bottles than they had brought in.|Otomatın getirilenden fazla şişeye ödeme yaptığını bildirir.
+Staff saw that a bottle rolling backwards could pass the counting point a second time.|Geri dönen aynı şişenin ikinci kez sayılmasını açıklar.
+They fitted a flap just beyond the counter to prevent bottles from rolling back.|Takılan kapak hataya neden olan geri hareketi önler.
+After this change the credit issued matched the number of bottles collected.|Ödenen tutarın şişe sayısıyla uyuşması değişikliğin sonucudur.
+
+Belirsiz gösterim|5|This distinction ifadesinin gerektirdiği iki ayrı işaretin işlevini karşılaştır.^Duyulmayan sözcükle duraksama aynı biçimde yazılırsa okur ikisini karıştırabilir. Köşeli ayraç ayrım sağlar. Konuşmacının geçmişi bu sorunu açıklamaz.
+In the first transcript, a row of dots could mean either that the speaker had paused or that a word was inaudible.|Aynı nokta dizisinin iki olası anlamını verir.
+A reader could therefore mistake a fault in the recording for hesitation on the speaker’s part.|Okurun bu nedenle teknik kaybı tereddüt sanabileceğini açıklar.
+The editor retained the dots for actual pauses but put missing speech in square brackets.|Editörün iki farklı işaret seçmesini aktarır.
+This distinction allowed readers to identify a break in the speaker’s delivery without listening to the tape.|This distinction ifadesi üçüncü cümlede kurulan ayrıma döner.
+The speaker had first appeared on the radio as a child in a series of weekly plays.|Konuşmacının çocukken radyo oyunlarında yer alması dökümdeki işaretleri açıklamaz.
+
++Yer değiştirme deneyi|3|Hangi cümleler raf yüksekliği ile ödünç alma arasındaki ilişkiyi sınar?^İçerikler yer değiştirdikten sonra ödünç alınma sıklığının yön değiştirmesi görünürlük yorumunu destekler. Ahşabın geçmişi bu denemenin dışındadır.
+A librarian noticed that books on a shelf at eye level were borrowed more often than those near the floor.|İlk ödünç alma farkını göz hizası ve alt raf üzerinden tanımlar.
+To see whether position mattered, she exchanged the contents of the two shelves.|İçeriklerin yer değiştirmesi konumun rolünü incelemeye yarar.
+The wood used for the lower shelf came from a desk that had belonged to the library’s founder.|Alt rafta kullanılan ahşabın kökeni hangi kitapların ne sıklıkla alındığına bağlanmaz.
+The books moved up were soon taken out more often, while those moved down were borrowed less.|Yukarı ve aşağı taşınan kitapları ayrı izleyerek denemenin sonucunu verir.
+The change suggested that visibility had played a part in the original pattern.|Değişimden görünürlüğün payı olabileceği sonucuna ihtiyatla ulaşır.
+
+Listeyi yeniden sayma|2|Satır sayısı ile kişi sayısının neden farklı çıkabileceğini bul.^Bir satıra iki ad yazılmışsa listedeki satır sayısı yolcu sayısından düşüktür. Kaptanın kamarasının özellikleri hesap farkına açıklama getirmez.
+A ship’s passenger list contained fewer entries than the number of travellers recorded in the captain’s log.|Listeyle kaptan kayıtlarındaki sayılar arasındaki farkı tanımlar.
+The captain’s cabin was the only room on the ship with windows on both sides.|Kaptanın kamarasındaki pencerelerin konumu yolcu listesiyle ilgili bir kanıt sunmaz.
+Several entries on the list, however, gave the names of a husband and wife on a single line.|Aynı satırda iki isim bulunması düşük satır sayısını açıklar.
+A researcher counted the names individually instead of counting the lines.|Satırlar yerine adlar tek tek sayılarak birim hatası düzeltilir.
+The new total agreed exactly with the figure in the log.|Yeni toplamın kaptan kaydıyla eşleşmesi farkı giderir.
