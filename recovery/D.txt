@@ -110,3 +110,77 @@ fewer and fewer|Fewer çoğul sayılabilir güçlükler anlamında difficulties 
 several|Several tekil difficulty ile uyuşmaz.
 a growing number of|Number of sonrasında çoğul difficulties beklenir.
 
+@D-c1|A neighbourhood gardening group set out to discover how far seeds from its plots travelled. Members marked the seeds with a harmless dye and invited residents to report any marked seeds (17) ---- in their gardens. Most reports came from streets close to the plots. This pattern appeared to support the view (18) ---- the seeds rarely travelled far. One volunteer, however, compared the reports with a map of the streets (19) ---- the group had distributed its leaflets. The two maps were almost identical. Residents further away might have seen the seeds without knowing whom to contact. The group therefore decided to repeat the exercise, this time (20) ---- notices at regular intervals along several routes. Only then, the volunteer argued, could a lack of reports be interpreted with greater (21) ----.
+
+Kısaltılmış edilgen|(17)|Marked seeds ile bulmak eylemi arasındaki ilişkiyi belirle.^Marked seeds that were found kısalırken that were düşer ve edilgen ortaç kalır.
+found|Bahçelerde bulunan işaretli tohumları niteleyen edilgen ortaçtır.
+finding|Tohumları bulan özne yapar.
+was found|Seeds çoğuldur. Tam bir ilgi cümlesi için that were found gerekir, kısa biçimde that were düşer.
+to find them|Tohumları bulunacak nesne olarak nitelemek yerine bulma görevi verir. Them için de uygun bir gönderim kalmaz.
+having found|Önce bulma işini yapan bir özne gerektirir.
+
+İçerik yan cümlesi|(18)|The view ardından gelen cümlenin içinde eksik bir öge olup olmadığına bak.^The seeds rarely travelled far tam bir önermedir. İsimden sonra görüşün içeriği açıklanır.
+that|The view that yapısı ileri sürülen düşünceyi verir.
+which|Which için yan cümlede bir özne veya nesne boşluğu yoktur.
+whose|Whose the seeds biçiminde iki belirleyici yan yana gelemez.
+what|Öncesinde zaten view vardır. What burada içeriği bağlamaz.
+whether|Desteklenen bir yargı yerine açık bir soru kurmaya çalışır.
+
+Mekân ve ilgi|(19)|Leaflets zaten fiilin nesnesiyse streets hangi işlevle bağlanmalı?^The group had distributed its leaflets in those streets cümlesini ilgi yapısına çevir.
+where|Where, in which yerine sokaklardaki dağıtımı belirtir.
+which|Nesne leaflets olduğu için which tek başına yer ilişkisi vermez.
+who|Öncül kişi değil sokaklardır.
+whose|Sokakların sahipliğini bildiren yapı gerekmiyor.
+when|Sokaklar zaman ifadesi değildir.
+
+Yöntemi belirten ortaç|(20)|This time ile yeni uygulamanın nasıl gerçekleştirileceği belirtiliyor.^Ana öznenin yeni deneme sırasında yaptığı etkin işi çekimsiz bir yapıyla bağla.
+posting|Posting notices ilan asma yöntemini verir ve grup eyleyendir.
+posted|Notices nesnesinden önceki edilgen biçim grubu ilan asılan konuma iter.
+were posting|Yeni çekimli yüklem için bağımsız özne ve bağlantı eksik.
+to have posted|İlan asmayı tekrar kararından önceye alır.
+having been posted|Grubu asılan nesne yapar ve notices açıkta kalır.
+
+Kanıt ve güven|(21)|Duyuruların yaygınlaşması gözlenmeyen tohumlarla ilgili yorumu nasıl etkiler?^With greater kalıbını, bilgiye erişimdeki bölgesel farkın azalmasıyla birlikte oku.
+confidence|Duyurudan habersiz olma ihtimali azalınca bildirimsizlik daha güvenle yorumlanabilir.
+frequency|Yorumun kaç kere yapılacağı tartışılmıyor.
+expense|Maliyet, yorumun niteliğini anlatmaz.
+speed|Daha hızlı yorum yapma hedefi yoktur.
+secrecy|Gizlilikle duyuru dağılımı arasında bağ kurulmaz.
+
+@D-c2|When a magazine commissioned a series of portraits of night workers, the photographer planned to visit each subject just once. She soon abandoned that plan. On her first visits people often stopped working and stood (22) ---- beside the tools of their trade, their shoulders tense as they waited for instructions. She wanted her subjects to grow accustomed to her, so (23) ---- asking them to ignore the camera, she returned repeatedly, sometimes without taking a single picture. Gradually, her presence became less of a novelty. A photograph of a baker leaning against a doorway was taken (24) ---- her fifth visit to his shop. At the editor’s request, the baker later supplied a caption. It revealed that what looked like a moment of leisure was in fact part of a routine (25) ---- him to judge the arrival of a delivery by the sound of a van. The magazine kept the caption, (26) ---- it challenged the editor’s original interpretation of the image.
+
+Bağlamsal zarf|(22)|İşin durması ve yönerge beklenmesi nasıl bir duruşa işaret ediyor?^Kişilerin alışıldık hareketlerini bırakması ve yönlendirme beklemesi poz verdiklerini düşündürür.
+stiffly|Stiffly doğal hareketleri bırakıp kasılmış biçimde durmayı anlatır.
+absent-mindedly|Dalgınlık, yönergeye odaklanma ayrıntısını karşılamaz.
+casually|Rahat bir duruş, omuzların gerginliğine uymaz.
+defiantly|Yönerge bekleyenlerin meydan okuduğu belirtilmez.
+impatiently|Bekleme var ama sabırsızlık işareti verilmez.
+
+Karşıt yöntem|(23)|Fotoğrafçı ilk tepkiyle başa çıkmak için neyi doğrudan istemek yerine başka bir yol deniyor?^Tekrarlanan ziyaretler, kamerayı yok sayma talebinin alternatifi olarak sunulur.
+instead of|Sözlü talebin yerine alışmayı sağlayacak ziyaretler konur.
+for fear of|Bir talepte bulunmaktan korktuğuna dair işaret yoktur. Amaç doğal davranışa zaman tanımaktır.
+in return for|Karşılıklı bir alışveriş ilişkisi kurulmaz.
+regardless of whether|Ardından çekimli bir yan cümle gerekir.
+even if she|Çekimli bir fiil gerekirdi. Asking tek başına yüklem olmaz.
+
+-Zaman edatı|(24)|Ziyaret bir süre aralığı mı, aralık uzunluğu mu?^Her fifth visit belirli bir olayı adlandırır. Fotoğraf bu olayın içinde çekilmiştir.
+during|During her fifth visit, beşinci ziyareti sırasında demektir.
+since|Since başlangıç anından sonraki döneme uzanır. Tek bir çekim anlatılıyor.
+throughout|Tek bir fotoğrafın çekilmesi ziyaretin her anına yayılmaz.
+among|Birden çok unsur arasındaki konumu belirtir.
+for|For sürenin uzunluğunu verir. Burada hangi ziyaretin içinde gerçekleştiği anlatılır.
+
++Etken ortaç ve tümleç|(25)|Routine ile him to judge arasına gelecek fiilin rolünü ve yapısını belirle.^Düzen, fırıncının sesi kullanarak teslimatı anlamasına imkân verir.
+enabling|Enable someone to do kalıbı, rutinin sağladığı işlevi belirtir.
+permitted to|Permitted to him to judge biçiminde iki uyumsuz tümleç oluşur.
+which enabled for|Enable doğrudan kişi nesnesi ister. For araya girmez.
+making|Make someone do yalın mastar alır. To judge bu kalıba uymaz.
+allowing to|Allow someone to do yapısında him öncesinde to bulunmaz.
+
+Ödünleme ve kip|(26)|Açıklamanın editörün yorumuna etkisiyle onu yayımlama kararını birlikte oku.^Yorumla çelişme gerçek bir olgudur. Buna rağmen açıklamanın korunması ödünleme kurar.
+even though|Editörün görüşünü zorlasa da altyazının korunduğunu anlatır.
+in case|Koruma kararını ileride olabilecek bir duruma karşı önlem gibi sunar.
+as long as|Altyazının kalmasını belli bir şartın sağlanmasına bağlar.
+so as to|Ardından yalın fiil beklenir. It challenged çekimli cümledir.
+without|Without doğrudan çekimli it challenged yapısını alamaz.
+
