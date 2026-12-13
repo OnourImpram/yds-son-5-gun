@@ -1,0 +1,90 @@
+@R-r1|A square outside a railway station had twelve benches, all fixed to the edge of a large paved area. When asked where the next six should go, a group of regular users suggested putting them in the centre, where friends approaching from opposite directions could easily spot one another. The planning team borrowed six movable benches for a week and set them out as suggested. By noon each day nearly all had been dragged beneath the trees. The team was about to recommend a permanent line of seats there when a cleaner mentioned that he moved the benches into the shade each morning to protect the cushions. On the last day he left them alone. Several stayed in the centre until two o’clock, by which time some users had moved them in pairs to face one another.
+
+-Gerekçeyi belirleme|Why had regular users favoured the middle of the square?|İlk öneriyi kimin yaptığıyla sonradan sıraları kimin taşıdığını ayır.^İlk önerinin gerekçesi arkadaşların farklı yönlerden yaklaşırken birbirlerini fark edebilmesidir.
+Friends approaching from different sides could meet easily.|Ortadaki konum, farklı yönlerden gelenlerin birbirini görmesini kolaylaştırır.
+It provided more shade for people waiting at midday.|Gölge ağaçların altında bulunur. Gerekçe temizlik görevlisine aittir.
+It was where the original twelve benches had always stood.|İlk on iki bank alanın kenarındaydı.
+It allowed the cleaners to collect all the cushions at once.|Kullanıcıların minder toplamaya dönük bir gerekçesi yoktur.
+It was the only place where the seats could be bolted down.|Yeni banklar hareketlidir. Sabitleme kısıtı belirtilmez.
+
+Gözlem ve eyleyen|Which assumption was challenged by the cleaner’s comment?|Bir bankın bulunduğu yer ile o yeri kimin seçtiği arasında nasıl bir varsayım var?^Eşyanın konumunu kullanıcı tercihi sayabilmek için onu gerçekten kullanıcının yerleştirmiş olması gerekir.
+The benches’ midday positions reflected where users had chosen to sit.|Öğle konumlarını kullanıcı seçimi sanmak hatalı olabilir. Sabah taşıyan görevliydi.
+The benches could be moved by a single person.|Görevlinin taşıması bu varsayımı destekler.
+The cushions might suffer from prolonged exposure to sunlight.|Görevlinin davranışı, güneşten koruma düşüncesine dayanır.
+The team could borrow extra seating for a short trial.|Banklar zaten bir haftalığına ödünç alınmıştır.
+People approached the square from more than one direction.|Görevli insanların geliş yönleri hakkında konuşmaz.
+
+-Gönderim|What does “them” in “he left them alone” refer to?|Son gün kimin hangi alışkanlığını değiştirdiğini düşün.^Left alone burada yerini değiştirmeden bırakmaktır. Önceki cümlede taşınan nesneye dön.
+The six movable benches|Sabahları gölgeye taşınan hareketli banklar son gün yerinde bırakılır.
+The twelve fixed benches|Sabit banklar zaten sabah taşıma işleminin dışındadır.
+The members of the planning team|Görevli planlama ekibiyle görüşmeyi bırakmıyor.
+The users entering from opposite sides|Görevlinin yönlendirdiği kişiler söz konusu değil.
+The trees surrounding the paved area|Taşınan unsur ağaçlar değildir.
+
++Kanıtın sınırı|What can reasonably be concluded from the final day of the trial?|Gözlenen birkaç davranışı tüm kullanıcılar için kalıcı tercihe dönüştürme.^Son gün konum kadar bankların birbirine göre yönü de değiştirilmiştir. Bundan sınırlı bir tasarım ipucu çıkarılabilir.
+Some users repositioned the benches to face one another.|Bankları karşılıklı koyanlar, yönlerini değiştirme imkânını kullanmıştır.
+Everyone in the square preferred a central seat to a shaded one.|Tüm kişiler için karşılaştırılmış bir tercih bulunmaz.
+The cleaner’s concern about the cushions was proved unfounded.|Minderlerin hasar görüp görmediği ölçülmedi.
+A fixed line beneath the trees would satisfy all groups equally.|Bir günlük gözlem tüm gruplara uygun tek düzen belirlemez.
+None of the benches was moved before two in the afternoon.|Saat ikiye kadar bazı kullanıcıların bankları taşıdığı açıkça söylenir.
+
+@R-r2|In a comedy submitted to a student film festival, a guest politely compliments a portrait on the wall. The host waits several seconds before revealing that the portrait is actually a mirror. At the first subtitled screening, viewers who depended on the captions laughed well before the host spoke. The translator had put both remarks on screen together to give viewers time to read them. Separating the lines restored the pause but left the second caption visible for barely a second before a cut to another scene. The translator eventually shortened the compliment and let the brief reply remain on screen for a moment after the cut. In explaining the choice, she said that a subtitle could be accurate word for word and still give away the joke. The order in which the audience acquired information was part of what she was translating.
+
+Ana sorun|What went wrong at the first subtitled screening?|İlk gösterimde gülüşün zamanını sunucunun sözleriyle karşılaştır.^İki repliğin aynı anda yazılması, ikinci repliğin duyulmadan okunabilmesini sağladı.
+The captions disclosed the host’s reply before it was delivered.|Espriyi açığa çıkaran yanıt oyuncu söylemeden önce ekranda görüldü.
+The guest’s compliment was omitted from the subtitles.|İlk gösterimde iki replik de yazılıydı.
+The host failed to pause before answering the guest.|Sunucu duraklıyor, altyazı bu duraklamayı korumuyordu.
+The viewers mistook the mirror for a painting even after the reply.|Gülüşün erken gelişi yanlış anlamaya kanıt olmaz.
+The final caption disappeared before the compliment began.|İlk uygulamada replikler birlikte ekrana geldi.
+
++Çatışan amaçlar|What difficulty emerged when the translator first separated the lines?|Birinci düzenlemenin neyi düzelttiğini ve hangi yeni sorunu doğurduğunu ayır.^İki satırın ayrı verilmesi beklemeyi düzeltir. Sahne geçişi ikinci satırın okunma süresini kısaltır.
+Preserving the dramatic pause left very little time to read the answer.|Duraklama korunurken yanıt sahne değişmeden önce ancak bir saniye görünür kaldı.
+Extending the pause required a change to the actors’ performances.|Oyuncuların konuşması değiştirilmedi.
+Both captions continued to reveal the answer simultaneously.|İki satır ayrılınca zamanlama sorununun ilk bölümü çözülmüştü.
+The guest’s line could no longer be translated into the target language.|Çevrilemezlik değil, gösterim süresi tartışılıyor.
+The scene had to be removed because the joke was too long.|Sahne kaldırılmadı. Altyazı düzenlendi.
+
+Bağlamsal deyim|In this context, “give away the joke” means to ----.|Deyimi seyircinin neden erken güldüğüne bağla.^Give away sır, sürpriz ya da esprinin beklenmedik noktasını istemeden açığa çıkarmak olabilir.
+reveal the surprise prematurely|Esprinin beklenmedik sonunu zamanından önce belli etmek demektir.
+make the joke available free of charge|Deyimde maddi bir bağış veya ücret yoktur.
+remove a humorous line from the film|Replik silinmek yerine erken sunuluyor.
+credit the wrong writer for the joke|Yazarlık atfı tartışılmıyor.
+explain why the characters dislike the portrait|Karakterlerin portreyi beğenmediği belirtilmez.
+
++İlkeyi aktarma|Which choice in subtitling a mystery would best reflect the translator’s reasoning?|Esprideki zamanlama ilkesini bir gizemin çözülme anına uygula.^Seyircinin belirleyici bilgiyi edinme anı, hedef dilde de anlatısal işleve karşılık gelmelidir.
+Delay displaying a suspect’s name until the detective actually identifies that person.|İsim, dedektif kimliği açıkladığı anda görünür. Sürpriz zamanından önce kaybolmaz.
+Display the entire accusation while the detective is still asking the opening question.|Sonucu açıklamadan önce vererek ilk hatayı tekrarlar.
+Remove every proper name to ensure the mystery is never resolved.|Zamanlamayı korumak yerine gerekli bilgiyi kaldırır.
+Retain every word even if the solution appears a scene too soon.|Sözcük düzeyindeki sadakati bilgi sırasının önüne geçirir.
+Translate the detective’s lines but omit the replies of all suspects.|Tüm cevapları silmek, bilginin ne zaman verildiğini korumaz.
+
+@R-r3|A survey of nesting birds counted occupied boxes along two woodland paths. One path passed through dense shrubs, the other across open ground. At first, observers following each route once reported more occupied boxes on the open path. An assistant then suggested that a bird entering a box behind leaves might easily go unnoticed. To check this, pairs of observers watched the same boxes at the same time from opposite sides, writing down each arrival without consulting one another. Along the open path their lists were very similar. Among the shrubs, an arrival noted by one observer was often absent from the other’s list. The new exercise did not tell the team how many arrivals both observers missed. It did cast doubt on the practice of treating an empty line on a recording sheet as evidence of an empty box.
+
+Açıklamaları ayırma|What alternative explanation did the assistant offer for the initial difference?|İlk sayımdaki fark kuş davranışından başka neye bağlı olabilir?^Görüşü kapatan yapraklar, gerçek kullanılma oranından bağımsız olarak gözlenen girişleri azaltabilir.
+Birds entering hidden boxes may have been less visible.|Çalılıklarda fark etmenin güçleşmesi, kayda giren sayıdaki azalmaya alternatif açıklama sağlar.
+Birds in open ground were more likely to arrive in pairs.|Çiftler kuşları değil gözlemcileri tanımlar.
+The boxes near the shrubs had been installed later.|Kurulum tarihlerine dair veri bulunmaz.
+More boxes had been supplied along the open route.|Kutu sayısındaki bir fark öne sürülmedi.
+The observers preferred walking across open ground.|Önerilen açıklama rota tercihi değil görüş kısıtıdır.
+
++Yöntemsel işlev|Why was it important for the two observers to watch a box simultaneously?|İki kişi farklı saatlerde izleseydi listeleri neden ayrışabilirdi?^Aynı zaman aralığı, listelerin aynı olası gelişleri içermesini sağlar ve zamana bağlı değişimi sınırlar.
+They could see the same events from different angles.|İki gözlemci aynı girişleri farklı açılardan görebilir. Saat farkı açıklaması azaltılır.
+It guaranteed that no arrival escaped both observers.|İkisi de aynı girişi kaçırmış olabilir.
+It allowed them to agree on entries before writing them down.|Birbirlerine danışmadan kayıt tuttular.
+It ensured that birds visited every box equally often.|Gözlem zamanını eşitlemek kuş davranışını eşitlemez.
+It removed the need to compare the two paths.|İki yoldaki gözlem uyumları hâlâ karşılaştırılır.
+
+Kanıt boşluğu|Which information was unavailable even after the second exercise?|İki listede de bulunmayan olaylardan hangisi gözlenebilir?^Ortak kayıtsızlık, hiç olay olmamasıyla olayın iki kişi tarafından da görülmemesini ayırmaz.
+The number of entries overlooked by both members of a pair|İki kişinin de kaçırdığı girişler iki listede de temsil edilmez.
+Whether the two observers’ records sometimes disagreed|Özellikle çalılarda listeler sık sık farklılaştı.
+Whether the first survey favoured the open path in recorded occupancy|İlk turda açık alanda daha çok dolu kutu bildirildi.
+Which route passed through thicker vegetation|Çalılık güzergâh açıkça tanımlanmıştır.
+Whether observers exchanged notes as they worked|Kayıt sırasında danışmadıkları belirtilir.
+
++Mantıksal sonuç|Which statement would the author most likely endorse?|No record ile no event ifadelerinin eş anlamlı olup olmadığını sınayarak ilerle.^Son cümlede eleştirilen kuralı, boş bir satırın desteklediği en sınırlı yargıya dönüştür.
+A blank record need not mean that a box was unoccupied.|Boş satır tek başına kutuda kuş olmadığını göstermez.
+The two routes must have had exactly the same occupancy rate.|Kayıt sorunu gerçek oranların eşitliğini kanıtlamaz.
+Any arrival recorded by only one observer must be an error.|Tek kişinin gördüğü gerçek bir giriş olabilir.
+Boxes surrounded by shrubs were certainly used more often.|Gözden kaçma olasılığı, gerçek kullanım sırasını belirlemez.
+A single observation is sufficient whenever the route crosses open land.|Listelerin benzerliği her açık alanda tek gözlemi kesin yeterli kılmaz.
+
