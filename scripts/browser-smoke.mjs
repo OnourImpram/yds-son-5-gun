@@ -219,7 +219,7 @@ async function desktopFlow(){
     await l('.lesson-card[data-id="grammar"]').click();await visible('.lesson-body');
     assert.equal(await l('.lesson-example').count(),2);
     const transfer=l('.lesson-example').nth(1);
-    assert.match(await transfer.innerText(),/Şimdi sen dene/);
+    assert.equal(await transfer.locator('.eyebrow').textContent(),'Şimdi sen dene');
     assert.equal(await transfer.locator('details').getAttribute('open'),null);
     await transfer.locator('summary').click();
     assert.ok(await transfer.locator('details strong').isVisible());
@@ -348,7 +348,7 @@ async function offlineFlow(){
         assert.ok(after.lessonsRead.includes('grammar'));
         assert.ok(Object.keys(after.reviews).some(k=>/^V\d{3}$/.test(k)));
         await sidebar('pratik');await visible('#quiz-config');
-        assert.match(await textOf('.practice-layout .panel:first-child .eyebrow'),/717 özgün soru · 4 deneme/);
+        assert.equal(await l('.practice-layout .panel:first-child .eyebrow').textContent(),'717 özgün soru · 4 deneme');
         paths.push(target.pathname.endsWith('index.html')?'index.html':'directory');
       }
       await picture('offline');
