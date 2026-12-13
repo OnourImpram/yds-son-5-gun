@@ -386,3 +386,63 @@ Whether the old supplier generally delivered within one week|Eski teslimat süre
 Whether the new supplier has ever delivered the next day|Ertesi gün teslimat yaptığı metinde kayıtlıdır.
 Whether the islanders ran short of cases in the first season|İlk sezonda iki kez koli kalmadığı belirtilir.
 
+@D-r4|The first edition of a guide to public debates advised moderators to give each speaker exactly three minutes. A later edition retained the rule for opening statements but relaxed it during questions from the floor. The change followed a review of several meetings conducted through an interpreter. In the recordings, a question put directly to a speaker took up only a fraction of the speaker’s allotted time. When an interpreter was needed, the clock continued to run while the question was translated and again while the reply was rendered for the audience. A participant could thus use up a considerable part of the allowance without uttering a word. The revised guide asks moderators to pause the clock during interpretation. It also recommends publishing the timing rule in advance so that a longer exchange is not mistaken for preferential treatment.
+
+Zaman ve bölüm|Which part of the original rule was explicitly retained?|Later edition ifadesinden sonra retained ve relaxed eylemlerinin nesnelerini karşılaştır.^Sabit süre açılış için korunurken soru bölümündeki uygulama yeniden düzenleniyor.
+The three-minute allocation for each opening statement|Açılış konuşmalarında üç dakikalık sınır değişmemiştir.
+The practice of counting all interpretation against a speaker’s time|Çeviri sırasında saat durdurulacaktır.
+The requirement that questions be submitted in writing|Soruların yazılı alınması koşulu bulunmuyor.
+The exclusion of interpreted meetings from the guide|Yeni düzenleme tam da çevirili toplantıları dikkate alır.
+The allocation of three extra minutes for each translated question|Sabit ek süre öngörülmemiştir.
+
++Terim ve ölçüm|What did the recordings show about equal time allowances?|Saatin ölçtüğü süre ile konuşmacının kendisinin kullandığı süreyi ayır.^Aynı toplam sürenin içinde farklı miktarda çeviri olduğunda konuşma imkânı değişebilir.
+Participants could have unequal amounts of time to speak.|Çeviriye ayrılan süre, kişinin kendi sözleri için kalan zamanı azaltır.
+They guaranteed an equal number of questions from the audience.|Soru adedi eşitliği gösterilmiş değildir.
+They made opening statements longer than the question period.|İki bölümün toplam süreleri karşılaştırılmıyor.
+They caused interpreters to omit parts of every reply.|Çevirinin içeriğiyle ilgili böyle bir bulgu yoktur.
+They were ignored by everyone who spoke without an interpreter.|Doğrudan yanıt verenlerin kurala uymadığı belirtilmez.
+
+Söylem işlevi|Why does the author note that someone could use up time “without uttering a word”?|İfadenin hemen öncesindeki iki saat işleyişini bul.^Çarpıcı örnek, saatin kişinin konuşması dışında hangi işlemlerde de çalıştığını görünür kılar.
+To show what happens when interpreting uses up speaking time|Çeviri sırasında sürenin işlemesi, konuşmayan kişinin bile hakkının azalmasına yol açar.
+To criticise speakers who refused to answer questions|Kasıtlı bir yanıt vermeme davranışı yoktur.
+To suggest that interpreters should answer on behalf of participants|Çevirmenin konuşmacı yerine yanıt vermesi önerilmez.
+To explain why the first edition prohibited audience questions|İlk baskıda izleyici sorularının yasaklandığı söylenmiyor.
+To show that opening statements were no longer necessary|Açılış bölümü ve süresi korunmuştur.
+
++Amaç ve algı|What is the reason for announcing the revised procedure beforehand?|Değişikliğin kendisiyle değişikliği duyurmanın ayrı amaçlarını bul.^So that ile belirtilen amaç, dinleyenlerin uzun süren bir alışverişi nasıl yorumlayacağıyla ilgilidir.
+To prevent observers from reading a longer exchange as evidence of favouritism|Çeviri nedeniyle uzayan bir konuşmanın ayrıcalık sanılması önlenmek istenir.
+To let speakers claim extra time whenever they request it|Her isteğe bağlı ek süre hakkı getirilmiyor.
+To discourage people from using interpreters|Amaç çevirmen kullanımını azaltmak değildir.
+To allow moderators to shorten all opening statements|Üç dakikalık açılış kuralı korunuyor.
+To ensure that every exchange lasts exactly the same time on the clock in the hall|Gerçek geçen sürelerin farklı olabileceği kabul edilir.
+
+@D-r5|An illustrator preparing a guide to a tidal inlet drew the shore at low tide, when the winding channels across the mud were easiest to distinguish. Boat owners objected that some of the routes they regularly used seemed to end well short of the landing stages. A second drawing, made at high tide, solved that problem but concealed the channels that walkers used to find their way across the exposed flats. The publisher suggested compromising on a single view halfway between the two. Instead, the illustrator printed the low-tide drawing on an opaque sheet and the high-tide one on a transparent overlay. Both carried the same two fixed landmarks for alignment. The resulting guide was bulkier than the publisher had hoped. It did, however, allow readers to see not only where a route lay at a particular tide but why advice that made perfect sense to one user could sound absurd to another.
+
+Ana sorun|Why did the boat owners object to the first drawing?|İlk çizimin yapıldığı andaki kıyı çizgisiyle teknelerin kullandığı rotaları karşılaştır.^Düşük suda görünen yolun sonu, başka bir su düzeyinde erişilebilen iskeleyle çakışmayabilir.
+Familiar routes seemed to stop short of the landings.|Düzenli tekne rotalarının çizimde iskelelere varmadan bittiği izlenimi oluşur.
+The drawing showed only the landmarks needed to align the two sheets.|İlk çizimde kanallar da görünür. İkinci katman daha sonra tasarlanır.
+It showed the inlet exclusively at high tide.|İlk çizim sular çekildiğinde hazırlanmıştır.
+The landing stages had been removed to make room for walking routes.|İskelelerin çizimden silindiği belirtilmiyor.
+It directed all boats through a single narrow channel.|Tek bir kanaldan geçiş önerisi yoktur.
+
+Gönderim|What does “that problem” refer to in the third sentence?|That problem ifadesinin hemen önceki eleştiriye dönüşünü izle.^Çözümün düzelttiği unsur ile çözümün ardından çıkan yeni güçlüğü karıştırma.
+The apparent gaps between boat routes and landing stages|Yüksek su çizimi tekne yollarının iskeleye ulaşmıyor görünmesini giderir.
+The difficulty walkers had seeing the channels at high tide|Bu ikinci çizimin yarattığı yeni sorundur.
+The cost of printing on transparent material|Baskı malzemesi daha sonra seçilir. Maliyeti belirtilmez.
+The excessive weight of the completed guide|Son ürünün hacmi baştaki şikâyet değildir.
+The need to align views drawn to different scales|Ölçek farkına ilişkin bir sorun bildirilmez.
+
++Tasarım seçeneği|How did the illustrator’s solution differ from the publisher’s proposal?|Halfway between ile overlay sözcüklerinin işaret ettiği iki temsil biçimini ayır.^Bir orta anı seçmek iki ayrı uç görünümü karşılaştırılabilir biçimde saklamaktan farklıdır.
+It preserved two distinct states instead of selecting an intermediate one.|İki ayrı su düzeyi aynı konumlara hizalanarak korunmuştur.
+It replaced the original low-tide image entirely with the high-tide one.|Düşük su çizimi alttaki yaprakta durur.
+It combined two unrelated stretches of coast on a single sheet.|Her iki görüntü aynı körfezi gösterir.
+It removed all fixed landmarks so that readers could choose their own.|İki sabit işaret hizalamaya yardımcı olur.
+It reduced the bulk of the guide by using a single opaque page.|Şeffaf katman vardır ve ürün umulandan hacimlidir.
+
++Yazarın değerlendirmesi|Which assessment best matches the final two sentences?|Did, however vurgusunun kabul edilmiş hangi maliyeti hangi yararla dengelediğini bul.^Değerlendirme fiziksel hacim artışını, kullanıcı farklarının anlaşılmasıyla birlikte ele alır.
+Extra bulk gave readers access to two contrasting perspectives.|Kitap daha hacimlidir ama okur farklı koşullardaki önerileri anlamlandırabilir.
+The new guide removed any need to check the state of the tide.|Hangi durumun geçerli olduğunu bilmek hâlâ önemlidir.
+The publisher’s main concern was met with no trade-off in size.|Yayıncının umduğundan daha hacimli bir ürün ortaya çıkar.
+The overlay mainly served to prove that one group’s advice was wrong.|Farklı koşullardaki önerilerin ikisinin de anlamlı olabileceği gösterilir.
+Neither image was useful until both groups agreed on a single route.|Tek rota üzerinde uzlaşma şartı yoktur.
+
