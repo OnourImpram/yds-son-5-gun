@@ -268,3 +268,93 @@ Indifferent to the result because the first sample was larger|Örneklem büyükl
 Convinced that specifying the hour had no possible effect|Saatin belirlenmesi olası başka açıklamadır.
 Opposed to using different questionnaire versions in future work|Gelecekte farklı sürümler kullanılmasını bizzat önerir.
 
+@R-r10|The catalogue of an exhibition of early photographs credits a studio owner with every image bearing her firm’s stamp. A researcher examining the firm’s wage books found that two assistants were regularly paid for journeys to remote villages. Among their expenses were charges for hiring a cart to carry photographic equipment. On several of the dates in question, the owner was giving public demonstrations in the capital, a full day’s journey away. The evidence makes it difficult to insist that she operated the camera on every occasion. It does not, in the researcher’s view, justify transferring all the village photographs to either assistant. Some negatives are undated, and the person who arranged the lighting need not have been the one who released the shutter. For the moment, the researcher proposes crediting the studio and listing the individuals whose participation can be documented.
+
++Örtük varsayım|What assumption is called into question by the wage books and demonstration dates taken together?|Damganın doğrudan kanıtladığı şeyi ve bundan kişiye ilişkin çıkarılan ek sonucu ayır.^Stüdyo adı kurumsal kaynak gösterebilir. Her fotoğrafı kimin çektiği ayrı bir sorudur.
+The studio stamp identifies who operated the camera each time.|Sahibin uzakta olduğu tarihlerle asistanların ekipman yolculukları, tekil çekim atfını kuşkulu kılar.
+The studio employed assistants to perform paid work.|Ücret defterleri çalışanları ve ödemeleri destekler.
+Some equipment had to be transported to rural locations.|Araç kiralama gideri ekipman taşımasını destekler.
+The owner occasionally appeared before an audience in the capital.|Gösteri tarihleri bunu doğrular.
+Journeys between the capital and the villages took considerable time.|Tam günlük uzaklık kanıtın dayandığı bilgidir.
+
++Kanıtın işlevi|Why does the researcher mention the difference between arranging the lighting and releasing the shutter?|Bir çekime katılmış olmak hangi daha dar görevi kanıtlamayabilir?^Örnek, birlikte yapılan bir işte her katılımcının görevini ayrıca doğrulama gereğini gösterir.
+To distinguish assisting at a shoot from taking the photograph|Çekimde görev almak, deklanşöre hangi kişinin bastığını tek başına belirlemez.
+To prove that the owner always arranged the lights herself|Işık ayarını kimin yaptığı kesinleştirilmez.
+To argue that assistants deserved no recognition at all|Belgelenebilen katılımcıların anılması önerilir.
+To argue that the lighting equipment never left the studio in the capital|Köy çekimlerine ışık taşınmadığını ileri sürmüyor. Görev farkını açıklıyor.
+To date undated negatives by measuring the light in them|Aydınlatma bir iş bölümü örneğidir. Tarihleme yöntemi değildir.
+
+Öneriyi aktarma|Which catalogue entry would best follow the researcher’s proposal for an image known to involve both assistants but with no confirmed camera operator?|Kurgusal kayıtta kesin olarak bilinen katılımcılarla belirsiz görevi ayır.^Kurumsal atıf verilmeli, kanıtlanan katılım korunmalı ve kişisel çekim rolü açık bırakılmalıdır.
+Studio photograph. Both assistants involved, photographer unknown.|Stüdyo kaynağıyla iki katılımcıyı belirtir. Görevi kanıtlanmayan kişiyi fotoğrafçı ilan etmez.
+Photographed by the owner alone, as the stamp conclusively establishes.|Damgayı bireysel çekim kanıtı sayar ve bilinen katılımcıları siler.
+Taken jointly by the two assistants, with no involvement by the studio.|İki kişinin çektiğini kesinleştirir ve kurumsal bağı reddeder.
+Anonymous image with no known connection to the firm.|Bilinen stüdyo bağlantısını da belirsizleştirir.
+Photograph by the assistant responsible for lighting on every village trip.|Işık sorumlusunu kanıtsız olarak her çekimin sahibi yapar.
+
++Kanıtın gücü|Which new document would most directly resolve authorship in the narrow sense of who operated the camera for one particular photograph?|Belirli kareyle belirli fiili aynı belgede gösteren seçeneği ara.^Genel bir görev tanımı yerine tek bir negatifle deklanşöre basan kişiyi eşleyen kayıt gerekir.
+A contemporary log matching the negative number to the named person who made the exposure|Negatif numarası ve çekimi yapan kişi arasında doğrudan bağ kurar.
+A higher-resolution copy of the studio stamp on the print|Damga netleşse de kullanan kişinin görevi belli olmaz.
+A list of assistants eligible to claim travel expenses that year|Seyahat hakkı tek bir fotoğraftaki eylemi göstermez.
+A catalogue giving the owner’s full speaking schedule for another year|Başka yılın takvimi söz konusu kare için doğrudan kanıt sağlamaz.
+A receipt for the purchase of a second camera by the firm|Cihaz sayısı onu kullanan kişiyi belirlemez.
+
+@R-r11|A council offered a free bicycle repair service on the first Saturday of each month. The first few sessions drew long queues, and the organisers began issuing numbered tickets at the door. By autumn the average waiting time among those who had their bicycles repaired had fallen by half. In a report to the council, a volunteer included a second observation. At the last three sessions all available tickets had been taken within twenty minutes, and later arrivals had been turned away. No record was kept of how long these people had travelled or whether they eventually found help elsewhere. The shorter wait was real for the customers included in the figures, the volunteer wrote. Whether the service had become easier to obtain was another matter.
+
+Ölçümün paydası|Whose waiting times were included in the reported average?|Among those who ifadesinin hangi grubu sınırlandırdığını bul.^Hizmete başvuranlar ile bisikleti gerçekten tamir edilenlerin aynı küme olduğunu varsayma.
+People whose bicycles were actually repaired|Ortalama, bisikleti tamir edilen müşterilerin bekleme sürelerinden alınmıştır.
+Everyone who arrived during the twenty minutes after opening|Ölçütün kapıdan giriş zamanı olduğu söylenmiyor.
+All residents who needed help with a bicycle that month|Hizmet ihtiyacı olan tüm sakinlere ilişkin veri yoktur.
+Only the people who were refused tickets|Geri çevrilenler hizmet alanların dışında kalır.
+Anyone who obtained repairs at another workshop|Başka yerde yardım alıp almadıkları dahi bilinmez.
+
++Ayrıntı ve kapsam|What was observed at each of the last three sessions?|Tüm oturumlarla son üç oturum arasındaki kapsam farkını koru.^Twenty minutes biletlerin tükenme süresini anlatır. Her bir tamirin süresini göstermez.
+The supply of tickets was exhausted within twenty minutes.|Son üç oturumda mevcut biletlerin tamamı yirmi dakika içinde alınmıştır.
+Each bicycle was repaired in no more than twenty minutes.|Yirmi dakika tamir süresi değildir.
+The number of volunteers doubled before the doors opened.|Gönüllü sayısındaki değişim belirtilmez.
+Everyone who arrived late was helped at a nearby workshop.|Başka yerden yardım alınıp alınmadığı bilinmiyor.
+The service began running every Saturday instead of once a month.|Aylık sıklığın değiştiğine dair bilgi yoktur.
+
++Karşılaştırmaya ek veri|Which additional measure would most directly address the volunteer’s concern about access?|Bekleme süresine dâhil edilmeyen kişileri de kapsayan bir oran ara.^Yardım arayanlar içinde gerçekten hizmet alabilenlerin payı erişim sorusuna bekleme süresinden daha doğrudan yanıt verir.
+The share of all arrivals obtaining repairs before and after ticketing began|Hizmet arayanlar içindeki karşılanma oranı iki dönemde geri çevrilenleri de hesaba katar.
+The average time spent repairing each bicycle that was accepted|Yine yalnız kabul edilmiş bisikletleri kapsar ve erişemeyenleri görünmez bırakır.
+The number of tickets of each colour printed each month, whether issued or not|Basılmış biletin kime ulaştığı ve tamirle sonuçlanıp sonuçlanmadığı bu sayıdan çıkmaz.
+The average cost of spare parts used in the jobs completed during each session|Tamamlanan işlerin parça maliyeti hizmet alamayanları hesaba katmaz.
+The most common type of repair among customers served in autumn|Hizmet alanların arıza türü, dışarıda kalanların oranını göstermez.
+
++Eleştirel okuma|Which headline would the volunteer have the strongest grounds for challenging?|Doğrudan bildirilen değişimle tüm başvuranlara yayılan güçlü sonucu ayır.^Ölçülen ortalama sadece tamiri gerçekleşenleri içeriyor. Bu veri herkese erişim artışı anlamına gelmez.
+Shorter waits prove the repair service is now easier for everyone to obtain|Herkes için erişim kolaylığı, geri çevrilenlerin varlığı ve eksik kayıtlarla doğrulanamaz.
+Average wait halves among customers receiving repairs|Mevcut ortalamanın kapsamını doğru korur.
+Late arrivals turned away as repair tickets run out|Son oturumlarda bildirilen durumu yansıtır.
+Volunteer raises question about access to free repairs|Gönüllünün gündeme getirdiği çekinceyi aktarır.
+Information missing on whether rejected visitors found help elsewhere|Başka yerden yardım alınıp alınmadığının kaydedilmediği belirtilir.
+
+@R-r12|A landscape architect asked residents to draw the route they took through a public garden. Most sketches straightened the winding path past the pond and made the short stretch beside the entrance gate unusually long. The architect’s assistant suggested replacing the sketches with satellite images, which would allow distances to be measured accurately. The architect agreed to use the images for estimating the quantity of paving required. For deciding where to put signs, however, she kept the sketches. Interviews suggested that visitors were seldom in doubt beside the pond, where there was only one path, but often hesitated at the gate, where three paths met behind a hedge. What the sketches exaggerated, she suspected, might be the attention a stretch of path demanded rather than the time it took to walk it.
+
+Ana düşünce|What is the architect’s main reason for retaining both kinds of representation?|Döşeme malzemesi hesabı ile yönlendirme kararının hangi bilgi türüne ihtiyaç duyduğunu karşılaştır.^Fiziksel uzunluğu güvenilir gösteren temsil ile kullanıcı deneyimine ipucu veren temsil farklı amaçlara hizmet eder.
+Each can inform a different decision about the garden.|Uydu görüntüsü ölçüme, kullanıcı çizimleri yönlendirme ihtiyacını araştırmaya yardımcı olur.
+The sketches and photographs independently confirmed the same distances.|Çizimlerde kısa bölüm uzamış ve kıvrımlı bölüm düzelmiştir.
+She needed to choose one permanently before consulting residents.|İki kaynak birlikte kullanılmıştır. Sakinlere zaten soruldu.
+Each representation was equally unreliable for estimating paving costs.|Malzeme hesabında uydu görüntüleri tercih edilir.
+The signs had to reproduce every detail of the residents’ drawings.|Çizimlerin tabelalara kopyalanması amaçlanmaz.
+
+Ayrıntı ve karşıtlık|Why did visitors reportedly hesitate more near the gate than near the pond?|Yol uzunluğu yerine seçenek sayısına ve görüş koşullarına bak.^Görüşmelerde belirtilen fark, tek güzergâh ile çitin arkasında birleşen üç yol arasındadır.
+They had to choose between three paths behind a hedge.|Girişte çitin arkasındaki üç yol karar gerektirir. Gölet yanında tek yol vardır.
+The entrance section was physically the longest part of the route.|O kısım gerçekte kısa, çizimde uzundur.
+They were asked to stop and measure the width of the gate.|Ziyaretçilere böyle bir ölçüm görevi verilmedi.
+The pond could not be seen from any part of the garden.|Göletin hiçbir yerden görülmediği ileri sürülmez.
+Paving work had already blocked the single path at the pond.|Döşeme için malzeme tahmini var. Kapanmış bir yol belirtilmiyor.
+
++Hipotezin sınanması|Which finding would most clearly support the architect’s explanation of the exaggerated section?|Fiziksel mesafeyi sabit tutarken karar güçlüğü değişirse çizimde ne beklersin?^Yön bulmak kolaylaştığında aynı uzunluktaki bölüm daha az abartılı çiziliyorsa dikkat açıklaması destek kazanır.
+After signs went up at the unchanged gate, hesitation fell and sketches came closer to scale.|Fiziksel bölüm sabit kalır. Tereddütle birlikte çizimdeki abartının azalması açıklamayla uyumludur.
+Lengthening a path by moving the gate led visitors to take longer and draw it longer.|Gerçek uzunluk da değiştiği için dikkat etkisi ayrılamaz.
+The satellite images were sharper when taken on a clear day.|Görüntü keskinliği kullanıcı dikkatini sınamaz.
+Residents who never entered the garden could not draw any of its routes.|Güzergâhı bilmeyenler, girişteki abartının nedenini ayırt ettirmez.
+Several sketches showed the same gate in two different colours.|Renk farkı, uzunluk algısıyla karar güçlüğü arasındaki bağı sınamaz.
+
++Yazarın kesinlik düzeyi|What is the force of “she suspected” in the final sentence?|Doğrudan gözlenen çizim örüntüsüyle ona verilen açıklamayı ayır.^İfade, dikkat yorumunun eldeki gözlemlere uyan fakat henüz kesinleşmemiş bir açıklama olduğunu bildirir.
+It presents the link between attention and apparent length as a tentative explanation.|Dikkat ile çizilen uzunluk arasındaki bağ henüz sınanması gereken bir yorumdur.
+It implies that residents deliberately falsified their sketches.|Kasıtlı yanıltma suçlaması yapılmaz.
+It confirms that walking time had been measured for every participant.|Herkese ait yürüyüş süresi verisi yoktur.
+It withdraws the proposal to use images for measuring distances.|Malzeme hesabında fotoğrafların kullanımı değişmez.
+It shows that the assistant had already disproved the value of interviews.|Görüşmeler açıklamaya katkı verir. Çürütüldükleri söylenmez.
+
