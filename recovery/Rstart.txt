@@ -1,0 +1,154 @@
++Sıfatın edatla kullanımı|The council agreed to lease the hall to the choir, but the agreement would take effect only if the roof passed a safety inspection. The lease was therefore ---- on the outcome of the inspection.|Only if ile başlayan koşulun kira sözleşmesi açısından ne anlama geldiğini düşün.^Koşulu ikinci cümlede bir sıfat ve on edatıyla ifade et.
+contingent|Contingent on, bir sonucun başka bir koşulun gerçekleşmesine bağlı olduğunu bildirir.
+intent|Intent on, bir işi yapmaya kararlı olmayı anlatır. Sözleşmeye niyet yüklenemez.
+incumbent|Incumbent on, bir yükümlülüğün kime düştüğünü belirtir. Denetim sonucu yükümlü taraf olamaz.
+wasted|Wasted on, bir çabanın değerini bilemeyecek birine harcanmasını anlatır.
+keen|Keen on, bir şeye duyulan ilgi ya da isteği belirtir. Burada geçerlilik koşulu aranıyor.
+
+Yarar ve maliyet|A new loom would save the workshop about £900 a year in labour, but the annual fee for servicing it alone would be £1,200. Even before the purchase price was taken into account, the costs would ---- the savings.|İki tutarı aynı dönem için karşılaştır. Satın alma bedelini hesaba katmana gerek yok.^İkinci tutar birinciden 300 sterlin fazla. Boşluk maliyetlerin tasarrufa göre büyüklüğünü göstermeli.
+outweigh|Outweigh the savings, maliyetlerin elde edilecek tasarruftan daha ağır bastığını anlatır.
+match|Match iki tutarın eşit olması anlamına gelirdi.
+justify|Maliyetin tasarrufu haklı çıkarması, beklenen ekonomik değerlendirmeyi tersine çevirir.
+fall short of|Bu öbek maliyetleri tasarrufun altına indirir. Verilen tutarlar aksini gösteriyor.
+account for|Account for the savings, tasarrufun kaynağını açıklardı. Tasarrufu sağlayan unsur iş gücündeki azalmadır.
+
++Kararı yeniden değerlendirme|After hearing the appeal, the panel found no grounds for changing the referee’s ruling. It voted to ---- the decision, so the result of the match stood.|Sonucun değişmeden kalması karar açısından ne ifade ediyor?^İtiraz bir üst kurulda görüşülmüş. Kurulun önceki karara ne yaptığına odaklan.
+uphold|Uphold a decision, bir kararı inceleme sonunda geçerli sayıp yürürlükte tutmaktır.
+overturn|Overturn, kararı bozmak anlamına gelir. Maçın sonucu korunmuş.
+defer|Defer, kararı ileri bir tarihe ertelemektir. Karar zaten alınmış ve itiraz sonuçlanmış.
+amend|Amend, kararın içeriğinde değişiklik gerektirir. Kurul değişikliğe gerek görmemiş.
+contest|Contest, kararın doğruluğuna itiraz etmektir. İtirazı değerlendiren kurul bu eylemi üstlenmiyor.
+
+-Sıklık belirten zarf|For two months the sound recorder on the cliff worked only ----. It sometimes ran for days without a break, then stopped for no apparent reason and resumed at unpredictable intervals.|Cihazın ne sıklıkla ve ne kadar düzenli çalıştığını izle.^Aralıksız çalışan dönemlerin arasına öngörülemeyen kesintiler giriyor.
+sporadically|Sporadically, belirli bir düzene bağlı olmadan ara sıra gerçekleşen bir durumu anlatır.
+continuously|Continuously kesintisizlik bildirir. Cihaz zaman zaman durmuş.
+punctually|Punctually, beklenen zamanda gerçekleşen bir işi anlatır. Yeniden başlama zamanları öngörülemiyor.
+simultaneously|Simultaneously iki olayın aynı anda gerçekleşmesini gerektirir. Karşılaştırılan ikinci bir olay yok.
+permanently|Permanently kalıcı bir durum bildirir. Cihazın çalıştığı ve durduğu dönemler birbirini izliyor.
+
+Fiilin etki yönü|The protective coating made the chart easier to clean, yet the glare it produced under the gallery lights tended to ---- the legibility of the smaller labels. Visitors had to lean sideways to read them.|Yet ile başlayan bölümün ardından ziyaretçilerin davranışını değerlendir.^Legibility okunabilirlik demektir. Yansımayı aşmak için konum değiştirmek gerekmiş.
+impair|Impair the legibility, etiketleri okumayı güçleştiren etkiyi karşılar.
+enhance|Enhance okunabilirliğin arttığını düşündürür. Ziyaretçilerin zorlanmasıyla uyuşmaz.
+assess|Assess, bir özelliği değerlendirmek anlamına gelir. Yansıma değerlendirme yapan bir özne olamaz.
+preserve|Preserve mevcut okunabilirliğin korunduğunu anlatır. Küçük etiketler artık zor okunuyor.
+restore|Restore, daha önce kaybedilen okunabilirliğin geri kazanılmasını gerektirir.
+
++Soruna müdahale|Only one of the orchestra’s last forty concerts had featured a work by a living composer. To ---- this imbalance, the director reserved a third of next season’s programme for new commissions.|Yeni sezon için alınan karar önceki dağılımı hangi yönde değiştiriyor?^Bir dengesizliği fark etmekle onu gidermek için düzenleme yapmak arasındaki farkı ara.
+redress|Redress an imbalance, dengesizliği gidermek üzere düzeltici bir adım atmaktır.
+perpetuate|Perpetuate, dengesizliğin sürmesine yol açardı. Yeni besteler için daha geniş yer ayrılıyor.
+quantify|Quantify, oranı sayısal olarak belirlemektir. Önceki sezonun sayıları zaten verilmiş.
+disguise|Disguise sorunu gizlemeyi anlatır. Programın içeriği fiilen değiştiriliyor.
+exaggerate|Exaggerate, dengesizliği olduğundan büyük göstermektir. Müdahalenin amacı bu değil.
+
+Öbek fiilde aşamalı değişim|The stationery supplier will ---- its plastic folders over the next three years. It will discontinue two sizes each year until only the cardboard range remains.|Üç yıla yayılan işlemin sonunda hangi ürünler kalıyor?^Her yıl birkaç boyun satıştan kaldırılması, tüm ürün grubunun kademeli olarak kaldırılmasıyla sonuçlanacak.
+phase out|Phase out bir ürünü ya da uygulamayı aşama aşama kullanımdan kaldırmaktır.
+bring out|Bring out bir ürünü piyasaya sunmaktır. Burada ürünler satıştan çekiliyor.
+stock up on|Stock up on, ileride kullanmak için stok biriktirmeyi anlatır.
+branch out into|Branch out into, yeni bir faaliyet ya da ürün alanına girmektir. Plastik dosyalar zaten satılıyor.
+make up for|Make up for bir kaybı veya eksiği telafi etmektir. Plastik dosyalar telafi edilecek bir kayıp olarak sunulmuyor.
+
+Kanıtın gücü|The nest was empty, and fresh tracks led from it to a fox’s den. The team regarded predation by a fox as a ---- explanation, while stressing that no one had seen what happened to the eggs.|İzlerin sağladığı desteği gözlem sınırıyla birlikte düşün.^Bulgu bir açıklamayı makul kılıyor. Olayı doğrulayacak doğrudan gözlem bulunmuyor.
+plausible|Plausible, eldeki ipuçlarıyla bağdaşan ve akla yatkın bir açıklamayı niteler.
+conclusive|Conclusive, açıklamanın tartışmayı kesin olarak sonlandırdığını bildirir. Ekip bu kesinliği vermiyor.
+groundless|Groundless, açıklamanın dayanağı bulunmadığını ima eder. Taze izler bir ipucu.
+far-fetched|Far-fetched, açıklamanın zorlama olduğunu belirtir. İzler yuvadan tilkinin inine uzanıyor.
+contradictory|Contradictory, açıklamanın kendi içinde tutarsız olduğunu düşündürür. Verilen bilgiler böyle bir çatışma içermiyor.
+
+-Oylama sonucu|At the first meeting the jurors were sharply divided. By the final ballot, however, all twelve had voted for the same entry. Their decision was ----.|İlk görüşleri son oylamayla karıştırma.^Son turda on iki üyeden kaçının farklı yönde oy verdiğini belirle.
+unanimous|Unanimous, bütün üyelerin aynı yönde oy vererek aldığı kararı niteler.
+tentative|Tentative, değişebilecek geçici bir karar demektir. Metin son oylamadaki görüş birliğini vurguluyor.
+arbitrary|Arbitrary, kararın bir ölçüte dayanmadan alındığını ima eder. Kararın gerekçeleri verilmemiş.
+inconclusive|Inconclusive, kesin bir sonuca varılamadığını bildirir. Bir eser üzerinde anlaşılmış.
+binding|Binding, karara uyma zorunluluğu getirir. Oylamanın hukuki etkisi ele alınmıyor.
+
+Duygu ve tutum|Several apprentices privately described faults in the training scheme, yet none would discuss them in front of the supervisor. Their ---- to speak in her presence diminished once she promised that comments would have no bearing on their assessments.|Çırakların özel konuşmada ve amirin yanında nasıl davrandığını karşılaştır.^Değerlendirmelerin etkilenmeyeceği güvencesi, konuşma önündeki engeli azaltıyor.
+reluctance|Reluctance to speak, kişinin konuşmakta gösterdiği çekingenliği ya da isteksizliği anlatır.
+eagerness|Eagerness güçlü istek bildirir. Başlangıçta kimse amirin yanında konuşmuyor.
+obligation|Obligation bir görevin zorunlu olduğunu gösterir. Konuşma mecburiyeti belirtilmemiş.
+permission|Permission bir yetkili tarafından verilen izindir. Güvence izin kapsamını daraltmıyor.
+capacity|Capacity konuşabilme yetisini anlatır. Çıraklar konuyu kendi aralarında aktarabiliyor.
+
++Ölçütleri uygulama|For a fabric to earn the label, it had to withstand repeated washing, prolonged exposure to light and a series of abrasion tests. Only two of the fifty samples met these ---- requirements.|Kaç ayrı koşul arandığına ve kaç numunenin bunları karşılayabildiğine bak.^Sıfat, koşulları yerine getirmenin güçlüğünü ifade etmeli.
+stringent|Stringent requirements, karşılanması güç, sıkı koşullar anlamına gelir.
+lenient|Lenient, koşulların fazla talepkâr olmadığını düşündürür. Çok az örnek başarılı olmuş.
+optional|Optional isteğe bağlı koşulları niteler. Had to, etiket için zorunluluk bildiriyor.
+vague|Vague belirsizlik bildirir. Metin farklı dayanıklılık sınamalarını tek tek sayıyor.
+mutually exclusive|Birbirini dışlayan koşulların tümünü aynı numune karşılayamazdı. İki numune hepsini geçmiş.
+
+-Eylemin zamanı|Two weeks before the planned opening in April, the site was still waterlogged, so the organisers decided to ---- the outdoor exhibition until June. They kept the same venue and invited all the original exhibitors.|Nisan ve haziran arasındaki ilişkiyi, etkinliğin yeriyle ilgili bilgiyle birlikte değerlendir.^Until June, kararın zaman boyutunu gösteriyor. Serginin yapılmasından vazgeçilmemiş.
+postpone|Postpone, planlanmış bir etkinliği daha ileri bir tarihe ertelemektir.
+bring forward|Bring forward bir etkinliği daha erken bir tarihe alır. Haziran nisandan sonra gelir.
+relocate|Relocate, yer değişikliği gerektirir. Etkinlik aynı yerde yapılacak.
+prolong|Prolong başlamış bir etkinliğin süresini uzatır. Nisan ayında sergi henüz açılamamış.
+abandon|Abandon, plandan vazgeçmeyi anlatır. Katılımcılar haziran için yeniden davet edilmiş.
+
+Soyut ve somut sonuç|For years, residents had heard promises of better access to the beach. The new ramp was the first ---- sign of progress, something they could see and use for themselves.|Virgülden sonraki açıklamanın hangi özelliği tanımladığını düşün.^Rampanın görülüp kullanılabilmesi, daha önceki sözlerle arasındaki ayrımı kuruyor.
+tangible|Tangible sign, ilerlemenin doğrudan gözlenebilen somut bir belirtisidir.
+remote|Remote, uzaklık ya da düşük olasılık bildirir. Rampa artık kullanıma açık.
+verbal|Verbal sözel bir ifadeye işaret eder. Yeni gelişme fiziksel bir düzenleme.
+misleading|Misleading, işaretin yanıltıcı olduğu anlamına gelir. Rampa gerçekten kullanılabiliyor.
+subtle|Subtle, fark edilmesi güç ince bir belirtiyi niteler. Açıklama somut kullanımı öne çıkarıyor.
+
++Karşıt mali etkiler|A rise in wool prices increased the farm’s income by £4,000. Higher feed bills ---- the gain almost entirely, leaving the farm just £150 better off than the previous year.|Brüt artışla çiftliğin elinde kalan tutarı karşılaştır.^Almost entirely, ek giderlerin kazancı hangi ölçüde dengelediğini gösteriyor.
+offset|Offset the gain, giderlerin kazancın etkisini dengelemesi demektir. Küçük bir net kazanç kalmış.
+magnified|Magnify, kazancın etkisini büyütürdü. Net artış brüt artışın çok altında.
+generated|Generate, kazancı ortaya çıkarmaktır. Gelir artışı yün fiyatlarından kaynaklanmış.
+anticipated|Anticipate, bir gelişmeyi önceden öngörmektir. Yem giderleri beklenti kuramaz.
+exceeded|Exceed, artan giderlerin kazancı aştığını anlatırdı. Çiftlik hâlâ 150 sterlin önde.
+
+Öbek fiil ve nesne|The review praised the whole cast but ---- the youngest actor for special mention, devoting an entire paragraph to her performance.|Bütün oyunculara yöneltilen övgü ile bir oyuncuya ayrılan alanı karşılaştır.^For special mention ifadesi, oyunculardan birine ayrıca dikkat çekildiğini bildirir.
+singled out|Single someone out for special mention, birini gruptan ayırıp özellikle anmaktır.
+passed over|Pass someone over, birini göz ardı etmek ya da atlamaktır. Oyuncuya bir paragraf ayrılmış.
+wrote off|Write someone off, kişiden umudu kesmek ya da onu başarısız saymaktır.
+stood in for|Stand in for, birinin yerine geçip görevini üstlenmektir. Değerlendirme yazısı bir oyuncunun yerine geçemez.
+parted with|Part with, elindeki bir şeyden ayrılmak anlamına gelir. Yazı oyuncuyu özel olarak anıyor.
+
+İki kayıt arasındaki ilişki|The meter showed that the pottery had used 820 units of electricity, whereas the bill listed 1,280. The owner asked the supplier to investigate the ---- before she paid.|İki sayının aynı tüketimi gösterip göstermediğini kontrol et.^Ölçümle fatura kaydı arasındaki tutarsızlık araştırılacak.
+discrepancy|Discrepancy, aynı olguyu göstermesi beklenen iki kayıt arasındaki uyuşmazlıktır.
+coincidence|Coincidence, rastlantı sonucu ortaya çıkan bir örtüşmeyi düşündürür. Tutarlar farklı.
+surplus|Surplus ihtiyaçtan fazla bir miktar bulunduğunu belirtir. İhtiyaç miktarı verilmemiş.
+fluctuation|Fluctuation, zaman içinde yükselip düşen değerler gerektirir. Aynı dönem iki ayrı kayıtta gösteriliyor.
+instalment|Instalment taksit anlamına gelir. Faturanın bölünerek ödeneceğine dair bilgi yok.
+
++Bilginin kaynağı|The two teams worked in different towns, had never been in contact and had not seen each other’s sketches. They appear to have arrived at virtually the same design ----.|Ekipler arasındaki bilgi akışıyla tasarımların benzerliğini birbirinden ayır.^Birbirinin çizimlerini görmeden aynı sonuca ulaşan iki ekibin çalışma ilişkisi soruluyor.
+independently|Independently, ekiplerin birbirinden bağımsız olarak aynı tasarıma ulaştığını belirtir.
+jointly|Jointly, tasarımın birlikte geliştirildiğini düşündürür. Ekipler birbirinin çizimlerini görmemiş.
+simultaneously|Simultaneously, sonuca aynı anda varıldığını bildirir. Çalışmaların bitiş tarihleri bilinmiyor.
+deliberately|Deliberately, ekiplerin bilerek aynı tasarımı hedeflediğini ima eder. Böyle bir ortak amaç verilmiyor.
+reluctantly|Reluctantly, ekiplerin isteksizliğine işaret eder. Tutumları hakkında bilgi yok.
+
+Sıfat ve tamamlayıcı|The boards nearest the damp wall had bent out of shape within weeks. The carpenter replaced them with a type of timber that was less ---- to warping in humid conditions.|Malzeme değişiminden beklenen sonucu ve to edatından sonraki olumsuz etkiyi düşün.^Less, yeni tahtalarda eğilme eğiliminin azalması gerektiğini gösteriyor.
+susceptible|Susceptible to warping, eğilmeye yatkın olmayı anlatır. Less bu yatkınlığın azalmasını sağlar.
+resistant|Less resistant to warping, yeni tahtaların daha kolay eğileceğini söyler.
+immune|Less immune to warping, malzemenin eğilmeye karşı korumasını azaltır.
+indifferent|Indifferent to, önemsememe ya da etkilenmeme anlatır. Less ile birlikte gereken etkinin tersine gider.
+beneficial|Beneficial to, bir şey için yararlı olmayı anlatır. Aranan özellik malzemenin neme nasıl tepki verdiğidir.
+
++Merkezî ve ikincil bilgi|The study asked how often families shared an evening meal. The colour of the plates, though meticulously recorded, was ---- to that question, so the authors moved the relevant table to an appendix.|Veri toplama titizliğiyle verinin araştırma sorusuna katkısını ayrı değerlendir.^Ek tabloya taşınan bilgi, ana soruyu doğrudan yanıtlamakta sınırlı rol oynuyor.
+peripheral|Peripheral to, bir konunun merkezinde yer almayan ikincil bir ayrıntıyı niteler.
+integral|Integral to, ana sorunun ayrılmaz bir parçası olmayı anlatır. Tabak rengi yemek sıklığını belirlemiyor.
+equivalent|Equivalent to, iki şeyin aynı değerde ya da anlamda olduğunu söyler. Renk ve sıklık ayrı değişkenler.
+contrary|Contrary to, bir görüşle çelişmeyi gerektirir. Burada sınanan bir iddia verilmemiş.
+indispensable|Indispensable to, o bilgi olmadan sorunun yanıtlanamayacağını belirtirdi.
+
+-Etkiyi sınırlandırma|To ---- food waste in the canteen, the cooks began serving smaller portions and inviting diners to ask for a second helping if they were still hungry.|Porsiyonu küçültmekle yeniden yemek alabilme seçeneğinin ortak amacını düşün.^İlk tabakta yenmeden kalabilecek miktar azaltılıyor.
+curb|Curb food waste, gıda israfını sınırlamak ya da azaltmaktır.
+measure|Measure, israf edilen miktarı ölçmektir. Tartma veya sayma işlemi tarif edilmiyor.
+conceal|Conceal, mevcut israfı gizlemeyi anlatır. Uygulama servis edilen miktarı değiştiriyor.
+predict|Predict, gelecekteki israf miktarını tahmin etmektir. Metin bir servis düzenlemesini anlatıyor.
+tolerate|Tolerate israfı hoş görmeyi ifade eder. Aşçılar sorunu azaltacak bir önlem almış.
+
+İsimle kullanılan fiil|Many visitors assumed that only professional musicians could borrow instruments from the library. To ---- this misconception, the staff displayed a notice stating that any member could borrow one, even a complete beginner.|İlandaki bilgiyle ziyaretçilerin varsayımını karşılaştır.^İlan yanlış inancın içeriğine doğrudan karşılık veriyor. Fiil bu inancı ortadan kaldırma amacını yansıtmalı.
+dispel|Dispel a misconception, yanlış bir kanıyı gidermek anlamına gelir.
+reinforce|Reinforce, yanlış kanıyı güçlendirirdi. İlan yeni başlayanları da kapsıyor.
+exploit|Exploit, yanlış kanıdan yarar sağlamaktır. Görevliler kanıyı düzeltmeye çalışıyor.
+trace|Trace, yanlış kanının kaynağını bulmak anlamına gelir. İlan köken araştırmıyor.
+overlook|Overlook, bir durumu gözden kaçırmaktır. Görevliler yanlış anlaşılmayı fark etmiş.
+
++Yaklaşık hesap|As a rough ----, the catering manager allowed one large tray of fruit for every twenty guests. She adjusted the amount once she knew the age range and how long the event would last.|İlk hesabın sonraki bilgilerle değiştirilebilmesi hangi tür bir ölçüte işaret ediyor?^Rough ve adjusted, ilk aşamada kolayca uygulanabilen yaklaşık bir kural arandığını gösteriyor.
+rule of thumb|A rule of thumb, hızlı bir tahmin için deneyime dayanan pratik kuraldır.
+point of contention|A point of contention, tarafların anlaşamadığı bir konudur. Bir görüş ayrılığı anlatılmıyor.
+matter of principle|A matter of principle, ilkesel bir tutumu ifade eder. Miktar koşullara göre değiştiriliyor.
+turn of events|A turn of events, olayların beklenmedik biçimde gelişmesidir. Burada planlama için bir oran var.
+margin of error|A margin of error, bir tahmindeki olası sapma payıdır. Verilen oran hesabın kendisidir.
+
