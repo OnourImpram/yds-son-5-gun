@@ -24,6 +24,8 @@ Bu komut birim testlerini, statik derlemeyi ve ortaya çıkan paketin denetimini
 
 [Tarayıcı doğrulama iş akışı](../.github/workflows/browser-verify.yml), ana daldaki uygulama, içerik veya tarayıcı testi değişikliklerinde çalışır. Önce depodaki çevrimdışı paket kimliğinin yayında görünmesini bekler. Ardından temiz Chromium bağlamlarıyla [kullanıcı akışlarını](../scripts/browser-smoke.mjs) sınar. Gerçek hesap, parola veya özel kullanıcı verisi kullanmaz. Sonuç ve ekran görüntüleri GitHub Actions içinde 30 gün saklanır. İş akışı Actions ekranından elle de başlatılabilir. [Son doğrulama kaydı](dogrulama.md)
 
+Pull request açıldığında aynı senaryolar [yayın öncesi doğrulamada](../.github/workflows/verify.yml) derlenmiş `dist` klasörüne karşı da çalışır. Geçici sunucu yalnız `127.0.0.1` üzerinde açılır. Böylece teklif edilen sürüm gerçek Chromium ile, ana dal ve canlı site değiştirilmeden sınanır. Kontrolün geçmesi üretim e-posta teslimini veya kullanıcı hesabı açılışını doğrulamaz.
+
 ## Veritabanı ve tarayıcı bağlantısı
 
 Bu sürüm için ayrılmış Supabase projesinde hesap tabloları ve RPC işlevleri kurulmuştur. Yeni ve boş bir projeye kurulum yapılacaksa yetkili operatör önce temel şemayı, sonra profil ve ilerlemeyi aynı işlemde kaydeden işlevi uygular. Bu SQL dosyaları ilk kurulum içindir. [Temel hesap şeması](../backend/yds_accounts_v1.sql) · [Birlikte kaydetme işlevi](../backend/yds_save_pair_v1.sql)

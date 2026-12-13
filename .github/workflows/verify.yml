@@ -10,6 +10,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,3 +26,36 @@ jobs:
             echo 'GENERATED_OFFLINE_MANIFEST_END'
             exit 1
           fi
+      - name: Install browser test dependency for the proposed release
+        if: github.event_name == 'pull_request'
+        run: npm install --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright@1.66.0
+      - name: Install Chromium for the proposed release
+        if: github.event_name == 'pull_request'
+        run: npx playwright install --with-deps chromium
+      - name: Test the proposed release in a real browser before publication
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_URL: http://127.0.0.1:8080/yds90/
+          BROWSER_PREVIEWS: '1'
+        run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 --directory dist > /tmp/yds90-preview-server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID"' EXIT
+          node --input-type=module <<'NODE'
+          for(let attempt=0;attempt<30;attempt++) {
+            try {
+              if((await fetch(process.env.BASE_URL)).ok)process.exit(0);
+            } catch {}
+            await new Promise(resolve=>setTimeout(resolve,250));
+          }
+          throw Error('The release preview did not start');
+          NODE
+          node scripts/browser-smoke.mjs
+      - name: Preserve preview browser evidence
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v5
+        with:
+          name: yds90-preview-browser-results
+          path: browser-results/
+          retention-days: 30
+          if-no-files-found: ignore

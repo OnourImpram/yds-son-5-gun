@@ -2385,6 +2385,76 @@ ol.week-bars { height:auto; margin:12px 0; padding:0; list-style:none; }
 .word-back details details { margin-left:12px; }
 .word-back p[lang="en"] { font:1.08rem/1.6 Georgia,"Times New Roman",serif; }
 
+/* Retrieval and self-assessment */
+.recall-buttons { display:flex; flex-wrap:wrap; gap:9px; }
+.recall-buttons .btn { flex:1 1 auto; min-width:0; max-width:100%; }
+.retrieval input,.retrieval textarea,.repair-reflection textarea { font-weight:400; }
+.retrieval+.form-hint,.rate .form-hint { margin-top:7px; }
+.word-face,.word-back,.lesson-recall,.check-answer { scroll-margin-block:1rem; }
+:is(.word-face,.word-back,.lesson-recall,.check-answer):focus-visible {
+  outline:2px solid var(--teal); outline-offset:4px; border-radius:8px;
+}
+.word-back>strong { font-size:1.18rem; color:var(--dark); }
+.word-panel .grade { flex:1 1 105px; font-weight:600; }
+.word-panel .grade.primary { background:var(--teal); border-color:var(--teal); }
+.lesson-recall {
+  margin:24px 0 17px; padding:clamp(15px,2.4vw,24px);
+  border-radius:14px; border:1px solid #c9ddd2; background:#f3f8f4;
+}
+.lesson-recall .eyebrow { color:var(--teal); margin-bottom:6px; }
+.lesson-recall h2 { font-size:1.28rem; }
+.lesson-recall .check-prompt {
+  font:1.15rem/1.65 Georgia,"Times New Roman",serif; white-space:pre-line;
+  color:var(--ink); max-width:66ch; margin:15px 0; text-wrap:wrap;
+}
+.lesson-recall .recall-buttons,.lesson-recall>small,.lesson-recall .form-hint { margin-top:12px; }
+.lesson-recall>small { display:block; }
+.lesson-recall .check-answer { border-top:1px solid #c9ddd2; }
+.lesson-recall .check-answer h3 { color:var(--dark); font-size:1rem; }
+.lesson-recall .check-draft { margin-top:12px; white-space:pre-wrap; }
+.lesson-recall.check-due p { margin-top:8px; }
+.lesson-material>summary { padding-block:10px; color:var(--teal); }
+.lesson-material[open]>summary { margin-bottom:9px; }
+.lesson-open time { font-variant-numeric:tabular-nums; }
+
+/* Learner-selected error causes, private notes and confidence by group */
+.repair-recipe:not(:empty) {
+  margin-top:12px; padding:12px 14px; border-radius:8px; background:#f0f6f0;
+  border-left:3px solid #75a58e; font-size:.92rem;
+}
+.repair-recipe p { margin-top:4px; }
+.repair-reflection { display:block; margin-top:13px; color:var(--body); font-size:.88rem; font-weight:600; }
+.repair-reflection small { font-weight:400; font-size:.81rem; }
+.confidence-panel {
+  display:grid; gap:7px 26px; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); align-items:start;
+  padding-bottom:23px; margin-bottom:22px; border-bottom:1px solid var(--line);
+}
+.confidence-table {
+  grid-area:1/2/4/3; width:100%; table-layout:fixed; border-collapse:collapse;
+  font-size:.92rem; font-variant-numeric:tabular-nums;
+}
+.confidence-table caption {
+  text-align:left; font-size:.82rem; font-weight:600; margin-bottom:6px; color:var(--muted);
+}
+.confidence-table th,.confidence-table td { padding:8px 10px; text-align:right; border-bottom:1px solid var(--line); }
+.confidence-table th:first-child { text-align:left; }
+.confidence-table thead th { background:#eef4ee; color:var(--dark); font-size:.85rem; }
+.confidence-actions { display:flex; flex-wrap:wrap; column-gap:14px; }
+.confidence-actions .linkbtn { text-align:left; }
+.history-group {
+  display:flex; align-items:center; flex-wrap:wrap; gap:4px 14px; grid-column:1/-1;
+  padding:10px 14px; background:#f0f6f0; border-radius:9px; font-size:.9rem;
+}
+.history-group p { flex:1 1 260px; }
+.intention {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
+  gap:3px 15px; margin-top:9px; overflow-wrap:anywhere;
+}
+.intention p { font-size:.93rem; flex:1 1 260px; min-width:0; }
+.intention p .icon { color:var(--teal); margin-inline:3px; }
+.intention .linkbtn { text-align:left; }
+#intention-form .fields { margin-top:15px; }
+
 @media (max-width:1120px) {
   .feature-content { width:66%; }
   .study-mark { right:0; width:36%; }
@@ -2413,6 +2483,10 @@ ol.week-bars { height:auto; margin:12px 0; padding:0; list-style:none; }
 }
 @media (max-width:760px) {
   .week-layout { grid-template-columns:minmax(0,1fr); }
+  .confidence-panel { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .confidence-table { grid-area:auto; }
+  .confidence-table th,.confidence-table td { padding:8px 4px; }
+  .confidence-table thead th { font-size:.81rem; }
 }
 @media (max-width:690px) {
   .topbar { gap:6px; padding-inline:14px; }
@@ -2455,6 +2529,9 @@ ol.week-bars { height:auto; margin:12px 0; padding:0; list-style:none; }
   .lesson-nav .eyebrow { width:100%; order:-1; }
   .lesson-body .actions>* { width:100%; justify-content:center; }
   .word-panel .grade { flex:1 1 42%; }
+  .recall-buttons .btn { flex:1 1 100%; }
+  .lesson-recall .check-prompt { font-size:1.1rem; }
+  .repair-reflection textarea { min-height:80px; }
   .word-panel .direction { flex-wrap:wrap; }
   .word-panel .audio { min-height:44px; min-width:44px; justify-content:center; }
   .modal .actions>.btn { width:100%; justify-content:center; }
