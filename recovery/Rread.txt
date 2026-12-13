@@ -178,3 +178,93 @@ The reader encounters the official account more than once.|Romanın tutanağa d�
 The rough notes contain a line that was struck through.|Satırın üzerinin çizildiği bildirilmiştir.
 The novel leaves a question about the deletion unresolved.|Kimin çizdiği sorusunun yanıtlanmadığı doğrudan belirtilir.
 
+@R-r7|Two branches of a food cooperative introduced a charge for paper bags on the same day. At the smaller branch, the number of bags issued per hundred purchases fell from sixty to thirty. At the larger one it fell from forty to twenty. A newsletter hailed the smaller branch as the more successful of the two because its figure had fallen by thirty rather than twenty. The manager of the larger branch objected. Measured against their own starting levels, she pointed out, both branches had cut their rates in half. Moreover, since her branch handled far more purchases, it might have saved more bags in total. The newsletter printed her comments alongside the original figures. It did not declare a winner, noting that it had yet to obtain complete transaction counts for either branch.
+
+Oran ve fark|On what basis did the newsletter initially favour the smaller branch?|İki değişimi yüz satın alma başına adet farkı olarak hesapla.^Altmıştan otuza düşüş otuz, kırktan yirmiye düşüş yirmi adet fark verir.
+Its drop per hundred purchases was greater.|Yüz işlemdeki azalış küçük şubede 30, büyükte 20 adettir.
+It had the lower final rate of bag use.|Son oran küçükte 30, büyükte 20 olduğundan yön tersidir.
+It handled more sales over the period under review.|Daha çok işlem büyük şubededir.
+It introduced the charge sooner than its competitor.|İki şube aynı gün başlamıştır.
+It was the only one to reduce its initial rate by half.|İki şubede de başlangıç oranı yarıya düşer.
+
+-Oransal değişim|Which observation supports the manager’s first objection?|Mutlak düşüşü her şubenin kendi başlangıç düzeyine böl.^Otuz bölü altmış ile yirmi bölü kırk aynı orandır.
+Both rates declined by fifty per cent relative to their starting values.|Başlangıç düzeylerine göre azalış iki şubede de yüzde 50’dir.
+Both branches issued exactly thirty bags per hundred purchases after the change.|Büyük şubede son değer 20’dir.
+Each branch reduced its rate by twenty bags per hundred purchases.|Küçükte otuz adet düşüş vardır.
+Both began by giving out bags on forty occasions in every hundred.|Küçükte başlangıç 60’tır. Ayrıca ölçülen torba adedidir.
+The charge was twice as high at the larger branch.|Ücret tutarları karşılaştırılmamıştır.
+
++Yeni duruma uygulama|Suppose the smaller branch handled 1,000 purchases after the change and the larger branch 3,000. Compared with applying their old rates to those same purchases, how many bags would the two branches have saved respectively?|Yüz işlemde önlenen adet ile yüzlük işlem gruplarının sayısını çarp.^Küçükte 10 grup, büyükte 30 grup vardır. Her gruba kendi şubesindeki azalışı uygula.
+300 and 600|Küçükte 10 × 30 = 300, büyükte 30 × 20 = 600 torba farkı oluşur.
+600 and 1,200|Bu değerler eski oranlarla verilecek toplam torba sayılarıdır.
+30 and 20|Yüz işlem başına düşüşler tüm işlem sayısına genişletilmemiştir.
+200 and 900|Şubelerin yüz işlemdeki düşüşleri birbirine uygulanmıştır.
+500 and 1,500|İşlem sayılarının yarısı alınmış. Yarıya inen büyüklük torba oranıdır.
+
++Varsayım ve gerçek|Why did the newsletter ultimately refrain from naming a winner?|Yönetici might sözcüğünü hangi olasılık için kullanıyor?^Oransal eşitlik ile toplam adet başarısını ayrı tut. Kesin adet için işlem hacmi gerekir.
+The available figures did not settle the comparison in terms of total bags saved.|Tam işlem adetleri olmadan toplam tasarruf karşılaştırması kesinleşmez.
+The manager had proved that the smaller branch saved more bags overall.|Yönetici daha büyük şube için bir ihtimal ileri sürer, kesin kanıt sunmaz.
+It was unclear whether either branch had reduced its rate.|Her iki orandaki azalış sayısal olarak verilmiştir.
+The branches had used incompatible definitions of a purchase.|İşlem tanımlarının uyuşmadığı belirtilmez.
+The smaller branch had withdrawn all of its original figures.|İlk veriler yöneticinin yorumuyla birlikte yeniden yayımlanır.
+
+@R-r8|When a radio producer adapted a play set in a crowded café, she first recorded the dialogue in an empty studio and added the sounds of cups, chairs and conversation afterwards. The mix was technically clear, but a listener invited to a preview wondered why the two main characters spoke so quietly in such a noisy room. For the next take, the actors heard a recording of the café through headphones while speaking. They naturally raised their voices and left small gaps when a particularly loud sound occurred. The producer then mixed their voices with the original background track at a lower level than before. Listeners found the second version more convincing, even though less background noise was audible to them. What the actors had heard while performing, the producer concluded, mattered as much to the impression of a busy café as what the audience eventually heard.
+
+Sorun tanımı|What did the preview listener find unconvincing about the first version?|Teknik olarak duyulabilirlikle davranışın ortama uygunluğunu ayır.^İzleyici sözlerin anlaşılamadığını söylemiyor. Gürültülü ortamda konuşma biçiminin gerçekçiliğini sorguluyor.
+The characters spoke too softly for the surroundings suggested by the soundtrack.|Ses düzeyleri, arka plandaki kalabalık ortamla uyuşmuyordu.
+The sounds of the cups completely drowned out the dialogue.|Kayıt teknik olarak netti. Diyaloğun duyulmadığı söylenmez.
+The two characters sounded as if they were in different cafés.|Sorun iki farklı mekân algısı değildir.
+There were long pauses after every sound made by the actors.|Küçük duraksamalar ikinci kaydın özelliğidir.
+The studio recording contained no background sounds when broadcast at the preview.|Stüdyo boştu ancak sesler sonradan eklenerek dinletildi.
+
+Sıra ve müdahale|What change was made during the second recording session itself?|Kayıt anında yapılmış müdahaleyi daha sonraki ses düzenlemesinden ayır.^While speaking oyuncuların performans sırasındaki koşulunu belirtir.
+The actors listened to café sounds through headphones.|Oyuncular repliklerini söylerken kulaklıktan ortam seslerini duydular.
+An audience was brought into a working café to perform the dialogue.|Gerçek kafede seyirciye rol verilmez.
+All the background sounds were removed from the actors’ headphones.|Tam tersine kulaklıkla arka plan sesi verilmiştir.
+The producer instructed the actors to whisper at fixed intervals.|Seslerini doğal olarak yükselttiler. Fısıldama talimatı yoktur.
+The chairs and cups were taken out of a café before filming began.|Görsel film çekimi veya eşya kaldırma anlatılmıyor.
+
++Beklentiye aykırı sonuç|Why does the author mention that less background noise reached the second audience?|İkinci versiyonun daha inandırıcı bulunmasıyla dinleyiciye gelen ses miktarını karşılaştır.^Even though, ikna edicilik artarken arka plan düzeyinin düştüğünü gösterir. Gürültü miktarı tek açıklama olamaz.
+To show that less audible noise could still suggest a busier café|Daha az duyulan arka planla bile kalabalık hissi güçlenebilir. Oyuncuların tepkisi de önemlidir.
+To establish that listeners preferred plays set in quiet rooms|Mekân her iki sürümde de kalabalık bir kafedir.
+To prove that the actors had failed to hear the loudest sounds|Oyuncular yüksek seslerde kısa duraklamalar yapar.
+To explain why the first version could not be understood at all|İlk kaydın anlaşılırlığı temel sorun değildir.
+To demonstrate that all background sound should be removed from future productions|Ses azaltılmıştır. Evrensel bir kaldırma önerisi getirilmez.
+
++Alternatif açıklama|What makes it difficult to isolate the effect of the headphones on listeners’ reactions?|İlk ve ikinci sürümler arasında kulaklık dışında değişen bir özellik bul.^Oyuncuların koşullarıyla dinleyiciye sunulan karışım birlikte değiştiğinde her birinin bağımsız payı açık kalır.
+The producer also reduced the volume of the background track.|Kulaklıkla birlikte son karışımdaki gürültü düzeyi de değişti. İki katkı ayrışmıyor.
+The same background recording was used in the two versions.|Aynı kaynağı kullanmak fazladan bir değişiklik değildir. Değişen, ses seviyesidir.
+The café was replaced by a completely different setting.|İki sürüm de aynı mekânı canlandırır.
+The producer never obtained a reaction to the second version.|İkinci sürüm daha inandırıcı bulunmuştur.
+The actors were not exposed to any sound while recording the second take.|Kulaklıkla ses aldıkları açıkça belirtilir.
+
+@R-r9|At the start of a consultation on evening classes, a college asked residents, “Would you attend a course after work?” Few people over sixty answered yes. A tutor pointed out that some retired residents might regard the question as addressed only to people in employment. The college repeated the survey with a fresh sample from the same neighbourhoods, asking instead, “Would you attend a course beginning at seven in the evening?” A larger share of older respondents now expressed interest. The tutor welcomed the change but was cautious about attributing it entirely to the removal of the reference to work. The second question had also supplied a precise starting time. To separate the two changes, she suggested varying the wording and the presence of a specific time independently across randomly allocated versions of the questionnaire.
+
+Soru kökünün etkisi|Why might the original question have discouraged some retired residents from answering yes?|After work ifadesinin işaret ettiği örtük hedef grubu belirle.^Kişi akşam dersine ilgi duysa bile kendisini soru kapsamının dışında görebilir.
+They may have thought the question was intended for people with jobs.|Çalışma sonrası anlatımı emeklilere yalnız çalışanların muhatap olduğu izlenimini verebilir.
+They had already been refused admission to all evening courses.|Kabul edilmemeye ilişkin bilgi bulunmaz.
+The first questionnaire required every respondent to report at seven.|Kesin saat, ikinci sorunun yeniliğidir.
+They had been expressly told that the survey excluded retirees.|Dışlama açık bir uyarı değil, ifadenin doğurabileceği bir izlenimdir.
+The college asked only about courses held during working hours.|İlk soru çalışma saatlerinden sonraki döneme dairdir.
+
++Kapsam ve payda|What result was reported for the second survey?|Paydaki olumlu yanıtlarla paydadaki grubu ayır.^A larger share of older respondents sayının değil, ileri yaştaki yanıtlayıcılar içindeki oranın arttığını belirtir.
+A higher proportion of older respondents said they were interested.|Daha yaşlı yanıtlayıcıların içinde olumlu yanıt oranı yükselmiştir.
+More than half of the town’s retired residents enrolled.|Ne yarıdan fazla bilgisi ne fiilî kayıt ölçümü var.
+The same individuals who said no the first time all changed their minds.|İkinci kez yeni örneklem kullanıldı. Kişilerin karar değişimi izlenmedi.
+Every age group showed exactly the same increase in attendance.|Katılım ölçülmemiş, diğer yaş grupları için eşitlik verilmemiştir.
+Respondents over sixty made up a larger share of the total sample.|Olumlu yanıt oranını örneklemdeki yaş grubu oranına çevirir.
+
++Karşılaştırma tasarımı|Which pair of questions would best isolate the effect of mentioning work while holding the starting time fixed?|Seçeneklerde bir özelliğin değişmesini, diğerinin sabit tutulmasını denetle.^İki soruda da aynı saat açıkça yazmalı. Yalnız birinde işten sonra ifadesi bulunmalıdır.
+“Would you attend a class at 7 p.m. after work?” and “Would you attend a class at 7 p.m.?”|Saat ikisinde de yedidir. Yalnız ilkinde çalışma göndermesi vardır.
+“Would you attend after work?” and “Would you attend at 7 p.m.?”|Hem iş ifadesi hem belirli saat değişir. İlk tasarımın sorunu sürer.
+“Would you attend at 6 p.m.?” and “Would you attend at 7 p.m.?”|Değişen yalnızca saattir. İşten söz edilmez.
+“Would you attend a class after work at 6 p.m.?” and “Would you attend a class after work at 7 p.m.?”|İş ifadesi sabittir. Değiştirilen saat olmamalıydı.
+“Would you attend a weekend class?” and “Would you attend a weekday class?”|Gün türü karşılaştırılıyor. İstenen iki unsur da denetlenmiyor.
+
++Tutum ve kesinlik|How is the tutor’s response to the second survey best characterised?|Welcomed ve cautious sıfatlarının farklı hedeflerini belirle.^Bulguyu olumlu karşılamak, bu bulgunun tek bir nedenini kesinleştirmeyi gerektirmez.
+Encouraged by the result but unwilling to assign it to a single wording change|Artıştan memnundur ancak sonucu yalnız iş ifadesinin çıkarılmasına bağlamaz.
+Certain that older residents had misunderstood every version of the question|Yanlış anlama bir olasılıktır. Her sürüm için kesinlik kurulmaz.
+Indifferent to the result because the first sample was larger|Örneklem büyüklükleri karşılaştırılmadı. Sonucu memnuniyetle karşılıyor.
+Convinced that specifying the hour had no possible effect|Saatin belirlenmesi olası başka açıklamadır.
+Opposed to using different questionnaire versions in future work|Gelecekte farklı sürümler kullanılmasını bizzat önerir.
+
