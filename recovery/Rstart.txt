@@ -152,3 +152,157 @@ matter of principle|A matter of principle, ilkesel bir tutumu ifade eder. Miktar
 turn of events|A turn of events, olayların beklenmedik biçimde gelişmesidir. Burada planlama için bir oran var.
 margin of error|A margin of error, bir tahmindeki olası sapma payıdır. Verilen oran hesabın kendisidir.
 
+Özne ile yüklem uyumu|The number of people who use the rehearsal rooms ---- steadily since the centre extended its opening hours last September.|Who ile başlayan yan cümleyi bir an için çıkar. Geriye hangi özne kalıyor?^The number of tekil bir sayıyı gösteriyor. Since ile başlayan zaman aralığı geçen eylülden bugüne uzanıyor.
+has risen|Has tekil özneyle uyumlu. Geçişsiz rise fiilinin üçüncü hâli risen, sayıdaki artışı ifade eder.
+have risen|Have çoğul people ile uyumlu görünür. Oysa ana cümlenin öznesi kişi sayısıdır.
+had risen|Geçmişteki ikinci bir noktaya kadar olan artışı anlatırdı. Sürenin bitiş noktası bugün.
+will rise|Gelecekteki artışı bildirir. Since ile verilen geçmişten bugüne aralığı karşılamaz.
+has raised|Raise bir şeyi artırmak demektir ve nesne ister. Artan şeyin kendisi özne konumunda.
+
++Devrik zaman kalıbı|No sooner had the auctioneer announced the winning bid ---- a woman in the front row raised her hand to dispute it.|İlk iki kelimeyi tek parça olarak ele al. İkinci eylem ilkini hemen izliyor.^No sooner ile başlayan devrik yapı iki geçmiş olayı art arda sıralar. İkinci olayın girişindeki bağlacı bu kalıba göre seç.
+than|No sooner … than, ilk eylem olur olmaz ikincisinin gerçekleştiğini bildirir.
+when|Hardly … when kalıbına uyar. No sooner farklı bir bağlaçla eşleşir.
+that|Sonuç bildiren so … that yapısı burada yok. İki eylem arasındaki süre anlatılıyor.
+as|As aynı sırada süren iki eylemi bağlayabilir. Sooner ile kurulan karşılaştırmayı tamamlamaz.
+until|Until bir durumun sürdüğü son noktayı verir. İlk eylem ikinciye kadar süren bir durum değil.
+
+Gelecekte tamamlanma|The panel has read ten of the twenty entries so far. If it continues at this rate, it ---- all twenty by the time the final meeting begins next Friday.|Şu ana kadar okunanlarla gelecek cuma itibarıyla okunmuş olacakları ayır.^By the time sonrasında geniş zaman kullanılmasına rağmen next Friday gelecekteki bir sınırdır. O tarihte yirmi metnin tamamlanmış olması bekleniyor.
+will have read|Gelecekteki toplantı başladığında okuma işi tamamlanmış olacak. Future perfect bunu ifade eder.
+had read|Geçmişteki bir sınırdan önce biten işi bildirir. Son toplantı henüz yapılmadı.
+has read|Şu ana kadar tamamlanan miktar yalnızca on. Bu seçenek yirmisinin de okunduğunu söyler.
+would have read|Gerçekleşmemiş bir geçmiş koşulun sonucuna uyardı. Burada koşul hâlâ mümkün.
+was reading|Geçmişte sürmekte olan bir eylemi anlatır. Gelecekteki tamamlanmayı göstermez.
+
+-İlgi cümlesinde iyelik|The grower ---- apples won first prize invited the other contestants to visit her orchard.|Ödülü kazanan kim ya da ne? Elmalarla yetiştirici arasındaki bağı kur.^Yan cümlenin öznesi apples, yetiştirici ile bu isim arasında iyelik ilişkisi gerekiyor.
+whose|Whose apples, yetiştiriciye ait elmaları bildirir. Won fiilinin öznesi bu isim öbeğidir.
+who|Who yan cümlede özne olabilirdi. Apples zaten bu görevi üstleniyor.
+whom|Whom kişiyi nesne olarak gösterir. Apples önünde iyelik bildirmez.
+which|Which insan olan grower ile bu şekilde iyelik kurmaz.
+where|Where bir yeri niteler. Burada nitelenen bir kişi ve ona ait ürünler var.
+
++Only after ile devrik yapı|Only after the last layer of paint had dried ---- that the two panels were slightly different shades of blue.|Only after öbeğinin bittiği yeri bul. Devrik diziliş hangi cümlede olmalı?^Cümle başındaki sınırlayıcı zaman öbeği, ana cümlede yardımcı fiilin özneden önce gelmesini gerektirir. Fark etme boyanın kurumasını izliyor.
+did the artist notice|Did özneden önce gelir ve notice yalın kalır. İki geçmiş olayın sırası da korunur.
+the artist noticed|Normal özne ve fiil sırası, başa alınmış Only after öbeğinin gerektirdiği devrikliği sağlamaz.
+did the artist noticed|Geçmiş zaman did üzerinde işaretlenmiştir. Ana fiile ikinci kez geçmiş zaman eki getirilemez.
+the artist had noticed|Diziliş düz kalıyor. Ayrıca önce gerçekleşen eylem boyanın kurumasıdır.
+had the artist been noticed|Bu edilgen yapı, sanatçının başkaları tarafından fark edildiğini söyler. Renk farkını gören sanatçıdır.
+
+Ortak özneli yan yapı|The engineer had been given no details about the fault. ---- which of the two microphones was faulty, she tested each one separately before the concert.|İkinci cümlede she ile gösterilen kişinin, testten önce ne bildiğini düşün.^İlk cümlede bilgi verilmediği belirtiliyor. İki cihazı ayrı ayrı denemesinin gerekçesi bu bilgi eksikliği.
+Not knowing|Not knowing, ana özne olan mühendisin hangi mikrofonun arızalı olduğunu bilmediğini anlatır.
+Not known|Edilgen biçim mühendisi bilinmeyen kişi yapar. Eksik olan, onun arıza hakkındaki bilgisidir.
+Having been told|Hangi mikrofonun bozuk olduğunun önceden söylendiği anlamına gelir. İlk cümle bunu dışlıyor.
+To have known|Önceden bilmiş olma anlamı verir. Testin gerekçesi olan bilgi eksikliğini kurmaz.
+Not to be knowing|Bilgi durumunu bildiren know burada sürekli biçimde kullanılmaz. Bu mastar da gerekçe yan yapısına uymaz.
+
+Geçmişte gerçekleşmeyen koşul|The last copy of the score survived because a violinist took it home the night before the fire. If she ---- it in the rehearsal room, it would have been destroyed with the other papers.|Partisyonun gerçekte nerede olduğunu, ikinci cümledeki varsayımla karşılaştır.^Would have been destroyed gerçekleşmeyen bir geçmiş sonuç. If bölümünde bunun tersine bir geçmiş koşul kurulmalı.
+had left|Had left, kemancının kopyayı salonda bırakmış olması varsayımını kurar. Gerçekte kopyayı eve götürmüştür.
+has left|Bugünle bağlantılı bir geçmiş eylem bildirir. Yangından önce gerçekleşmeyen koşula uymaz.
+would leave|İstek veya geleceğe dönük bir tercih anlamına gelebilir. Geçmişteki varsayımı kurmaz.
+would have left|Bu tür geçmiş karşıolgusal koşulda would have sonuç cümlesinde yer alır. Burada if bölümündeyiz.
+had been left|Özne she edilgen hâle gelir. Oysa bırakan kişi kemancı, bırakılan nesne it ile gösterilen kopyadır.
+
+Araç bildiren ilgi yapısı|The small brass key ---- the caretaker unlocks the garden gate each morning has gone missing. Fortunately, a spare is kept in the office.|Yan cümleyi the caretaker unlocks the gate biçiminde düşün. Anahtar bu eylemde nasıl kullanılıyor?^Unlock the gate ifadesine bir araç eklemek için gereken edatı bul. Edattan sonra cansız bir nesneyi gösteren ilgi zamiri gelecek.
+with which|With a key, anahtarla açmak anlamını verir. With which bu aracı kapı açma eylemine bağlar.
+for whom|Whom insan için kullanılır. Ayrıca anahtar eylemden yararlanan kişi değildir.
+from which|From bir kaynak ya da başlangıç noktası bildirir. Anahtar kapının açıldığı kaynak değildir.
+of which|Of aitlik veya parça ilişkisi kurabilir. Burada kilidi açmaya yarayan araç belirtiliyor.
+at which|At yer veya zaman belirtmeye elverişlidir. Anahtar eylemin gerçekleştiği yer değildir.
+
++Geçmişte gereksiz kalan çaba|I spent the whole evening copying the figures by hand. When I arrived at the office, I discovered that a printed copy was already waiting for me. I ---- all that trouble.|Kopyalama işi gerçekten yapıldı mı? Basılı nüsha bu çabanın gerekliliğini nasıl değiştiriyor?^Yapılmış fakat sonradan gereksiz olduğu anlaşılmış bir iş için kullanılan modal yapıyı ara. Go to all that trouble büyük zahmete girmek demektir.
+needn’t have gone to|İşin yapıldığını ve buna gerek olmadığının sonradan anlaşıldığını birlikte anlatır.
+couldn’t have gone to|Bu kadar zahmete girilmiş olamayacağını söyler. İlk cümle bütün akşamın buna harcandığını belirtiyor.
+must have gone to|Geçmişteki bir davranış hakkında güçlü çıkarım bildirir. Konuşan yaptığı işi zaten biliyor.
+ought to go to|Şimdi veya ileride bu zahmete girmesi gerektiğini ifade eder. Basılı kopya hazır.
+might still go to|Hâlâ bu zahmete girme ihtimalinden söz eder. Elle kopyalama işi bitmiş.
+
+Edat sonrasında edilgen yapı|Several residents objected to ---- to pay for repairs to a building they were not allowed to enter.|Object to içindeki to sözcüğünün görevini ve ödemenin kimden istendiğini belirle.^Object to bir edatla biter. Bina sakinleri ödeme talebini alan taraf olduğundan edattan sonra edilgen bir eylem adı gerekir.
+being asked|Being asked to pay, kendilerinden ödeme istenmesini anlatır. Edatın ardından gelen biçim de uygundur.
+ask|Yalın fiil object to sonrasında kullanılamaz. Ayrıca talep eden taraf sakinler olurdu.
+having asked|Biçim olarak edatı izleyebilir ama daha önce birinden ödeme istemiş olanları sakinler yapar.
+be asked|Edilgenlik doğru yönde olsa da edat olan to sonrasında yalın be kullanılamaz.
+have been asked|Bu biçim mastar gerektiren bir yapı ile kullanılabilir. Object to sonrasında eylem adı gerekir.
+
+-Ödünleme bağlacı|---- the two blankets were identical in size and weight, one took twice as long as the other to dry under the same conditions.|Benzer özelliklerin benzer kuruma süresi beklentisi doğurup doğurmadığına bak.^Aynı ölçü ve ağırlık ile iki katına çıkan kuruma süresi arasında beklenmedik bir fark var. İlk bölüm tam cümle.
+Although|Ölçü ve ağırlık aynı olmasına rağmen kuruma sürelerinin farklı olduğunu bildirir.
+Because|İki battaniyenin benzerliğini kuruma sürelerindeki farkın nedeni olarak sunar. Böyle bir açıklama verilmiyor.
+Unless|İlk bilgiyi olumsuz bir koşula çevirir. Benzerlik ölçülmüş bir özellik olarak aktarılıyor.
+So that|Bir amaca ulaşmak için yapılan eylem gerekir. Kuruma süresinin uzaması böyle bir amaç taşımaz.
+In case|Olası bir duruma karşı önlem bildirebilir. Burada gerçekleşmiş iki gözlem karşılaştırılıyor.
+
+Nicelik öbeğinde çoğul uyum|A number of stalls at the Sunday market ---- vacant since the council moved the entrance to the far end of the square.|A number of ile the number of kalıplarından hangisi birden çok tezgâha işaret eder?^Özne tek bir sayıdan değil birkaç tezgâhtan söz ediyor. Girişin taşındığı tarihten bugüne süren bir durum anlatılıyor.
+have remained|A number of stalls çoğul yüklem alır. Have remained, tezgâhların o zamandan beri boş kaldığını gösterir.
+has remained|Has tekildir. The number of stalls kullanılsaydı tekil uyum gerekirdi.
+remain|Geniş zaman genel bir durumu anlatabilir. Since ile verilen geçmişten bugüne süreyi karşılamaz.
+had remained|Geçmişte sona eren bir döneme işaret ederdi. Burada böyle bir geçmiş bitiş noktası yok.
+have been remained|Remain bu anlamda bağlayıcı bir fiildir. Vacant sıfatıyla kullanıldığında edilgen yapılmaz.
+
+Vurgulu zaman yapısı|It was not until the divers reviewed the footage on a larger screen ---- they noticed a second inscription beneath the first.|It was not until ile başlayan öbekte vurgulanan zamanın nerede bittiğine bak.^İlk bölüm görüntülerin ne zaman incelendiğini vurguluyor. Ardından o ana kadar gerçekleşmemiş olan fark etme eylemi geliyor.
+that|It was not until … that, ikinci yazının ancak büyük ekrandaki incelemede fark edildiğini vurgular.
+which|Which bir isme bağlanan ilgi cümlesi başlatabilirdi. Buradaki iki bölüm vurgulu zaman kalıbını oluşturuyor.
+where|Where yer bildiren bir yan cümle kurar. Vurgu ekranın konumunda değil fark etme anında.
+what|What kendi içinde bir isim anlamı taşır. Noticed fiilinin nesnesi zaten a second inscription.
+than|No sooner ile kurulan zaman kalıbına uyar. Cümlenin başında It was not until var.
+
+Kısaltılmış edilgen ilgi cümlesi|The clay pots ---- from the old well are now on display, together with a drawing that shows where each one was found.|Ana yüklemi bul. Kuyudan çıkarma eyleminde çömleklerin rolünü belirle.^Are now on display ana yüklemdir. Önündeki bölüm çömlekleri niteliyor, kuyudan çıkarılan nesneler çömlekler.
+recovered|Recovered from the old well, that were recovered from the old well biçimindeki edilgen ilgi cümlesinin kısalmış hâlidir.
+were recovered|Çekimli fiil, bir ilgi zamiri ya da bağlaç olmadan are ile aynı özneye bağlanamaz.
+recovering|Etken bir süreç anlatır. Çömlekler kuyudan bir şey çıkaran taraf olamaz.
+having recovered|Eylemi önceden tamamlamış özne çömlekler olurdu. Gereken anlam edilgendir.
+had been recovered|Geçmişte tamamlanmış bir edilgen eylem bildirir ama çekimli yan cümleyi başlatacak ilgi zamiri eksik kalır.
+
+Her iki eylemde paralellik|Under a scheme to help young recruits acquire practical skills, the grant enabled the company both to repair its oldest kiln and ---- two apprentices to operate it safely.|Both ile and sonrasında aynı görevi üstlenen iki fiili ve eğitim alanları belirle.^İlk eylem to repair. İkinci eylemde de şirket işi yapan taraf, iki çırak ise eğitim alıyor.
+to train|Both to repair … and to train iki mastarı paralel bağlar. Şirket iki çırağa fırını kullanmayı öğretir.
+training|Eylem adı, both sonrasında yer alan to repair ile paralel bir yapı kurmaz.
+trained|Geçmiş biçim iki mastardan oluşması gereken diziyi bozar.
+to be trained by|Yapı mastar olsa da eğitimi çırakların şirkete verdiğini söyler. Program yeni çalışanları yetiştiriyor.
+having trained|Tamamlanmış bir eylemi bildiren bu biçim to repair ile aynı sözdizimsel görevi taşımaz.
+
+-İkili kümede gönderim|The laboratory has exactly two identical chambers. One is used for drying samples, while ---- is kept empty in case the first one breaks down.|Toplam sayıyı ve one ile ayrılan bölmeyi hesaba kat. Geriye kaç bölme kalıyor?^Tam olarak iki bölmeden söz ediliyor. İlkinden sonra geriye belirli, tek bir bölme kaldığı için buna uygun zamiri seç.
+the other|One … the other iki öğeli belirli bir kümenin ilkini ve ikincisini ayırır.
+another|Belirsiz bir ek öğeyi tanıtır. Burada tanımlanmış çiftin kalan tek üyesi kastediliyor.
+others|Çoğul öğelere gönderme yapar. Tek bir bölme kaldı ve yüklem is.
+the others|Belirli bir kümenin kalan birden çok üyesini gerektirir. İki bölmeden yalnızca biri kaldı.
+each other|Karşılıklı bir eylemin taraflarını birbirine bağlar. Boş tutulan tek bir bölme var.
+
+Sayılamayan adla miktar|The ageing lamps gave off so little light that there was hardly ---- illumination at the far end of the corridor.|Hardly ifadesinin olumsuz anlamını ve illumination isminin sayılıp sayılamadığını dikkate al.^Koridorun sonunda neredeyse hiç aydınlık yok. Bu anlamda sayılamayan adla ve hardly ile birlikte kullanılan belirleyiciyi ara.
+any|Hardly any illumination, neredeyse hiç aydınlık olmadığını bildirir.
+many|Many sayılabilen çoğul isimlerle kullanılır. Illumination burada bir ışık miktarıdır.
+a few|A few ayrı ayrı sayılabilen birkaç öğe gerektirir. Illumination bu kullanımda sayılamaz.
+no|Hardly zaten olumsuza yakın anlam verir. Standart kullanımda arkasından no ile ikinci olumsuzluk gelmez.
+several|Several birden fazla sayılabilir öğeyi gösterir. Lambalar sayılabilir ama boşluğun ardından illumination geliyor.
+
++Farklı öznelerle tercih|The organisers are drawing up next week’s programme tomorrow. I would rather they ---- my name off it. I am still unsure whether I can attend.|Tercihi bildiren kişiyle adı programdan çıkaracak kişileri ayır. İş hangi gün yapılacak?^Would rather sonrasında özne değiştiğinde şimdiki veya gelecek bir tercih için biçimsel geçmiş zaman kullanılır. Program yarın hazırlanacak.
+left|I would rather they left, başkalarının gelecekte ne yapmasını tercih ettiğini anlatır. Leave my name off, adımı listeye almamak demektir.
+will leave|Geleceği işaretlese de farklı özneyle kurulan would rather kalıbında beklenen biçimi sağlamaz.
+to leave|Özne they sonrasında çekimli bir yüklem gerekir. Would rather bu yapıda to ile mastar almaz.
+had left|Geçmişte yapılmış bir işin farklı olmasına yönelik tercih bildirirdi. Program henüz hazırlanmamış.
+leaving|Tek başına they öznesinin yüklemi olamaz. Bir zaman veya yardımcı fiil eksik kalır.
+
+-Önlem ve olasılık|Before leaving for the field site, Aylin packed a second set of pencils ---- the first set got wet during the boat crossing. In the end, both sets stayed dry.|Yedek kalemlerin ne zaman alındığını ve son cümlede olayın gerçekleşip gerçekleşmediğini kontrol et.^Hazırlık yolculuktan önce yapılmış. Kalemlerin ıslanması gerçekleşmeyen fakat önceden düşünülmüş bir ihtimal.
+in case|Kalemlerin ıslanması ihtimaline karşı önceden alınan önlemi anlatır.
+because|İlk takımın gerçekten ıslandığını ve bunun yedek alma nedeni olduğunu varsayar. İki takım da kuru kalmış.
+as soon as|Yedek kalemlerin ilk takım ıslanır ıslanmaz alındığını söyler. Aylin kalemleri yola çıkmadan hazırlıyor.
+even though|İlk takımın ıslandığını olmuş bir olay gibi kabul eder. Son cümle bunu dışlıyor.
+so that|İlk takımın ıslanmasını amaç gibi gösterir. Yedeklerin amacı bu olasılığa hazırlıklı olmaktır.
+
++Edilgen bildirimde zaman|The stone bridge is now believed ---- in the late seventeenth century, nearly a hundred years earlier than the date given in the guidebook.|Bugünkü görüşle köprünün inşa edildiği dönem farklı. Köprü inşa eyleminde hangi rolde?^Is now believed güncel bir kanıyı aktarıyor. İnşa daha önce tamamlanmış ve köprü bu eylemden etkilenmiş.
+to have been built|Perfect infinitive geçmişte tamamlanmayı, been built ise köprünün inşa edilen nesne olduğunu gösterir.
+to have built|Geçmişlik korunur ama köprü bir şeyi inşa eden özneye dönüşür.
+to be building|Sürmekte olan etken bir inşa işi bildirir. Köprü bu işi yapamaz ve tarih geçmiştedir.
+having been built|Geçmişlik ve edilgenlik uygun olsa da is believed sonrasında bu yapıda to ile mastar gerekir.
+to be built|Edilgen mastar tek başına on yedinci yüzyılda tamamlanmış olmayı bugünkü görüşten önceye yerleştirmez.
+
+Karşılaştırmada miktar|The more finely the miller ground the grain, ---- it took the baker to sift the flour. What had once taken ten minutes now took barely three.|İkinci cümlede değişimin yönünü bul. Time burada sayılabilen olaylar mı, süre mi?^İncelik artarken eleme süresi on dakikadan üç dakikaya düşüyor. İlk the ile karşılaştırmaya başlayan yapının ikinci bölümü de karşılaştırma ister.
+the less time|The more finely … the less time, biri artarken diğerinin azaldığı ilişkiyi doğru verir. Süre sayılamaz.
+the more time|Elemenin daha uzun sürdüğünü söyler. Verilen süre üç dakikaya inmiş.
+the fewer time|Fewer sayılabilen çoğul isimler ister. Time burada süre anlamındadır.
+as little time as|Eşitlik karşılaştırması kurmaya yarar. The more ile başlayan paralel karşılaştırmayı tamamlamaz.
+the least time|Üstünlük derecesi bildirir. İki değişkenin birlikte değişimini anlatmak için karşılaştırma derecesi gerekiyor.
+
+Dolaylı soruda söz dizimi|The editor wanted to know ---- before she agreed to print a correction. The reporter replied that he had checked the figure against two separate accounts.|Muhabirin verdiği cevap bir yöntemi açıklıyor. Wanted to know sonrasındaki soru doğrudan mı aktarılıyor?^Rakamın iki kaynakla karşılaştırılması yöntemi gösteriyor. Dolaylı soruda soru sözcüğünü özne ve ardından çekimli fiil izler.
+how the reporter had verified the figure|How doğrulama yöntemini sorar. The reporter had verified, dolaylı soru içindeki düz diziliştir.
+how had the reporter verified the figure|Doğrudan soruda doğru olan yardımcı fiil ve özne sırası burada korunamaz.
+why had the reporter verified the figure|Why gerekçe sorar, cevap ise yöntem veriyor. Ayrıca yardımcı fiil özneden önce gelmiş.
+how the reporter had been verified the figure|Edilgen yapı muhabiri doğrulanan kişi yapar ve the figure nesnesine yer bırakmaz.
+whose figure had the reporter verified|Rakamın kime ait olduğunu sorar. Yanıt doğrulama yöntemini açıklıyor ve dolaylı soruda diziliş de değişmeli.
+
