@@ -296,3 +296,93 @@ It was suggested that fewer services be offered instead of selling tickets onlin
 Selling tickets online reduced costs without any need to reduce the number of services.|Sonucun gerçekleştiğini ileri sürer.
 The proposal to sell fewer tickets online was rejected because it would reduce the number of services.|Azaltılan unsuru bilet yapar ve önerinin reddedildiğini ekler.
 
+@C-r1|At a ceramics cooperative, the daily ledger once recorded the number of bowls that emerged intact from the kiln. When members began experimenting with unfamiliar glazes, the figure fell. The treasurer called for a return to the old recipes. A potter proposed a different reading of the ledger. Members, she pointed out, had started placing small test pieces among the bowls. Each piece occupied space that might otherwise have held a bowl, and none appeared in the ledger, even when it survived. At her suggestion the cooperative devoted one firing to the old recipes, keeping the test pieces in place. The number of intact bowls was much the same as on recent experimental days. The treasurer withdrew his proposal but asked for two figures in future, the number of bowls loaded and the number that came out intact. The potter agreed, adding that a separate note on the test pieces would help anyone trying to assess the value of the experiments.
+
+Ana sav|What central problem does the potter identify in the original ledger?|Defterde yazılan miktarın hangi iki süreçten etkilenebileceğini belirle.^Sağlam çıkan adet, hem fırına giren adede hem de sağlam çıkma oranına bağlıdır.
+It cannot distinguish loading fewer bowls from breaking a larger share.|Başlangıç adedi bilinmediği için az yükleme ile daha yüksek hasar oranı ayrılmaz.
+It records experimental bowls but excludes bowls made to older recipes.|Kayıt ölçütü sır reçetesi değil, sağlam çıkan kâse sayısıdır.
+It counts successful test pieces as bowls available for sale.|Deneme parçaları hiç kaydedilmiyor.
+It gives the number of bowls loaded but omits the number surviving.|Belirtilen ve eksik kalan ölçü tersine çevrilir.
+It systematically overstates the commercial value of unfamiliar glazes.|Defterde piyasa değerine dair veri bulunmaz.
+
+Ayrıntı ve mekanizma|How could the test pieces affect the recorded figure even if no bowl broke?|Fırının kapasitesi ile kayıtta sayılan birimleri karşılaştır.^Occupied space ifadesi, kırılma yaşanmadan da kayda giren sayının değişmesini açıklar.
+They took up room that could have been used for bowls.|Parçaların kapladığı alan yüzünden daha az kâse yüklenebilir.
+They altered the date on which finished bowls were entered.|Kayıt tarihinin değiştiği belirtilmiyor.
+They were priced separately from saleable bowls.|Ayrı fiyat düzenlemesi anlatılmıyor.
+They required intact bowls to be fired a second time.|Sağlam kâselerin yeniden pişirilmesi söz konusu değil.
+They were deducted from the total after being counted as bowls.|Önce toplama eklenip sonra çıkarılmıyorlar.
+
++Karşılaştırmanın kapsamı|Why was it useful to retain the test pieces during the firing with the old recipes?|Yeni karşılaştırmada neyin değiştiğini ve neyin korunduğunu ayır.^Parçalar yerindeyken eski reçeteye geçmek, yükleme düzenini de aynı anda değiştirmeyi önler.
+It kept the space used for tests constant as the recipe changed.|Reçete değiştirilirken deneme parçalarının kapladığı alan korunur.
+It ensured every experimental glaze would survive the firing.|Tek işlem tüm sırların başarılı olmasını garanti etmez.
+It made it possible to eliminate test pieces from all subsequent firings.|Gelecekte deneme kullanımını sonlandırmak hedeflenmiyor.
+It allowed the treasurer to compare the selling prices of finished pieces.|Fiyatlar karşılaştırılmıyor.
+It restored the exact arrangement used before experimentation began.|İlk dönemde deneme parçaları olmadığı için düzen birebir eski hâline dönmedi.
+
++Gerekçeli çıkarım|Which conclusion is most consistent with the treasurer’s final request?|İki ayrı kayıt birlikte hangi soruyu yanıtlar?^Yüklenen ve sağlam çıkan adetlerden bir oran hesaplanabilir. Bu oran deneyin değerini tek başına vermez.
+He wants to know what fraction of the bowls survives each firing.|Sağlam çıkan sayısı yüklenen sayıya bölününce başarı oranı bulunur.
+He has established that all glaze recipes are equally reliable.|Benzer tek sayım tüm reçetelerin eşitliğini kanıtlamaz.
+He intends to use the number of tests as the sole measure of output.|Deneme sayısını tek ölçüt yapan bir talep yoktur.
+He wants to stop recording intact bowls altogether.|Sağlam çıkanlar hâlâ iki kayıttan biridir.
+He regards the commercial value of experiments as settled.|Deneyin değerini ayrıca değerlendirme önerisini çömlekçi yapar.
+
+@C-r2|Translators working on a collection of folktales disagreed over a phrase that literally meant “the road grew short”. In the first tale, two companions lose track of time as they exchange stories. The translators initially rendered the phrase as “the journey seemed brief”. In a second tale, however, a traveller walking alone uses it just as a threatening figure appears behind him. There the proposed translation sounded oddly reassuring. A third example, in which a child spots her home in the distance, suggested another possibility. Perhaps the phrase directed attention to a traveller’s changing sense of the distance ahead, leaving the listener to decide whether the change was welcome. In the published volume, the translators retained the image of the road in all three places. A short note invited readers to compare the occurrences. One reviewer regretted the loss of immediate clarity. Another praised the decision precisely because a reader encountering the words a second time might reconsider the first.
+
+Yöntem değişikliği|Why did the translators reconsider their initial wording?|İkinci öyküde aynı çevirinin hangi duyguyu uyandırdığını belirle.^İkinci örnekteki tehdit, ilk öyküye uygun rahatlatıcı yorumla uyuşmaz.
+It conveyed an unexpectedly comforting impression in a disturbing scene.|Tehdit sahnesinde ilk karşılığın fazla iç rahatlatıcı duyulduğu belirtilir.
+It implied that the companions had stopped telling stories.|İlk çeviri, anlatıların kesildiğini söylemez.
+It left readers uncertain about the literal length of the first road.|Kilometre cinsinden yol uzunluğunu verme amacı yoktur.
+It failed to explain why the child was travelling alone.|Çocuğun yalnızlığına ilişkin bir çeviri sorunu anlatılmaz.
+It was rejected by both reviewers before publication.|Yorumcular yayımlanmış tercih hakkında farklı görüş bildirir.
+
+Bağlamda fiil|In this passage, “rendered” most nearly means ----.|Fiilin nesnesi ve as ile tanıtılan ifadeyi birlikte oku.^İki dildeki ifadelerin arasına hangi eylemin gelebileceğini sınamak yeterlidir.
+translated|Kalıbın hedef dildeki karşılığını verme anlamı taşır.
+returned|Bir nesneyi geri vermekten söz edilmiyor.
+made necessary|Bir ihtiyacı doğurma anlamı burada uymaz.
+performed|Sahnede öykü canlandırma işlemi anlatılmıyor.
+shortened|İfadenin uzunluğu değil dilsel karşılığı değişiyor.
+
++Söylem işlevi|What role does the third tale play in the translators’ reasoning?|Üçüncü örneğin ardından gelen perhaps sözcüğünün işlevine dikkat et.^Üçüncü örnek farklı duygu tonlarına açık ortak bir anlam önerisine geçiş sağlar.
+It prompts a reading that can accommodate different emotional reactions.|Kalan mesafe algısına odaklanmak, değişimin hoş olup olmadığını bağlama bırakır.
+It confirms that the expression always indicates relief.|Olumlu duygu tüm örneklere zorunlu kılınmaz.
+It shows that the road has physically changed length.|Anlatılan yolun fiziksel boyutu değil, yolcunun algısıdır.
+It explains why the threatening figure follows the traveller.|Çocukla ilgili örnek ikinci öykünün olay örgüsünü açıklamaz.
+It identifies which tale was written first.|Örnekler tarih sırasını belirlemek için kullanılmaz.
+
+Yazar tutumlarını ayırma|Which feature of the published version would the second reviewer most likely wish to preserve?|İkinci eleştirmenin okurun ikinci karşılaşmasına verdiği değeri bul.^Tekrarlanan ifade, sonraki bağlamdan hareketle ilk kullanımı yeniden yorumlamaya olanak verir.
+A repeated image open to reinterpretation on rereading|Ortak imge, önceki anlamı gözden geçirmeyi mümkün kılar.
+A separate, unambiguous emotional label for each occurrence|Duyguyu kesinleştirmek yeniden yorumlama alanını daraltır.
+A single explanation printed before the first story|Eleştirmen başlangıçta tek anlam verilmesini savunmaz.
+The removal of all cross-references between the stories|Karşılaştırma imkânını azaltmak onun beğendiği özelliğe ters düşer.
+The replacement of the road by a reference to elapsed time|Bu ilk denemedir. Son baskının ortak imgesini kaldırır.
+
+@C-r3|A town that rented out rehearsal rooms advertised a lower hourly rate for bookings made at least a month in advance. Officials expected the discount to fill quiet weekday mornings. Instead, established ensembles reserved their usual evening slots earlier, while the mornings remained largely empty. Interviews revealed a constraint the officials had overlooked. Many of the musicians available on weekday mornings worked irregular shifts and learnt their hours only a week ahead. The town then kept the ordinary rate for evenings and released unused morning slots at a reduced price forty-eight hours beforehand. Morning bookings rose, but the change had a cost. Some groups that had previously paid the ordinary morning rate began waiting for the cheaper slots. The booking manager consequently distinguished between two questions in her report. Had room use increased? Yes. Had the additional bookings generated enough income to offset the discounts given to existing users? That calculation, she wrote, required more than a count of occupied hours.
+
+Gerekçe ve grup|Why was the original offer poorly suited to many potential morning users?|İndirim için gereken süreyi çalışma saatlerinin öğrenildiği süreyle karşılaştır.^A month in advance ile only a week ahead arasındaki uyuşmazlık grubun önündeki engeli verir.
+Their work schedules became known too late to qualify for the discount with confidence.|Çalışma saatlerini bir hafta kala öğrenenler bir ay öncesinden güvenle plan yapamaz.
+They could book only through established evening ensembles.|Aracı bir topluluk zorunluluğu yoktur.
+They already received a greater reduction on evening bookings.|İndirim oranlarının bu grup için farklı olduğu söylenmez.
+They were unwilling to rehearse for less than a month.|Bir ay, prova süresi değil rezervasyon önceliğidir.
+They were informed of the new morning rate after it expired.|Geç öğrenilen unsur indirim değil, vardiyalardır.
+
+Zaman ve politika|What did established ensembles do in response to the first discount?|Daha önceye alınanın prova saati mi rezervasyon zamanı mı olduğuna bak.^Usual evening slots aynı kalır. Earlier sözcüğü reserved eylemini niteler.
+They secured the same evening periods further in advance.|Aynı akşam saatlerini daha erken ayırttılar.
+They moved their regular rehearsals to weekday mornings.|Sabahlar boş kalmaya devam etti.
+They waited until two days before each rehearsal to book.|İki gün sonraki uygulamanın eşiğidir.
+They reduced the number of hours booked each week.|Haftalık süreyi azalttıklarına dair bilgi yok.
+They reserved morning slots and exchanged them for evenings.|Saat değişimi işlemi anlatılmıyor.
+
++Karşıolgusal düşünme|Which information would most directly help estimate income lost through discounts to existing users?|İndirimsiz durumda hangi rezervasyonların yine yapılacağını düşün.^Gelir kaybı yalnız zaten yüksek tarifeden alınacak saatler için hesaplanır.
+How many discounted hours would otherwise have been bought at the ordinary rate|Başka türlü tam ücretle satılacak saatler, indirimden doğan kaybı belirler.
+How many evenings each group had booked before the first discount came into effect|Eski akşam rezervasyonları, sabahları tam ücret ödeyecek olanların sayısını göstermez.
+How many new customers had tried the morning slots but played no further sessions|Yeni müşterilerin tekrar gelip gelmemesi eski müşterilere verilen indirim kaybını vermez.
+How often morning bookings were cancelled before the ordinary rate was introduced|Önceki iptal sıklığı tam tarifeyi yine ödeyecek olanları belirlemez.
+How long the town had employed its current booking manager|Yöneticinin kıdemi satışın karşılaştırma temelini vermez.
+
+Ana düşünce|Which title best reflects the manager’s distinction?|Raporda yanıtı bilinen soruyla açık kalan soruyu ayır.^Başlık kullanım artışını ve gelir konusundaki belirsizliği birlikte taşımalı.
+Busier Rooms, but What Happened to Revenue?|Kullanımın arttığı açık, gelirin değişim yönü ise hesaplanmayı bekliyor.
+How a Price Cut Eliminated Evening Rehearsals|Akşam provalarının bittiği belirtilmiyor.
+Why Irregular Shifts Became Less Common|Vardiyaların görülme sıklığında değişim ölçülmüyor.
+A Guaranteed Return on Every Discounted Booking|Gelir sonucu henüz bilinmiyor.
+Why Musicians Rejected Last-Minute Reservations|İkinci uygulamayla sabah rezervasyonları artmıştır.
+
