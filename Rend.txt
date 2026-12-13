@@ -277,3 +277,129 @@ A more thorough study of the manuscripts made it increasingly likely that one pe
 It was only when the two manuscripts were inspected side by side that scholars proved they had different authors.|Kopyacıyı yazarla karıştırır ve kesin ispat iddiası ekler.
 The less plausible the idea of a common copyist became, the less attention scholars paid to the manuscripts.|Daha dikkatli inceleme yerine giderek azalan ilgiden söz eder.
 The claim that one copyist produced both manuscripts was accepted without question after a detailed examination.|İncelemenin sonucuna tartışmasız kabul anlamı verir.
+
+Karşılaştırma için dayanak|Conservators noticed a line of tiny holes along the edge of a painted panel. ----. The spacing was identical, suggesting that the two pieces had once been joined by a row of small hinges.|The spacing was identical derken hangi iki sıra karşılaştırılıyor?^Aynı aralıklardan ve iki parçadan söz edilebilmesi için ikinci panodaki delik sırasının da incelemeye girmesi gerekir.
+They compared the holes with a similar row on a second panel|İkinci sırayı tanıtır ve menteşe çıkarımı için karşılaştırma zemini kurar.
+They recorded the width of the panel and the thickness of the wood|Genişlik ve kalınlık ölçmek iki ayrı delik sırasının aralığını vermez.
+A study of the paint placed the panel in the early eighteenth century|Boyanın tarihi menteşelerin neden düşünüldüğünü açıklamaz.
+A second panel had a perfectly smooth edge with no trace of holes or fixings|İkinci panoda hiç delik yoksa iki sıra arasındaki aralıklar karşılaştırılamaz.
+The conservators counted the holes twice to make sure none had been overlooked|Tek sırayı iki kez saymak ikinci parçayı metne katmaz.
+
++Örneklem sınırı|The map gives the impression that settlements were confined to the banks of the river. Yet it was compiled entirely from the notes of officials who travelled by boat. ----. The empty areas inland should therefore be read as gaps in the survey, not as evidence of unoccupied land.|Yet ve therefore arasına haritanın neden eksik kalabileceğini gösteren bir cümle yerleştir.^Suyun görülemediği yerde araştırma yapılmamışsa boş alan, yerleşim yokluğuna kanıt sayılamaz.
+Villages beyond sight of the water were never visited by these officials|Kıyıdan uzaktaki köylerin kapsama girmediğini belirterek haritadaki boşluğu açıklar.
+The officials made a point of visiting every inland village before returning to their boats|İç kesimlerin tamamını ziyaret etmeleri sonuçtaki tarama boşluğu yorumuyla çelişir.
+Every village they found had been abandoned long before the survey began|Köylerin terk edildiğini ileri sürmek veri eksikliğini yerleşim yokluğuyla karıştırır.
+The river was navigable throughout the year, even during the driest months|Nehrin her mevsim kullanılması iç bölgelere neden gidilmediğini açıklamaz.
+The final map was drawn on a much larger scale than any of the original sketches|Haritanın ölçeği görevlilerin hangi bölgelerden veri topladığını göstermez.
+
+Yanlış varsayım|A bakery used to put the day’s unsold bread on a shelf by the door for people to take home. Staff noticed that almost nobody did. ----. Once a sign reading “Free to take” was put up, the shelf was usually empty within minutes.|Bedava olduğunu yazmak müşterilerin hangi yanılgısını gidermiş olabilir?^Ekmeklerin hâlâ satıldığının sanılması önce kimsenin almamasını, ardından levhanın davranışı değiştirmesini açıklar.
+Several customers said they had assumed the loaves were still for sale|Müşterilerin fiyat varsayımıyla levhanın etkisini doğrudan bağlar.
+Customers complained that the bakery closed too early for them to get there|Kapanış saati değişmeden erişim sorunu levhayla çözülmez.
+The bakery had started wrapping the loaves in plain paper rather than plastic|Ambalajdaki değişim ekmeğin bedelsiz olduğu bilgisini iletmez.
+Everyone entering the shop was already told that the bread was free|Herkese ücretsiz olduğu söyleniyorsa levhanın yarattığı değişimi açıklayamaz.
+The staff decided to stop putting any unsold bread on the shelf|Ekmek bırakma işinin sonlandırılması dolu rafın dakikalar içinde boşalmasıyla uyuşmaz.
+
++Ölçü biriminin etkisi|An analyst compared the electricity bills of two libraries and concluded that the newer building used less energy. ----. Once consumption was expressed in kilowatt-hours rather than money, the two buildings turned out to use virtually the same amount.|Aynı tüketim iki farklı faturaya nasıl dönüşür?^Parasal tutar hem tüketimden hem birim bedelden etkilenir. Yeni binanın düşük tarifesi, daha az enerji kullandığı izlenimini yaratmıştır.
+She had missed the lower price per unit that the newer library paid|Tutar ile miktar arasındaki ayrışmayı birim fiyat farkına bağlar.
+Both buildings bought electricity at the same fixed price per unit and paid no other charges|Sabit fiyat aynıysa ve ek bedel yoksa tüketim eşitken belirgin fatura farkı açıklanamaz.
+The older library had recently reduced its opening hours at weekends|Eski binanın saatlerini kısaltması düşük bedeli yeni binada açıklamaz.
+The newer library was using only a fraction of the electricity consumed by the older one|Yeni binadaki tüketimin çok düşük olduğu savı son cümledeki eşitliğe aykırıdır.
+Both libraries had agreed to display their monthly bills at the entrance|Faturaların sergilenmesi karşılaştırmada yapılan ölçüm hatasına değinmez.
+
+Gereksinim ve tasarım|The recorded guide was designed for visitors who could not see the exhibits. In an early version, it repeatedly used phrases such as “the figure on the left” and “the colour shown above”. ----. The revised script describes both the position and the appearance of each figure in words.|İlk kayıttaki ifadelerin hedef dinleyici açısından ortak sorunu ne?^İlk metin, dinleyicinin eseri görebildiğini varsayıyor. Yeni metin eksik görsel bilgiyi sözlü betimlemeyle tamamlıyor.
+Such instructions assumed access to precisely the visual information the guide was meant to provide|Örnek ifadelerdeki temel varsayımı görünür kılar ve değişikliğe gerekçe verir.
+These expressions gave listeners enough detail to reconstruct every figure without further help|İlk kaydın her ayrıntıyı aktardığını söylemek verilen örneklerle uyuşmaz.
+Visitors were mainly concerned about the weight of the headphones they had to wear|Kulaklık ağırlığıyla betimlemelerin yeniden yazılması arasında bağlantı yoktur.
+The museum decided to replace the recorded guide entirely with printed labels|Ses kaydını tamamen kaldırmak yeni kayıt metninin hazırlanmasıyla bağdaşmaz.
+Earlier guides had been recorded by actors from the local theatre company|Önceki seslendirme ekibi bu metnin hangi nedenle gözden geçirildiğini açıklamaz.
+
+Neden ve düzeltme|The new pavement was intended to carry rainwater away from shop entrances. After the first storm, however, several doorways were flooded. ----. Once the slope was reversed, water ran towards the drains in the centre of the street.|Son cümlede tersine çevrilen eğimin ilk yönünü bul.^Eğim binalara doğruysa yağmur suyu kapı önünde toplanır. Eğimin tersine çevrilmesi suyu sokak ortasındaki giderlere yöneltir.
+A survey showed that the paving fell towards the buildings instead of towards the street|Hem su baskınını hem düzeltmenin nasıl işe yaradığını açıklar.
+The rain had lasted longer than the shopkeepers expected when they opened that morning|Yağışın uzun sürmesi eğimin hangi yönde değiştirildiğini açıklamaz.
+Engineers found that the pavement already sloped steeply towards the central drains|Eğim baştan gidere yönelseydi bunu tersine çevirmek suyu dükkânlara gönderirdi.
+The shopkeepers decided to report any flooding immediately to their insurance companies|Sigorta bildirimi suyun akış yönünü değiştirmez.
+The street had been paved with the same stone as the square outside the town hall|Malzeme ortaklığı kaldırımla gider arasındaki kot farkını göstermez.
+
+Eksik sayım|To learn how often a footpath was used, volunteers installed a counter at its western entrance. There were, however, two other ways onto the path. ----. The next survey therefore placed a counter at each of the three access points.|Üç sayaca geçilmesi, ilk sayacın hangi kullanımları kaçırdığını düşündürüyor?^Okuldan girip köprüden çıkan biri batı girişine uğramazsa ilk ölçüm eksik kalır. Bu yüzden üç girişin tamamında sayım yapılır.
+Someone entering by the school and leaving by the bridge could walk most of the route without being recorded|İki alternatif erişim noktasının tek sayacı nasıl devre dışı bıraktığını örnekler.
+All walkers had to pass the western entrance before they could reach either of the other two|Batı girişinden geçmek zorunluysa üç sayaca duyulan ihtiyaç açıklanamaz.
+The volunteers had chosen the western entrance because it was close to their office|Ofisin yakınlığı ilk konumu açıklar ama ek sayaç ihtiyacını açıklamaz.
+The counter recorded every visitor’s age but failed to distinguish weekdays from weekends|Hafta içi ve sonu ayrımı konum sayısını artırmakla çözülmez.
+The footpath was closed at both ends for the entire period of the second survey|İkinci ölçüm için konan sayaçları ilk ölçümdeki bir sorunla ilişkilendirmez.
+
++Alternatif açıklama|A biographer took the frequent mention of a certain café in a writer’s letters as a sign that he was especially fond of it. ----. In a city with so few reliable postal addresses, the repetition may thus tell us more about the delivery of mail than about the writer’s tastes.|Son cümledeki posta dağıtımı yorumuna hangi yeni bilgi dayanak sağlar?^Mektupların kafeye bırakılması, kafenin adının sık geçmesini kişisel zevkten bağımsız olarak açıklayabilir.
+It later emerged that the proprietor had agreed to receive the writer’s post there|İşletmecinin postayı teslim alması, kafenin yazışmalardaki işlevini gösterir.
+The writer was known to travel across the city just to eat the café’s pastries|Tatlı için yol aşmak ilk beğeni yorumunu destekler, posta açıklamasını hazırlamaz.
+The café no longer existed by the time the first of those letters was written|Kafenin çoktan kapanması, mektuplar için teslim noktası olarak kullanılmasını güçleştirir.
+Several letters praise the café’s garden and the unusual variety of drinks it served|Bahçeye ve içeceklere övgü ilk yorumu destekler ama sonraki çıkarımı kurmaz.
+The biographer found that the letters had been translated into three languages|Çeviri dillerinin sayısı mektupların hangi adrese ulaştırıldığını açıklamaz.
+
+Karşıtlığın dayanağı|The city offered free appointments for residents to have their family photographs digitised. On Saturday mornings, the technicians soon had more customers than they could serve. ----. On weekdays, by contrast, several appointments went unused even during the school holidays.|By contrast ile hafta içi boş kalan randevular neyle karşılaştırılıyor?^Cumartesi kapasitesinin yetmediği önce belirtiliyor, sonra tüm randevuların ilk saatte dolması bunu somutlaştırıyor. Hafta içi tablo tersidir.
+Every Saturday slot was booked within an hour of the list opening|Cumartesi yoğunluğunu sayısal bir zaman aralığıyla destekler.
+Most Saturday appointments went unclaimed throughout the trial|Cumartesi randevularının çoğunun boş kalması ilk bilgiyle çelişir.
+Anyone could walk in on a Saturday and be served immediately|Anında hizmet verilmesi teknisyenlerin talebe yetişememesiyle bağdaşmaz.
+The team therefore arranged to stop accepting bookings on weekdays|Hafta içi randevu alımı durdurulursa kullanılmayan randevularla talep karşılaştırması bozulur.
+The technicians had to cancel all Saturday sessions before the scheme began|Tüm cumartesi çalışmalarını baştan iptal etmek gözlenen yoğunlukla çelişir.
+
+Karşılaştırma ölçütü|In the workshop, a master weaver described two samples as “the same” because they had been made using the same sequence of movements. A merchant called them “different” because one was blue and the other green. ----. The interviewer therefore began asking people to specify what they were comparing before recording their answers.|Dokumacı ve tüccar aynı özelliği mi karşılaştırıyor?^Biri dokuma işlemini, diğeri rengi esas alır. Görüşmecinin önce karşılaştırma özelliğini sorması bu ayrımı görünür kılar.
+Their apparent disagreement arose from the particular feature each had in mind|Görünürdeki uyuşmazlığı farklı ölçütlerle açıklar ve yeni soru biçimini hazırlar.
+The merchant had misunderstood the difference between the colours blue and green|Tüccarın renkleri karıştırdığına dair hiçbir işaret yoktur.
+The two samples had in fact been woven by entirely different methods|İki farklı yöntem kullanıldığını söylemek ustanın verdiği bilgiyle çelişir.
+Both speakers were interested exclusively in the commercial value of the cloth|Yalnız ticari değerle ilgilendikleri iddiası kullandıkları ölçütleri görmezden gelir.
+The interviewer concluded that one of the two speakers had deliberately misled her|Kasıtlı yanıltma yorumu, ölçütler arasındaki açık farkı açıklamaz.
+
+Eşit pay ve farklı payda|To decide which of two paths was steeper, a group of walkers first measured the height gained on each route. Both climbed exactly 300 metres. ----. The shorter path proved to have twice the average gradient of the longer one.|Dikey yükselti eşitse ortalama eğimi hangi ikinci ölçüm ayırır?^Ortalama eğim, yükselti farkının yatay uzaklığa oranıdır. Aynı yükselti daha kısa yatay uzaklıkta kazanıldığında oran büyür.
+They then divided the rise of each path by the horizontal distance it covered|Karşılaştırma için gereken yatay mesafeyi ölçüme katar ve doğru oranı kurar.
+They added the two gains in height and divided the sum by the number of walkers|Yükseltileri kişi sayısına bölmek yolların eğimini vermez.
+They checked the height of each summit above sea level but took no measurements of distance|Deniz seviyesinden yükseklikler yatay uzaklık bilinmeden eğimleri ayırmaz.
+They divided the time spent resting on each path by the total walking time|Dinlenme payı zaman kullanımını gösterir, eğim hesabına girmez.
+They assumed that equal gains in height necessarily meant equal gradients|Yükseltiler eşitken eğimler de eşit olsaydı son cümledeki iki kat fark bulunamazdı.
+
++Kaynağın niteliği|Readers of the memoir are given what appears to be a verbatim account of a conversation held in 1910. ----. The quotation marks should therefore be understood as a device for bringing the scene to life rather than as a guarantee of the exact wording.|Tırnak işaretleri neden sözcüğü sözcüğüne doğruluk güvencesi sayılmıyor?^Konuşma kırk yıl sonra notlara dayanmadan yeniden kurulmuşsa canlı anlatım ile birebir kayıt birbirinden ayrılır.
+The author, however, reconstructed the exchange from memory forty years later without any notes|Zaman aralığı ve notların yokluğu son cümledeki ihtiyatı gerekçelendirir.
+The passage was copied without alteration from a transcript checked by both speakers that evening|İki tarafın o akşam kontrol ettiği birebir döküm tam tersine aktarımın güvenilirliğini destekler.
+A complete sound recording of the conversation accompanies the text and matches it word for word|Metinle birebir eşleşen ses kaydı, son cümledeki çekinceyi zayıflatır.
+The author revised the spelling of place names in the index before publication|Dizindeki yer adlarının yazımı konuşmadaki sözlerin doğruluğuyla ilgili değildir.
+The two speakers went on to publish a joint account of their later travels|Ortak seyahat kitabı konuşmanın nasıl kayda geçtiğini açıklamaz.
+
+Sayısal gösterimde belirsizlik|A calendar printed in several languages can make a public event easier to find. ----. For that reason, the organisers printed the name of the month in full instead of using a date such as 04/05.|04/05 biçiminde iki farklı tarih okunabilmesinin nedeni ne?^Gün ve ayın sırası değişebilir. Ayı yazıyla belirtmek 4 Mayıs ile 5 Nisan arasındaki belirsizliği giderir.
+But either the month or the day may come first in a numerical date|Sayısal sıranın değişebildiğini göstererek yazıyla ay kullanma kararını açıklar.
+Most people find the same weekday convenient for attending an event|Uygun hafta gününde uzlaşmak gösterim biçimindeki sorunu açıklamaz.
+The calendar contained no figures of any kind in its first edition|İlk baskıda rakam olmaması ayın sonraki baskıda neden yazıldığını göstermez.
+A small typeface can make the names of the months difficult to read|Küçük harfler okunmayı güçleştiriyorsa ayı tam yazmak tek başına çözüm sağlamaz.
+The organisers had agreed not to mention a particular date until every speaker replied|Tarihi açıklamak için beklemekle tarihi hangi biçimde yazmak ayrı kararlardır.
+
++Tekrarlanan iz|A fragment of a clay seal bore a mark resembling a bird. On the fragment alone, it was impossible to tell whether the mark had been stamped into the wet clay or scratched on later. ----. The repeated flaw on the tip of each wing made the use of a single stamp the likelier explanation.|Tek parçadaki belirsizlikten tekrarlanan kusura geçiş için hangi kanıt gerekli?^Birden çok örnekte aynı noktada görülen kusur, ayrı ayrı çizimden çok aynı damganın kullanılmasını destekler.
+Three other seals turned up with almost identical bird impressions|Ek örnekler aynı kanat kusurunun tekrarını görmeyi mümkün kılar.
+A second photograph of the original fragment was taken from a slightly different angle|Aynı parçanın ikinci fotoğrafı bağımsız bir iz örneği oluşturmaz.
+All the other seals from the site were completely blank on both sides|Diğer bütün örnekler boşsa bir kusurun tekrarı gözlenemez.
+The clay was found to come from a deposit several kilometres away|Kilin geldiği yer şeklin damgalanmış mı çizilmiş mi olduğunu tek başına göstermez.
+A drawing made before the seal broke showed a bird with no wings|Kanatsız bir çizim son cümlede karşılaştırılan kanat uçlarını açıklamaz.
+
+Çözümden soruna ulaşma|The language school introduced a booking system for its conversation sessions. Many places were reserved within minutes, yet tutors regularly faced half-empty rooms. ----. The school responded by allowing students to release their places with one click and automatically offering them to people on a waiting list.|Tek tıkla iptal ve bekleme listesi hangi engeli gideriyor?^Gelemeyenlerin ayırdıkları yerleri serbest bırakması zorsa dolu görünen oturuma az kişi gelebilir. Yeni sistem bu yerleri başkalarına açar.
+Students unable to attend had no simple way to free up their places|Rezervasyonla gerçek katılım arasındaki farkı ve geliştirilen çözümü aynı anda açıklar.
+Tutors often changed the subject of the conversation without consulting their students|Sohbet konusunun değiştirilmesi yerleri serbest bırakma işlemiyle çözülmez.
+The school had stopped accepting reservations before the sessions were announced|Duyurudan önce rezervasyonun kapatılması hızlı dolan yerleri açıklamakta yetersizdir.
+Every student who booked a place attended, but the rooms were too small for the group|Herkesin katılıp sığamadığı sınıf, yarı boş sınıf gözlemiyle çelişir.
+The waiting list was permanently empty because nobody wanted additional practice|Talep olmadığını söylemek hızlı rezervasyonlarla uyuşmaz ve bekleme listesinin işlevini ortadan kaldırır.
+
++Ölçütün değişmesi|An early translation of the poem won praise for preserving the length of every line. A more recent version varies the line lengths considerably. ----. Judged by that criterion, it is the newer version that stays closer to the original.|That criterion hangi açıdan yeni çeviriyi üstün kılmalı?^Yeni çeviri dize uzunluğunda aslına daha uzaktır. Son cümle için, tekrarlanan ses örüntüsü gibi yeni metnin daha iyi koruduğu başka bir ölçüt gerekir.
+Unlike its predecessor, however, it reproduces the intricate pattern of recurring sounds throughout the poem|Seslerin yinelenişini yeni ölçüt yapar ve yeni çevirinin bu yöndeki üstünlüğünü açıklar.
+The earlier translation even retained the exact number of syllables in each line|Hece sayısına da eski çevirinin sadık kalması yeni çeviriyi öne çıkarmaz.
+The new translator decided to dispense with the recurring sounds as well as the original line lengths|Yeni metnin ses örgüsünü de bıraktığını söylerse yeni ölçütle üstünlük kurulamaz.
+A shorter edition containing both translations was later issued for schools|Okul baskısı bilgisi iki çevirinin aslına bağlılığını ölçmez.
+Both translations preserve the poem’s sequence of images equally well|İmgeleri eşit ölçüde korumaları bir çeviriyi diğerinden daha yakın göstermez.
+
+Beklenmeyen sonucun nedeni|A café began serving soup in smaller bowls to reduce food waste. At the end of the month, however, the amount left uneaten had hardly changed. ----. The manager therefore kept the smaller bowls but started offering a second helping only on request.|Yönetici kâseleri koruyup neden ikinci servisi isteğe bağlı hâle getiriyor?^Habersiz ek servis porsiyon küçültmenin etkisini azaltabilir. Yeni uygulama gereksiz ek servisi hedefler.
+Staff had routinely refilled empty bowls without asking first|Kendiliğinden yapılan ek servisi gösterir, yeni kural bu davranışı değiştirir.
+The smaller bowls had never been delivered, and the café had continued using the old ones|Küçük kâseler hiç gelmediyse yöneticinin kullanmayı sürdürdüğü kâseler açıklanamaz.
+Customers had always been required to ask before receiving another helping|Ek servis baştan talebe bağlıysa yönetici yeni bir uygulama başlatmış olmaz.
+The café had stopped serving second helpings as soon as it changed the bowls|İkinci servisin tamamen kesildiği iddiası talebe geçişle sorunun nasıl çözüleceğini açıklamaz.
+The price of the soup was printed in larger letters on the new menu|Fiyatın yazı büyüklüğü porsiyonlarla kalan miktar arasında bir bağ kurmaz.
+
++Zaman dilimi ve oran|A review of the city’s street names found that fewer than one in ten commemorated women. The researchers cautioned against using this figure to describe recent naming practices. ----. Among streets named in the last five years, the proportion was close to one half.|Tüm sokakların oranı ile son beş yıldaki oran neden farklı olabilir?^Adların çoğu eski uygulama döneminden kalmışsa genel dağılım yakın tarihteki adlandırmaların oranını doğrudan yansıtmaz.
+Most names in the survey predated the current policy by many years|Verinin büyük bölümünün eski döneme ait olduğunu göstererek iki oranı bağdaştırır.
+The survey covered only streets that had received their names within the previous five years|İnceleme yalnız son beş yıla aitse aynı küme için iki farklı oran çıkar.
+The researchers had excluded all older streets in order to focus on the present naming policy|Eski sokakların tamamının dışlanması iki küme arasında gereken zaman ayrımını siler.
+Every street bearing a woman’s name had been renamed after a man in the previous year|Kadın adlarının bütünüyle değiştirilmiş olması hem genel orana hem son dönemdeki örneklere ters düşer.
+The city had not assigned a single new street name for more than a decade|On yılı aşkın süredir hiç ad verilmemişse son beş yılda adlandırılan sokakların oranı hesaplanamaz.
