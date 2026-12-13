@@ -88,3 +88,93 @@ Any arrival recorded by only one observer must be an error.|Tek kişinin gördü
 Boxes surrounded by shrubs were certainly used more often.|Gözden kaçma olasılığı, gerçek kullanım sırasını belirlemez.
 A single observation is sufficient whenever the route crosses open land.|Listelerin benzerliği her açık alanda tek gözlemi kesin yeterli kılmaz.
 
+@R-r4|A historian tracing the expression “paper bridge” found it in a merchant’s letter dated 1812. Earlier dictionaries had listed a newspaper column from 1831 as the first known example. The letter seemed to push the history of the expression back nearly two decades. A closer reading, however, complicated the picture. The merchant was describing a temporary bridge made of folded card for a shop-window display. In the newspaper, a “paper bridge” was an agreement that connected two trading houses in theory but had no practical effect. The historian entered both quotations in her files under separate headings. She then asked her assistants to look for earlier references to agreements, not merely for the two words in succession. A search that returned more hits, she warned, might bring them no closer to dating the metaphor.
+
+Anahtar ayrım|What distinction accounts for the historian’s change of approach?|İki tarihte aynı sözcüklerin hangi farklı varlıklara gönderme yaptığını bul.^Bir söz dizisinin erken görünmesi, belirli mecazın da o tarihte var olduğunu kanıtlamaz.
+The same phrase was used literally in one source and figuratively in the other.|Mektupta fiziksel bir maket, gazetede işlevsiz bir anlaşma anlatılır.
+The letter was published in a newspaper before it was sent.|Mektubun yayımlandığına ilişkin bilgi yoktur.
+The merchant and the journalist disagreed about the date of a particular agreement.|İki metin aynı anlaşmayı tarihlendirmiyor.
+The dictionaries had treated the newspaper as a private letter.|Kaynak türleri başlangıçtan beri ayrıdır.
+The shop-window model was described in two different languages.|Metinler arası dil farkı bildirilmez.
+
++Ayrıntı ve anlam|What did the columnist imply by describing the agreement as a “paper bridge”?|Anlaşmanın kâğıt üzerindeki niteliği ile pratikteki sonucunu karşılaştır.^In theory ve no practical effect, benzetmenin dayandığı ayrımı verir.
+It linked the firms on paper but had little effect.|İki işletme kâğıt üzerinde bağlanmış, bunun işleyişe karşılığı olmamıştır.
+It paid for a physical crossing between two warehouses.|Gerçek bir yapı yatırımı bildirilmez.
+It transferred ownership of a shop-window display.|Maket önceki kaynağın konusudur.
+It was the earliest commercial contract ever put in writing.|Deyimin bilinen tarihiyle ilk yazılı ticaret sözleşmesini karıştırır.
+It had already transformed trade between the two firms.|Ticarette fiilî dönüşüm olmadığı vurgulanır.
+
++Yeni kanıt seçimi|Which discovery would most clearly advance the historian’s revised investigation?|Aranan kanıtta hem tarih hem anlam koşulunu denetle.^Gazeteden önceye ait, aynı mecazı anlaşmalar için kullanan açık bir örnek gereklidir.
+An 1820 diary calling an unenforced trade pact a “paper bridge”|1820, 1831’den öncedir ve uygulanmayan anlaşma aynı mecazı taşır.
+An 1805 catalogue advertising models of bridges made of paper|Tarih erkendir fakat örnek fiziksel maketle sınırlıdır.
+An 1840 editorial using the phrase to criticise an ineffective treaty|Anlam uygundur. Tarih bilinen gazete kullanımından sonradır.
+A drawing of the merchant’s display dated 1811|Fiziksel nesnenin tarihi anlaşma mecazını geriye taşımaz.
+An undated list of the names of both trading houses|İki firmanın adı ne mecazın kullanımını ne tarihi gösterir.
+
++Yazar tutumu|Why might “more hits” fail to date the metaphor more precisely?|Arama motorunun neyi eşleştirdiğini ve tarihçinin neyi sorduğunu ayır.^Sözcüklerin birlikte bulunduğu kayıtların yalnız bir bölümü aranan anlamda olabilir.
+Many matches could contain the words without using them in the relevant sense.|Eşleşme sayısı büyürken mecaza ilişkin erken kanıt sayısı değişmeyebilir.
+The historian had ruled out every source except printed dictionaries.|Asistanlar anlaşmalara yapılan göndermeleri de arayacaktır.
+The phrase was absent from both sources under discussion.|Her iki metin de sözcükleri içerir.
+All records earlier than 1831 had been destroyed.|1812 tarihli mektup bu iddiayla çelişir.
+The assistants were forbidden to examine the surrounding sentences.|Aranan anlamı belirlemek için bağlamı incelemeleri gerekir.
+
+@R-r5|A design competition for a footbridge asked entrants to minimise the amount of steel used. One team proposed an exceptionally light structure with joints that could be reached only by closing the bridge and bringing in a crane. A rival entry used more steel but placed the joints where a small crew could inspect them from the walkway. The judges initially ranked the lighter design first. Before the award was announced, the town pointed out that the bridge would provide the only direct pedestrian link between two neighbourhoods. The judges then requested estimates of the hours for which each bridge would have to close over a thirty-year period. They did not discard the original criterion. They published separate rankings for material use and expected disruption, explaining that a single combined score would conceal how much weight they had given to a day without a crossing.
+
+Karşıt tasarımlar|What practical advantage did the heavier design offer?|İkinci tasarımda denetim ekibinin nerede durabileceğine bak.^Fazladan çelik ile bağlantı noktalarına erişilebilirlik ayrı ölçütlerdir.
+The crew could inspect the joints directly from the walkway.|Küçük bir ekip yaya yolundan bağlantı noktalarına ulaşabilir.
+Its construction required less steel than its competitor’s.|Daha ağır tasarım daha çok çelik kullanır.
+It eliminated any need to inspect joints over thirty years.|Kolay denetim denetim ihtiyacının bitmesi değildir.
+It provided a second crossing if the first bridge closed.|İki ayrı köprü yapılması planlanmıyor. Bunlar rakip tasarımlardır.
+It allowed a crane to be stored permanently on the bridge.|Kalıcı vinç önerisi yoktur.
+
+Neden ve sonuç|Why did the town’s intervention matter to the judges?|Kapanışın bu yerleşim için özel önemini bul.^Tek doğrudan yaya bağlantısı bilgisi, denetim süresinin kullanıcılar açısından önemini artırır.
+Closures would cut off the only direct link for pedestrians.|Denetim için kapanacak tek doğrudan güzergâh, yayaların erişimini etkiler.
+The town had banned the use of steel in pedestrian structures.|Çelik yasağı yoktur. Miktarı bir değerlendirme ölçütüdür.
+Residents had already rejected both proposed designs in a vote.|Halk oylaması bildirilmez.
+The judges had been asked to build two bridges instead of one.|İki mahalleyi bağlayan tek köprü değerlendiriliyor.
+The town wanted all estimates to be based on a single day.|İstenen tahmin dönemi otuz yıldır.
+
++Değerlendirme ilkesi|What concern motivated the publication of two rankings?|Birleşik puanın gizleyebileceği kararın sayısal mı yoksa değer yargısıyla ilgili mi olduğunu düşün.^İki farklı maliyeti tek sayıya indirmek, aralarındaki göreli öneme ilişkin bir seçim gerektirir.
+A single mark would obscure how the criteria had been weighted.|Tek puan, malzeme tasarrufuna karşı erişim kaybına ne kadar ağırlık verildiğini gizleyebilirdi.
+The two designs used precisely the same amount of steel.|Çelik miktarları farklıdır.
+The judges believed that future closures could be measured with absolute certainty.|İleriye yönelik tahminler istendi. Kesin ölçümlerden söz edilmez.
+The competition rules prohibited any comparison between entries.|Başvurular zaten sıralanmıştır.
+The town had withdrawn the original requirement to conserve material.|İlk ölçüt korunmuştur.
+
++Metinsel sınır|Which question remains unanswered by the passage?|Sonuç olarak yayımlanan bilgilerle verilmiş bir ödül kararını ayır.^Metinde ilk sıralama ve yeni ölçütler açıklanır. Nihai kazananın bildirilip bildirilmediğine bak.
+Which of the entries ultimately received the award?|İlk sıradaki tasarım belli olsa da son ödül kararı belirtilmez.
+What were entrants originally asked to minimise?|Çelik kullanımını en aza indirme istenmiştir.
+Could the lighter bridge be inspected without closing it?|Bağlantılara erişmek için kapanış gerektiği söylenmiştir.
+How long a period were the revised estimates to cover?|Otuz yıllık dönem açıkça belirtilir.
+Did the judges retain material use as a criterion?|Özgün ölçütün atılmadığı doğrudan ifade edilir.
+
+@R-r6|A novelist tells the story of a village flood through the minutes of a committee meeting. The document records motions, votes and a lengthy dispute about the cost of replacing a gate. It makes no direct reference to a family stranded on the far bank. Halfway through the novel, however, the reader encounters the clerk’s rough notes. In the margin, between two estimates for the gate, he has written, “Someone must fetch the boat.” The sentence has been crossed out. A conventional mystery might now ask who struck it through. This novel never answers that question. Instead, it returns to the official minutes, which the reader is likely to find less reassuring the second time round. Their orderly account has not changed by a single word. What has changed is the reader’s sense of what that order may have cost.
+
+Ayrıntı|Where does the appeal to fetch a boat appear?|Nihai belgeyle kâtibin hazırlık aşamasındaki notlarını ayır.^In the margin ifadesinin bağlı olduğu belge, kâtibin taslak notlarıdır.
+In the margin of the clerk’s preliminary notes|Tekne çağrısı taslak notların kenarında, iki masraf hesabı arasında bulunur.
+In a motion adopted by the committee|Tutanağa geçen kabul edilmiş bir önerge değildir.
+In the final sentence of the published minutes|Resmî tutanakta tekne çağrısı bulunmaz.
+In a message sent by the stranded family|Notun kaynağı olarak aileden bir ileti belirtilmez.
+In a revised estimate of the cost of a boat|Hesaplar tekne değil kapı içindir.
+
++Edebî işlev|What is the effect of showing the reader the rough notes?|İkinci kez okunan metin değişmiyorsa okurun yorumunu değiştiren yeni bilgi nedir?^Çıkarılmış bir satır, düzenli kaydın neyi dışarıda bırakmış olabileceğini düşündürür.
+It exposes a potential omission in the official account.|Kenardaki silinmiş çağrı tutanağın önemli bir durumu dışarıda bırakmış olabileceğini görünür kılar.
+It establishes exactly who prevented a rescue.|Satırı kimin çizdiği bile yanıtlanmaz. Kurtarmayı kimin önlediği bilinmez.
+It shows that the gate was never discussed at the meeting.|Masraf tartışması her iki kayıtta da izlenebilir.
+It confirms that the clerk later rewrote the entire official document.|Yeniden okunan tutanak aynı sözcüklerle durur.
+It turns the missing boat into a puzzle solved in the final chapter.|Yazar çözülen bir kimlik bilmecesi yerine okumanın değişimini vurgular.
+
++Bağlamsal yorum|What does “what that order may have cost” most plausibly refer to?|İlk bölümdeki gerçek parasal giderle son cümledeki cost kullanımını karşılaştır.^Son cümledeki bedel, anlatının düzenli görünmesi uğruna hangi deneyimlerin görünmez kalmış olabileceğidir.
+The omission of a human emergency for the sake of a neat record|Düzenli kayıt, tehlikedeki aileye ilişkin acil kaygıyı görünmez kılmış olabilir.
+The extra fee the committee paid for a clean copy of the minutes|Kâtibin ücretine ilişkin veri yoktur.
+The unexpectedly high cost of replacing the gate damaged in the flood|Kapı maliyeti önceki somut tartışmadır. Son ifade anlatı düzenini sorgular.
+The price of hiring a boat for a committee excursion|Gezi için tekne kiralama anlatılmıyor.
+The amount of money saved by crossing out one line|Bir satırın çıkarılmasından maddi kazanç belirtilmez.
+
++Anlatıcı ve belirsizlik|Which conclusion would go beyond the information provided?|Olayın açık kanıtıyla bir kişinin niyeti hakkındaki iddiayı ayır.^Çizilmiş bir satır gözlenebilir. Kimin hangi amaçla çizdiği metinde yanıtlanmaz.
+The clerk crossed out the line to shield the committee.|Silme eyleminin faili ve amacı bilinmemektedir. Bu ikisini kesinleştirmek kanıtı aşar.
+The official minutes include a discussion of the gate.|Masrafa ilişkin uzun tartışma açıkça belirtilir.
+The reader encounters the official account more than once.|Romanın tutanağa döndüğü söylenir.
+The rough notes contain a line that was struck through.|Satırın üzerinin çizildiği bildirilmiştir.
+The novel leaves a question about the deletion unresolved.|Kimin çizdiği sorusunun yanıtlanmadığı doğrudan belirtilir.
+
