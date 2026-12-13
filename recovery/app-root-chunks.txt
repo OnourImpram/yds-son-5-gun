@@ -1,0 +1,138 @@
+APP RECOVERY CHUNKS — exact account-state functions read before environment failure.
+These functions were read just before browser-ready. Declarations/helpers can be merged
+with the surrounding v5 UI. This is a recovery artifact, not a deployable JS module.
+
+--- imports and shared definitions ---
+import * as engine from './engine.js';
+import * as api from './api.js';
+import {EXAM_CALENDAR} from './config.js';
+import {icon,studyMark} from './icons.js';
+import {getOfflineState,requestOfflineUpdate} from './offline.js';
+import {
+  modes as quizModes, timerText, answerFor, blankAnswer, normalizeStudy,
+  parseBackup, validDocument, runCounts, nextInRun, finalizeRun, captureRun,
+  clockValue as remainingTime
+} from './study-session.js';
+
+const localDay = (d = Date.now()) => engine.studyDate(d);
+const dateText = (value,options) => new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',...options}).format(new Date(value));
+const dateValid = value => typeof value==='string' && engine.isStudyDate(value);
+const defaults = () => ({startDate:localDay(),dailyMinutes:45,target:90,examDate:EXAM_CALENDAR.date});
+const fallbackState = () => engine.createProgress(defaults());
+const studyContext = () => ({defaults:defaults(),questions:questionMap,bank});
+const normalizeState = (data,preferences={}) => normalizeStudy(data,preferences,studyContext());
+let pendingWrites=0,queuedSave=null,blockedCode='',guestUnsaved=false,guestCorrupt=false;
+let readSequence=0,adminRequest=0,restoreUnavailable=false,renderedDay='';
+let historyType='',historyCause='',historyWindow='all',historyConfidence=false;
+let lessonDraft='',lessonDirty=false,wordSessionGoal=0;
+const unsaved = () => ready && (identity ? pendingWrites>0 || cloudBlocked : guestUnsaved);
+const guestConflictText = 'Kayıt başka bir sekmede değişti. Bu sekmedeki çalışmanı yedekleyip güncel cihaz kaydını açabilirsin.';
+
+function readGuest(){
+  storageProblem='';guestConflict=guestUnsaved=guestCorrupt=false;guestSnapshot=null;
+  state=fallbackState();profile={};
+  try {
+    guestSnapshot=localStorage.getItem(storageKey);
+    if(guestSnapshot===null)return;
+    const saved=JSON.parse(guestSnapshot);
+    if(!validDocument(saved?.profile||{}) || !validDocument(saved?.progress))throw Error();
+    profile=saved.profile||{};
+    state=normalizeState(saved.progress,profile);
+  } catch {
+    guestCorrupt=guestSnapshot!==null;
+    storageProblem=guestCorrupt
+      ? 'Cihazdaki eski kayıt okunamadı. Üzerine yazılmadı. Eski dosyayı saklayabilir veya geçerli bir yedek seçebilirsin.'
+      : 'Tarayıcı cihaz kaydını açamadı. Çalışmaların bu sekmede kalabilir. Kapatmadan önce yedek indir.';
+  }
+}
+
+--- persistence and account switching ---
+function storeGuest(nextProfile,nextState,replaceCorrupt=false){
+  try {
+    if(guestConflict||localStorage.getItem(storageKey)!==guestSnapshot){
+      guestConflict=true;storageProblem=guestConflictText;
+    } else if(!guestCorrupt || replaceCorrupt) {
+      const snapshot=JSON.stringify({profile:nextProfile,progress:nextState});
+      localStorage.setItem(storageKey,snapshot);
+      guestSnapshot=snapshot;guestCorrupt=false;guestUnsaved=false;storageProblem='';
+      return true;
+    }
+  } catch {storageProblem='Bu tarayıcı ilerlemeyi saklayamıyor. Ayarlardan bir yedek indir.';}
+  return false;
+}
+function cloudProblem(error){
+  cloudBlocked=true;blockedCode=error.code||'UNAVAILABLE';
+  storageProblem=blockedCode==='CONFLICT'
+    ?'Diğer oturumda daha yeni bir kayıt var. Bu sekmenin yedeğini indirip hesap kaydını yeniden yükleyebilirsin.'
+    :blockedCode==='VALIDATION'
+    ?'Hesap kaydı kabul edilmedi. Değişikliklerin bu sekmede. Yedek indirip bilgilerini kontrol et.'
+    :'Hesaba kayıt durdu. Değişikliklerin yalnızca bu sekmede. Bağlantını kontrol edip yeniden dene veya yedek indir.';
+  updateStatus();toast(storageProblem);
+}
+function scheduleSave(which='progress'){
+  if(!ready || accountLoadFailure || restoreUnavailable || identity?.recovery)return Promise.resolve(false);
+  if(!identity){
+    const ok=storeGuest(profile,state);
+    guestUnsaved=!ok;updateStatus();
+    if(!ok)toast(storageProblem);
+    return Promise.resolve(ok);
+  }
+  if(cloudBlocked)return Promise.resolve(false);
+  // Coalesce edits still waiting to be sent. Once a write begins its revision
+  // and snapshot are immutable. Each following write sees the returned revision.
+  const epoch=accountEpoch;
+  if(queuedSave){
+    if(which==='account')queuedSave.both=true;
+    return serial;
+  }
+  const job={both:which==='account'};queuedSave=job;pendingWrites++;updateStatus();
+  serial=serial.then(async()=>{
+    if(epoch!==accountEpoch)return false;
+    queuedSave=null;
+    try {
+      if(cloudBlocked)return false;
+      if(job.both){
+        const result=await api.saveAccount(structuredClone(profile),structuredClone(state),profileRev,progressRev);
+        if(epoch!==accountEpoch)return false;
+        profileRev=result.profile.revision;progressRev=result.progress.revision;
+      } else {
+        const result=await api.saveProgress(structuredClone(state),progressRev);
+        if(epoch!==accountEpoch)return false;
+        progressRev=result.revision;
+      }
+      return true;
+    } catch(err){
+      if(epoch===accountEpoch)cloudProblem(err);
+      return false;
+    } finally {
+      if(epoch===accountEpoch){pendingWrites--;updateStatus();}
+    }
+  });
+  return serial;
+}
+function rebind(){
+  accountEpoch++;readSequence++;adminRequest++;serial=Promise.resolve();pendingWrites=0;queuedSave=null;
+  cloudBlocked=accountLoadFailure=restoreUnavailable=false;storageProblem=blockedCode='';
+  guestConflict=guestUnsaved=guestCorrupt=false;guestSnapshot=null;
+  profileRev=progressRev=0;resetView();
+}
+function resetView(){
+  closeModal();activeAudio?.pause();activeAudio=null;
+  dayPicked=0;phasePicked=-1;wordId='';revealed=false;wordDone=false;wordDraft='';lessonPicked='';
+  wordSearch='';wordFilter='all';direction='en-tr';gradedWords=new Set();origin=null;resultsOpen=false;
+  pendingImport=null;reviewNumber=0;adminRows=null;adminDetail=null;adminError='';adminLoading=false;elapsedStart=0;
+  lessonDraft='';lessonDirty=false;wordSessionGoal=0;analyticsTab='overview';historyType=historyCause='';
+  historyWindow='all';historyConfidence=false;historyLimit=40;quizSummaryTab='all';
+  quizSetup='adaptive';practiceCount=10;examForm='A';enduranceMinutes=30;selectedType='';renderedDay='';
+}
+async function openAccount(user){
+  const epoch=accountEpoch;
+  const [p,s]=await Promise.all([api.loadProfile(),api.loadProgress()]);
+  if(epoch!==accountEpoch)return false;
+  if(!validDocument(p?.data)||!validDocument(s?.data)||
+      !Number.isSafeInteger(p.revision)||!Number.isSafeInteger(s.revision))throw Error('Hesap kaydı doğrulanamadı.');
+  const loaded=normalizeState(s.data,p.data);
+  rebind();identity=user;profile=p.data;profileRev=p.revision;progressRev=s.revision;state=loaded;
+  authMode=user.recovery?'recovery':'login';authMessage='';
+  return true;
+}
