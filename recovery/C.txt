@@ -509,3 +509,66 @@ The council is reportedly reconsidering its decision to allow parking at all hou
 Reports suggest that the council has abandoned its plan to ban overnight parking near the dunes.|Değerlendirme sürecini vazgeçme kararıyla değiştirir.
 The council has asked motorists to consider avoiding the dunes at night.|Düşünmesi beklenen tarafı sürücüler yapar ve park yasağını öğüde çevirir.
 
+Çift yönlü bağ|Two editions of the recipe give exactly the same quantities of flour and water. ----. This small difference in sequence may help explain why one dough is easier to handle, even before any extra flour is added.|Boşluktan sonra this small difference in sequence hangi bilgiyi gerektiriyor?^Aynı miktarlar sabit kalırken iki uygulamada bir işlem farklı sırada yer almalıdır.
+One adds salt at the start, the other after the dough rests|Tuzun ne zaman eklendiği iki ayrı işlem sırası sunar.
+Both specify the same amount of salt as well|Aynı miktar bilgisi sıra farkı oluşturmaz.
+The first was printed in a much larger typeface than the second|Dizgi farkı hamurun işlenmesiyle ilgili değildir.
+In both, the ingredients are combined in precisely the same order|Sonraki cümlenin varsaydığı işlem farkını reddeder.
+The newer edition includes a photograph of the finished loaf|Son ürün fotoğrafı karıştırma sırasına bilgi eklemez.
+
++Örnekten ilkeye|A field guide used a single drawing to illustrate each variety of apple. Students soon learnt to match the drawings but struggled with fruit from the orchard. ----. The revised guide therefore showed several specimens of each variety, including unusually pale and irregularly shaped ones.|Yeni baskıdaki değişiklik hangi eski eksikliği gideriyor?^Örnek sayısının artması, aynı sınıf içindeki görünüş farklarını öğretmeye yarar.
+Fruit of a single variety can vary considerably in appearance|Tek çizim aynı çeşit içindeki biçim ve renk değişkenliğini göstermiyordu.
+The names of the varieties had been printed in both local languages|Dil bilgisi soluk ve düzensiz örnekler eklemeyi açıklamaz.
+The orchard had stopped admitting students during the harvest|Erişim kısıtlaması tanıma sorununun mekanizmasını vermez.
+Each apple in the orchard matched its illustration exactly|Gerçek meyvede zorlanmayla ve farklı örnek ihtiyacıyla çelişir.
+The students were especially interested in how the guide was bound|Ciltleme ilgisi görsel çeşitlendirmeyi gerekçelendirmez.
+
+Gönderim ve sonuç|The publisher allowed reviewers to quote freely from the advance copy. ----. When the final edition appeared, several reviews consequently praised passages that readers could no longer find.|Sonuçtaki no longer find ifadesini doğuran değişikliği ara.^Ön kopyada okunabilen bir parçanın yayımlanan metinden çıkarılması iki cümleyi birbirine bağlar.
+The author subsequently cut three scenes without informing the reviewers|Eleştirmenlerin habersiz kaldığı çıkarmalar, baskıda bulunamayan övgü konusu bölümleri açıklar.
+Reviewers had already agreed never to mention the book’s contents|İçerikten söz etmeme kararı belirli bölümlere övgüyle uyumsuzdur.
+The advance copies were identical in wording to the final edition|Aynı metin korunursa kaybolan bölümler açıklanmaz.
+The publisher arranged a larger print run than originally planned|Tiraj değişikliği belirli metinleri ortadan kaldırmaz.
+A bookseller offered a discount to readers who ordered early|Fiyat politikası metin farkı oluşturmaz.
+
++Karşılaştırma koşulu|A coastal watch recorded more sightings of small boats in July than in June. Volunteers had also spent twice as many hours on duty in July. ----. On this measure, June turned out to have been the busier month.|On this measure ifadesinin gerektirdiği yeni ölçütü belirle.^Gözlem süresi uzadığında toplam adet ile saat başına düşen adet farklı sıralamalar verebilir.
+The coordinator therefore calculated sightings per hour in each month|Gözlem saatine göre düzeltilmiş oran iki ayın sırasını değiştirebilir.
+The coordinator added the sightings from both months to obtain a single total|Birleşik toplam iki ayı ayrı ayrı karşılaştıramaz.
+The volunteers recorded only the names of the boats seen in July|Tek ayın isimleri iki ayın yoğunluğunu karşılaştırmaz.
+The coordinator compared the monthly totals without adjusting for time on duty|Ham toplamda temmuz daha yüksektir. Son cümle açıklanmaz.
+A longer shift was scheduled for the following August|Gelecek ayın vardiyası haziran ve temmuz için ölçüt olmaz.
+
+Süreç dışı ayrıntı|2|Her cümlenin aynı hatayı saptama ya da düzeltme sürecine katkısını değerlendir.^Kopyadaki eksik satırları fark ettiren karşılaştırmadan yeni sayfa düzenine geçişi izle.
+A proofreader noticed that the last line of several entries was missing from a printed glossary.|Sorun tanıtılır. Son satırlar baskıda eksiktir.
+The glossary had originally been commissioned to standardise the spelling of regional dishes.|Sözlüğün sipariş amacı baskıdaki satır kaybını incelemeye katkı sağlamaz.
+She checked the corresponding files and found the lines intact.|Eksiklerin kaynakta bulunup bulunmadığını denetler.
+A test print revealed that the text extended below the printable area.|Kayıpların baskı aşamasındaki nedenini gösterir.
+Moving the lower margin up by a centimetre brought the missing lines back into view.|Bulunan nedene uygun düzeltmeyi bildirir.
+
+Gönderim zinciri|4|Sözcük ortaklığı yerine incelenen sesin kaynağını takip et.^Dışarıdan geldiği sanılan sesin içerideki düzeneğe bağlandığı dört cümleyi birleştir.
+During a recording session, a faint whistle kept interrupting the quiet passages.|Araştırılacak ses problemini tanıtır.
+The musicians first suspected traffic and shut the studio windows.|İlk açıklamayı ve sınamayı verir.
+When the noise persisted, the engineer switched off the ceiling fan.|İlk denemenin ardından yeni olası kaynağı sınar.
+The studio windows had been designed to give visiting conductors a view of the garden.|Pencerelerin manzara amacı ıslığın kaynağını belirleme sürecinden kopar.
+The silence that followed led the group to record the remaining passages with the fan off.|Fan kapatılınca gelen sessizliği karara bağlar.
+
+Ana konu ve örnek|1|İlk cümleyi de çıkarma adayı olarak dene. Kalan dizinin bağımsız başlayıp başlamadığına bak.^Paragraf bir bitki adının tarihini mi, iki paketin içeriğini nasıl ayırt ettiklerini mi açıklıyor?
+The local name for the striped bean appears in a wedding song collected in the valley.|Adın şarkıdaki geçmişi karışan tohumları ayırma işleminde kullanılmaz.
+Two packets of bean seeds reached the nursery with their labels detached.|Karışıklığı bağımsız bir girişle tanıtır.
+To identify the contents, the gardener planted a few seeds from each packet in separate trays.|Paketleri ayırmak için yöntemi açıklar.
+Only the seedlings in the second tray developed the purple stems shown in the supplier’s photograph.|İkinci tepsi için ayırt edici bulgu verir.
+This enabled the gardener to reattach both labels before selling the rest of the seeds.|Bulguyu etiketleri geri takma sonucuna bağlar.
+
+Süreç sonu|5|Hangi cümlede yolcuların sorularıyla ilgili açıklama tamamlanıyor?^İki saat arasındaki farkın bulunması ve nedeninin giderilmesi aynı zincirdedir.
+Passengers leaving the station repeatedly asked why the platform clock ran fast.|Gözlenen zaman farkıyla başlar.
+A clerk compared it with the clock in the waiting room and found a discrepancy of four minutes.|Fark ölçülür.
+A check against the time signal showed that it was actually the waiting-room clock that was slow.|Hangi saatin hatalı olduğu bağımsız ölçütle bulunur.
+Once that clock was reset, the enquiries ceased.|Düzeltmenin yolcuların soruları üzerindeki sonucunu verir.
+The waiting room also displayed a set of photographs of the town’s first steam engines.|Aynı mekânı anan fotoğraf bilgisi saat farkı açıklamasına katılmaz.
+
+Neden zinciri|3|Bir uygulamanın niçin beklenenden az kullanıldığını açıklayan cümleleri bul.^Toplama programı, boş kutu, erişim engeli ve çözüm birlikte okunur.
+A housing association introduced a box for the return of borrowed tools outside office hours.|Mesai dışı iade uygulamasını açıklar.
+For the first month, however, the box was almost always empty.|Düşük kullanım sorununu gösterir.
+The association calculated the replacement value of its tools at the start of each financial year.|Aletlerin yıllık değer hesabı kutunun boş kalmasını açıklamaz.
+A tenant pointed out that the gate leading to it was locked whenever the office closed.|Erişimi engelleyen koşulu belirler.
+Relocating the box to the street side of the gate soon increased the number of returns.|Kapı sorununu gidermenin sonucu verilir.
+
