@@ -5,15 +5,20 @@
     "steps": [
       "Boşluğu kapatıp cümlenin olayını Türkçe birkaç sözcükle söyle. Varsa but, even, still ve no longer gibi işaretleri ekle.",
       "Boşluğa gelecek sözcük türünü ve tamamlayıcıyı belirle. Örneğin allow someone to do ile prevent someone from doing aynı yapıyı almaz.",
-      "En yakın iki seçeneği tüm cümle içinde oku. Yalnız sözlük anlamını değil, anlam derecesini denetle: azaltmak ile ortadan kaldırmak aynı sonuç değildir."
+      "En yakın iki seçeneği tam cümlede dene. “Azaldı” gerekçen varsa hangi bilgi sana “tamamen bitti” deme hakkı vermiyor?"
     ],
     "example": {
-      "stem": "The new lining did not eliminate leakage, but it did ___ it. Which fits: curb or conceal?",
+      "stem": "The new lining did not eliminate leakage, but it did ___ it. In a one-hour test, the amount of water lost fell from 80 ml to 25 ml. Would you choose “conceal” or “curb”?",
       "answer": "curb",
-      "explanation": "Did not eliminate bir derece sınırı koyar. Curb sızıntıyı sınırlar. Conceal sızıntıyı gizleyebilir, ancak miktarın azaldığını söylemez."
+      "explanation": "Sızıntının sürdüğünü 25 ml, azaldığını 80 ml ile karşılaştırma gösterir. Curb, miktarı sınırlamaktır. Conceal sızıntının fark edilmesini zorlaştırabilir. Ölçülen kayıp bu ikinci anlamı desteklemez."
     },
     "trap": "Sözcüğün olumlu veya olumsuz tınısı tek başına ayrım sağlamaz. Kalıbı ve eylemin nesnesini birlikte oku.",
-    "practice": "İki yeni cümle yaz. Birinde qualify a claim ile iddianın kapsamını daralt, diğerinde verify a claim ile doğrulamayı anlat."
+    "practice": "Önce “The new figures qualify our claim” cümlesine, sonra “The new figures verify our claim” cümlesine birer devam yaz. Birinci devam kapsamı daraltsın. İkincisi aynı iddiaya bağımsız bir doğrulama sunsun.",
+    "transfer": {
+      "stem": "The second survey did not overturn the original finding. It did, however, ___ it by showing that the pattern occurred only among first-time visitors. Would you choose “verify”, “qualify” or “withdraw”?",
+      "answer": "qualify",
+      "explanation": "İlk bulgu bütünüyle geri çekilmiyor. Only among first-time visitors, bulgunun kimler için geçerli olduğunu daraltıyor. Qualify burada bir iddiaya sınır koyar. Verify doğrulamayı, withdraw ise geri çekmeyi öne çıkarır. Those results qualify our claim ifadesi bu bağlamda “Bu sonuçlar iddiamıza bir sınır getiriyor” demektir."
+    }
   },
   "grammar": {
     "title": "Cümlenin iskeletini görünür kıl",
@@ -24,28 +29,38 @@
       "Zaman, kip ve çatıyı ayrı ayrı denetle. By the time ile bir referans noktası verilen geçmişte hangi işin daha önce bittiğini belirle."
     ],
     "example": {
-      "stem": "The number of doors that require new hinges ___ fallen since March. Which fits: has or have?",
+      "stem": "The number of doors that require new hinges ___ fallen since March. Would you use “has” or “have”?",
       "answer": "has",
       "explanation": "Ana özne the number. That require new hinges, doors sözcüğünü niteler. İçte require çoğul, ana yüklem has fallen tekil olur."
     },
     "trap": "The number of ile a number of aynı uyumu kurmaz. A number of doors have ... çoğul öznelerden söz eder.",
-    "practice": "The number of requests that need a signature has risen cümlesinde iki yüklemin öznesini ayrı ayrı bul. Ardından A number of requests ile başlayan yeni bir cümle kur."
+    "practice": "Yedek anahtar cümlesini “The caretaker” öznesiyle etkin çatıya çevir. İki olayı gün sırasına koy. Anahtarları gönderen kişi görünür hâle gelince had been sent nasıl değişiyor?",
+    "transfer": {
+      "stem": "By the time the doors that ___ new locks were inspected last Friday, the spare keys ___ to the manager two days earlier. Which pair fits? A) needs / have been sent   B) needed / had been sent   C) needed / had sent",
+      "answer": "B) needed / had been sent",
+      "explanation": "Önce that needed new locks bölümünü kapat. Kapılar cuma günü denetlenmiş, yedek anahtarlar iki gün önce gönderilmiş. Anahtarlar gönderilen nesne olduğu için had been sent gerekir. C seçeneğinde anahtarlar eyleyen olur. A’da needs çoğul doors ile uyuşmaz, have been sent ise geçmişteki cuma gününü referans almaz."
+    }
   },
   "cloze": {
     "title": "Boşluğun iki yanını birlikte oku",
     "objective": "Bir paragrafta yerel dil bilgisini, önceki cümlenin amacı ve sonraki cümlenin yönüyle birleştir.",
     "steps": [
-      "Seçenekleri incelemeden parçayı baştan sona oku. Her cümlenin işini bir kelimeyle not et: amaç, yöntem, sınır veya sonuç.",
-      "Boşluğun iki yanındaki biçimsel işareti bul. An isim ister, to bağlama göre mastar veya edat olabilir.",
+      "Seçeneklere geçmeden parçayı baştan sona oku. Her cümlenin görevini amaç, yöntem, sınır veya sonuç gibi kısa bir ifadeyle yaz.",
+      "İki yandaki biçim ipuçlarına bak. Bir tanımlıktan sonra sıfatla genişleyebilen bir ad öbeği gelebilir. To ise bağlama göre edat veya mastar işareti olabilir.",
       "Çözümü yerleştirip komşu cümleyi tekrar oku. Örneğin sonuç bağlacını ancak ikinci cümle birinciden sonuç çıkarıyorsa seç."
     ],
     "example": {
-      "stem": "Every entry had a date. ___, three entries lacked a place of origin. Which transition fits: Nevertheless or Consequently?",
+      "stem": "Every entry had a date. ___, three entries lacked a place of origin. Would you choose “Consequently” or “Nevertheless”?",
       "answer": "Nevertheless",
       "explanation": "Tarih alanının dolu olmasından köken alanının eksikliği çıkmaz. Nevertheless, tamamlanan bilgiye rağmen başka bir alanda eksikliği gösterir."
     },
     "trap": "Bir paragrafın bütün boşluklarında aynı stratejiyi kullanma. Bir boşluğun anahtarı edat kalıbı, diğerininki iki cümle arasındaki ödünleme olabilir.",
-    "practice": "Bir cloze parçasında önce en güvenli boşluğu doldur. Sonraki iki boşluk için ayrı ayrı hangi sözcüğün gerekçeni değiştireceğini belirt."
+    "practice": "Metni “Online orders were missing. ___, the reported total was too low.” biçiminde yeniden kur. Bu kez hangi bağlacı seçersin? Değişen neden–sonuç ilişkisini bir cümleyle açıkla ve insist on ile yeni bir örnek yaz.",
+    "transfer": {
+      "stem": "The team recorded every sale made at the front desk. (1) ___, online orders were missing. To estimate total sales, the manager insisted (2) ___ adding those orders before publishing the figures. Choose between “Therefore” and “However” for (1), then “on” and “to” for (2).",
+      "answer": "(1) However  ·  (2) on",
+      "explanation": "İlk boşluk metnin yönüne bağlıdır. Gişedeki bütün satışların kayda alınmış olması, çevrim içi satışların eksik olmasına yol açmaz. However kapsamdaki boşluğu gösterir. İkinci karar yereldir. Insist on + -ing, bir şeyin yapılmasında ısrar etmek demektir. İki sözcüğü yerleştirince yöneticinin neden ekleme istediği anlaşılır."
+    }
   },
   "sentence": {
     "title": "Yarım cümlenin açıklık bıraktığı ilişkiyi bul",
@@ -56,12 +71,17 @@
       "Kurulan tam cümlede zamirlerin dayanağını ve zaman sırasını denetle. Dil bilgisi doğru olan bir seçenek anlamda başarısız olabilir."
     ],
     "example": {
-      "stem": "Although the lamps had been installed in every room, ___ . Which continuation fits: the building still had no electricity / the installers had put in all the lamps?",
+      "stem": "Although the lamps had been installed in every room, ___. Which ending fits? A) the building still had no electricity   B) the installers had put in all the lamps",
       "answer": "the building still had no electricity",
       "explanation": "Lambaların varlığı aydınlatma beklentisi doğurur. Elektrik yokluğu beklentiyi bozar. Diğer seçenek ilk bölümü tekrarlar."
     },
     "trap": "Although gördüğünde olumsuz kelime aramakla yetinme. İki olumlu cümle de beklentiye aykırı sonuçla bağlanabilir.",
-    "practice": "Bir tamamlamayı seçtikten sonra bağlacı because yap. Kurduğun ilişkinin neden değiştiğini bir cümleyle açıkla."
+    "practice": "“The map may be included only if the publisher obtains permission” cümlesini çevir. İzin verilmesine rağmen haritanın basılmadığı tutarlı bir durum yaz. Böylece gerekli koşulla yeterli koşulu kendi örneğinde ayır.",
+    "transfer": {
+      "stem": "Unless the publisher obtains permission to reproduce the map, ___. Which ending follows? A) the publisher will reproduce it precisely because permission was refused   B) permission has already been granted   C) the map will have to be omitted",
+      "answer": "C) the map will have to be omitted",
+      "explanation": "Unless bölümünü if the publisher does not obtain permission olarak aç. İzin çıkmazsa haritanın çıkarılması anlamlı bir sonuçtur. B bitmiş bir kararı koşul gibi sunar. A ise iznin reddini çoğaltma gerekçesi yapar. İzin çıkması tek başına haritanın basılacağı güvencesini de vermez."
+    }
   },
   "translation": {
     "title": "İki dil arasında anlam bileşenlerini koru",
@@ -72,12 +92,17 @@
       "En güçlü iki seçeneği kaynak dile geri çevir. Birinde olmayan neden, kesinlik veya zorunluluk eklenmişse ele."
     ],
     "example": {
-      "stem": "The delay need not indicate a fault. Which is closer: Gecikme mutlaka bir arızaya işaret etmez / Gecikme bir arızaya işaret edemez?",
+      "stem": "The delay need not indicate a fault. Which version is closer? A) Gecikme mutlaka bir arızaya işaret etmez.   B) Gecikme bir arızaya işaret edemez.",
       "answer": "Gecikme mutlaka bir arızaya işaret etmez.",
       "explanation": "Need not indicate çıkarımın zorunlu olmadığını bildirir. Cannot indicate olsaydı arıza ihtimali dışlanırdı."
     },
-    "trap": "Only if gerekli, if yeterli koşul anlatabilir. X only if Y ile Y happens whenever X aynı yönü kurar; Y alone guarantees X kurmaz.",
-    "practice": "“Arızanın giderilmiş olması, gecikmenin sona erdiği anlamına gelmek zorunda değildir” cümlesini İngilizceye çevir. Need not mean ve zaman ilişkisini denetle."
+    "trap": "X only if Y ifadesinde X gerçekleşirse Y gerekir. Y’nin gerçekleşmesi tek başına X’i garanti etmez. “Y olursa X olabilir” ile “Y olursa X mutlaka olur” arasındaki kip farkını da denetle.",
+    "practice": "“İki başvurunun geri çekilmesi, geri kalanların onaylandığı anlamına gelmez” cümlesini İngilizceye çevir. Çevirini geri okurken olumsuzluğun çıkarıma mı, onay eylemine mi bağlandığını belirt.",
+    "transfer": {
+      "stem": "“Bütün taslakların yeniden incelenmesi, her birinin değiştirildiği anlamına gelmez.” Which version is closer? A) Reviewing all the drafts does not mean that every one of them was changed.   B) Reviewing all the drafts means that none of them was changed.",
+      "answer": "A) Reviewing all the drafts does not mean that every one of them was changed.",
+      "explanation": "A’da olumsuzluk does not mean bölümündedir. Her taslağın incelendiği bilinse bile kaçının değiştirildiğini bu bilgiden çıkaramayız. B’de olumsuzluk none ile taslaklara kayar ve hiçbirinde değişiklik yapılmadığı ileri sürülür. Beş taslaktan ikisi değişmişse B yanlış olurken kaynak cümle geçerliliğini korur."
+    }
   },
   "reading": {
     "title": "Çıkarımın sınırını metin belirler",
@@ -85,21 +110,26 @@
     "steps": [
       "Önce sorunun türünü belirle. Ana sav için bütün pasajın görevine, ayrıntı için ilgili cümleye dön.",
       "Doğru olduğunu düşündüğün seçeneğin yanına onu destekleyen kısa ifadeyi koy. Tek kelime örtüşmesi yerine ilişkileri denetle.",
-      "Çeldiricinin hangi adımda kanıtı aştığını adlandır. Sıra nedensellik, örneklem evren, olasılık kesinlik değildir."
+      "Bir çeldiricinin eklediği iddiayı adlandır. Olay sırasından neden çıkarıyor, bir grubu herkese genelliyor ya da bir olasılığı kesinleştiriyor olabilir."
     ],
     "example": {
-      "stem": "An archive listed maps lent to visitors. Maps kept in a locked room were never lent. Can the loans list establish how many maps the archive owned?",
+      "stem": "An archive listed the maps it lent to visitors. Several maps were kept in a locked room and were never lent. Can the loans list establish how many maps the archive owned?",
       "answer": "No. It omits at least one class of map.",
       "explanation": "Kilitli odadaki haritalar ödünç verilmiyor. Ödünç listesini envanter yerine kullanmak, gözlemi koleksiyonun tümüne geneller."
     },
     "trap": "Yazarın sözünü ettiği alternatif açıklama, yazarın kesin kabul ettiği açıklama olmayabilir. Proposed, may ve established ayrımını izle.",
-    "practice": "Bir pasaj için üç ayrı soru yaz: metnin açıkça söylediği, iki cümleden çıkarılabilen ve metne bakarak bilinemeyen bir şey."
+    "practice": "A seçeneğini sınamak için hangi kayıtları kişi düzeyinde eşleştirmen gerekirdi? Ardından C için ayrı bir veri ihtiyacı yaz. “Aynı ay oldu” bilgisinin tek başına yetmediğini gösteren bir alternatif açıklama üret.",
+    "transfer": {
+      "stem": "A theatre sold 600 tickets in April and 800 in May. In May, two new matinees were added, and some people attended more than once. Which claim follows? A) It gained exactly 200 new customers.   B) The theatre sold 200 more tickets in May.   C) The matinees accounted for the whole increase.",
+      "answer": "B) The theatre sold 200 more tickets in May.",
+      "explanation": "800 − 600 = 200 hesaplamasında birim bilettir. A, satılan bileti tekil kişi gibi sayıyor. Bir seyirci birden çok gösteriye katılmış olabilir. C, aynı ay başlayan ek gösterileri artışın tek nedeni sayıyor. Seans bazında satış veya başka olası nedenlere ilişkin veri verilmemiş."
+    }
   },
   "dialogue": {
     "title": "Boşluğun her iki yanına yanıt ver",
     "objective": "Konuşmacının amacını ve bir sonraki konuşma sırasının önvarsayımını birlikte çöz.",
     "steps": [
-      "Boşluktan önceki söz edimini adlandır: soru, kuşku, itiraz, öneri veya düzeltme.",
+      "Boşluktan önceki kişinin soru mu sorduğunu, bir kuşku veya itiraz mı dile getirdiğini, öneri mi sunduğunu belirle.",
       "Boşluktan sonraki yanıtın kabul ettiği bilgiyi bul. In that case bir koşul, exactly ortak bir çıkarım, not necessarily bir genelleme bekler.",
       "Yanıtı iki komşu konuşmayla sesli oku. İlk konuşmaya uyan ama sonraki tepkiyi hazırlamayan seçeneği ele."
     ],
@@ -109,7 +139,12 @@
       "explanation": "B, ilk soruya ihtimal düzeyinde yanıt verir. Sonraki arrival rate ölçümünü gerektiren alternatif açıklamayı da sunar."
     },
     "trap": "Aynı konudaki iki ifade konuşma çifti oluşturmayabilir. Who sorusu, neden bildiren bir cevapla tamamlanmaz.",
-    "practice": "Bir konuşmada son repliği sil. Sonra geri koy ve hangi iki seçeneği elediğini yaz."
+    "practice": "Sam’in B yanıtının doğru olacağı yeni bir son replik yaz. Objektifi kimde bıraktığını ve gövdeyi hangi gün geri verdiğini açıkça belirt. Sonra ilk soruya dönüp verdiğin yanıtın iki repliğe de uyduğunu kontrol et.",
+    "transfer": {
+      "stem": "Jo: Can I borrow the camera until Monday?\nSam: ___\nJo: Then I’ll return the lens on Friday and keep the camera body for the weekend.\nWhich reply fits? A) Yes, but someone has booked the lens for Saturday.   B) Yes, but the camera body is needed on Saturday.   C) No, the whole kit is due back tomorrow morning.",
+      "answer": "A) Yes, but someone has booked the lens for Saturday.",
+      "explanation": "Jo’nun son sözünü iki karara böl. Cuma günü geri verilen parça objektif, hafta sonu kalan parça gövde. A bu ikisini birlikte açıklar. B’de cumartesi gereken parça gövdedir. C’de ise setin tümünün iadesi gerekir. İlk soru tek başına A ile B’yi ayırmaz."
+    }
   },
   "restatement": {
     "title": "Yeniden ifadede mantık yönünü denetle",
@@ -125,7 +160,12 @@
       "explanation": "Makbuzsuz iade yapılamaması, her makbuz sahibine iade yapılacağı anlamına gelmez. Ek koşullar olabilir."
     },
     "trap": "Yüzeyde aynı sözcükler güvence vermez. Failure to prove X ve proof that X is false farklı iddialardır.",
-    "practice": "“Not all the samples were damaged” için iki yeniden ifade yaz. Some escaped damage anlamını koruyanı, none were damaged iddiasından ayır."
+    "practice": "“The guide need not have bought tickets” cümlesini iki basit cümleyle yeniden yaz. Birinde ne olduğunu, diğerinde bunun gerekip gerekmediğini belirt. Ardından yalnızca ikinci cümleyi tutmanın hangi bilgiyi kaybettirdiğini açıkla.",
+    "transfer": {
+      "stem": "The committee need not have postponed the vote. Which sentence preserves the meaning? A) The committee decided not to postpone the vote.   B) The committee was required to postpone the vote.   C) The vote was postponed, although this was unnecessary.",
+      "answer": "C) The vote was postponed, although this was unnecessary.",
+      "explanation": "Need not have postponed yapılan bir işin aslında gerekli olmadığını bildirir. İki ayrı bilgi korunur. Oylama ertelendi ve erteleme gereksizdi. B gereksizliği zorunluluğa çevirir. A ise gerçekleşmiş ertelemeyi ortadan kaldırır. “There was no need to postpone” tek başına okunduğunda kararın uygulanıp uygulanmadığı bağlamdan anlaşılabilir."
+    }
   },
   "paragraph": {
     "title": "Boşluğun öncesiyle sonrasını bağla",
@@ -141,7 +181,12 @@
       "explanation": "That change önceki yer değiştirme eylemine, beside the handle yeni konuma bağlanır."
     },
     "trap": "Yeni cümledeki bilgi genel olarak doğru olabilir. Yerel bağ için hem önceki sorunu hem sonraki gönderimi denetle.",
-    "practice": "Bir paragrafta boşluktan sonraki ilk zamir veya bağlacı işaretle. İki adayın bu sözcüğe sunduğu öncülleri karşılaştır."
+    "practice": "B’deki iki oturma düzeninin sırasını değiştir. Aynı düzenin görüşü kolaylaştırdığını söylemek için the latter yerine hangi ifadeyi kullanırsın? Son cümleyi zamir kullanmadan bir kez daha yaz.",
+    "transfer": {
+      "stem": "The choir tried two seating arrangements before the concert. ___. The latter made it easier for singers at the ends to see the conductor. Which sentence fits? A) The conductor had asked them to arrive early.   B) First they sat in a straight line, then in a semicircle.   C) Everyone brought a copy of the score.",
+      "answer": "B) First they sat in a straight line, then in a semicircle.",
+      "explanation": "Önce two seating arrangements için iki ayrı düzen bul. Ardından the latter ile bunların ikincisine, yarım daireye dön. B hem önceki sayıyı hem sonraki gönderimi karşılar. A ve C koro hakkında makul ayrıntılardır ama ikinci düzenin ne olduğunu söylemez."
+    }
   },
   "irrelevant": {
     "title": "Kopuk cümleyi çıkarıp metni yeniden oku",
@@ -157,6 +202,11 @@
       "explanation": "I sorun, II çözüm, IV çözümün nasıl işlediği. III, kapaklardan aracın lastiklerine geçer. Çıkarılınca II ile IV doğrudan bağlanır."
     },
     "trap": "Sözcük tekrarı konu birliğine eşit değildir. The covers ifadesini yineleyen III, sorunun açıklanmasına katkı sağlamaz.",
-    "practice": "Bir metinde en şüpheli iki cümleyi sırayla çıkar. Her çıkarımdan sonra kalan ilk bağ kopukluğunu adlandır."
+    "practice": "Önce I’i, sonra III’ü çıkarıp metni yeniden oku. III olmadan IV’teki “the screen” neden hazırlıksız kalıyor? I’i araştırmaya katkı sağlayan bir cümleye dönüştür ve yeni cümlenin işlevini yaz.",
+    "transfer": {
+      "stem": "(I) The town’s bell had once marked the end of the market day. (II) An engineer was asked why the bell now sounded faint in the square. (III) She found that a new wooden screen stood between the bell and the square. (IV) The caretaker removed the screen for one afternoon. (V) Shopkeepers could then hear the bell clearly again. Which sentence interrupts the investigation?",
+      "answer": "I",
+      "explanation": "II kendi başına bir araştırma sorusu açar. III olası nedeni, IV bu açıklamanın nasıl sınandığını, V gözlenen sonucu verir. I de çandan söz ettiği için ilk bakışta ilgili görünür. Ancak çanın eskiden hangi amaçla kullanıldığını bilmek sesin neden zayıfladığını açıklamıyor."
+    }
   }
 }

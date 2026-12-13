@@ -71,4 +71,26 @@ for (const file of files.filter(f => /\.(?:js|html|json)$/.test(f) && !f.endsWit
   assert(!content.includes('sb_secret_'), 'A secret key was included');
   assert(!content.includes('service_role_key'), 'A service-role key was included');
 }
+
+const {buildBank,simulationForms,TYPES} = await import(path.join(dist,'yds90/engine.js'));
+const readJson = async file => JSON.parse(await readFile(path.join(dist,file),'utf8'));
+const [assessment,extra,enrichment,lessons,vocabulary] = await Promise.all([
+  readJson('kaynak/assessment.json'),readJson('yds90/content/questions.json'),readJson('kaynak/enrichment_v2.json'),
+  readJson('yds90/content/lessons.json'),readJson('kaynak/vocabulary.json')
+]);
+const bank = buildBank(assessment,extra,enrichment);
+assert.equal(bank.length,717,'The complete release must contain 717 questions');
+assert.equal(bank.filter(q=>!q.form && q.source!=='diagnostic' && q.source!=='simulation').length,377,'Routine practice inventory');
+assert.equal(bank.filter(q=>q.source==='diagnostic').length,20,'Diagnostic inventory');
+assert.deepEqual(simulationForms(bank),['A','B','C','D'],'Four complete independent mock forms');
+for(const form of ['A','B','C','D'])assert.equal(bank.filter(q=>q.form===form).length,80,'Incomplete mock '+form);
+assert.equal(vocabulary.length,176,'Word-card inventory');
+assert.equal(new Set(vocabulary.map(card=>card.id)).size,176,'Duplicate word-card IDs');
+assert.deepEqual(Object.keys(lessons).sort(),Object.keys(TYPES).sort(),'Every question type needs a lesson');
+for(const [type,lesson] of Object.entries(lessons)){
+  for(const field of ['stem','answer','explanation'])assert(typeof lesson.transfer?.[field]==='string' && lesson.transfer[field].trim().length>0,'Missing transfer '+field+' in '+type);
+  assert.notEqual(lesson.transfer.stem,lesson.example?.stem,'Transfer example must be new: '+type);
+}
+console.log('Education inventory verified: 717 questions, 377 routine, 20 diagnostic, 4 full mocks, 176 word cards and 10 transfer lessons.');
+
 console.log(`Release verified: ${files.length} deployable files, private/server artifacts excluded.`);
