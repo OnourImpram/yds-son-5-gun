@@ -160,7 +160,11 @@ function normalizeCompleted(raw) {
     if (Array.isArray(tasks)) tasks.forEach(task => mark(key,task));
     else if (object(tasks)) {
       for (const [task,done] of Object.entries(tasks)) if (done === true) mark(key,task);
-    } else if (tasks === true) mark(...key.split(':'));
+    } else if (tasks === true) {
+      const [day,task] = key.split(':');
+      // A current day entry wins over a v4 flat key, even when set to false.
+      if (!Array.isArray(raw[day]) && !(object(raw[day]) && Object.hasOwn(raw[day],task))) mark(day,task);
+    }
   }
   return result;
 }
