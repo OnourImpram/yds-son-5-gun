@@ -19,11 +19,11 @@ const pool=bank.filter(q=>!q.form && q.source!=='diagnostic');
 const optionsOf=(q,correct)=>correct?q.answer:(q.answer+1)%q.options.length;
 
 test('all original and new questions load with unique IDs, options and scoped explanations',()=>{
-  assert.equal(bank.length,317);
-  assert.equal(new Set(bank.map(q=>q.id)).size,317);
+  assert.equal(bank.length,717);
+  assert.equal(new Set(bank.map(q=>q.id)).size,717);
   assert.equal(bank.filter(q=>q.source==='diagnostic').length,20);
-  assert.equal(pool.length,137);
-  assert.equal(bank.filter(q=>q.source==='simulation').length,160);
+  assert.equal(pool.length,377);
+  assert.equal(bank.filter(q=>q.source==='simulation').length,320);
   const source=assessment.diagnostic[0];
   assert.deepEqual(bank.find(q=>q.id===source.id).options,source.options);
   for(const q of bank){
@@ -39,11 +39,11 @@ test('all original and new questions load with unique IDs, options and scoped ex
 
 test('each fixed form retains all 80 items in order and every shared passage intact',()=>{
   const expected={vocab:6,grammar:10,cloze:10,sentence:10,translation:6,reading:20,dialogue:5,restatement:4,paragraph:4,irrelevant:5};
-  for(const form of ['A','B']){
+  for(const form of ['A','B','C','D']){
     const sim=buildSimulation(bank,fresh(),{form});
     assert.equal(sim.durationMinutes,180);assert.equal(sim.seenCount,0);
     assert.deepEqual(Object.fromEntries(Object.keys(TYPES).map(t=>[t,sim.questions.filter(q=>q.type===t).length])),expected);
-    assert.deepEqual(sim.questions.map(q=>q.id),Array.from({length:80},(_,i)=>(form==='A'?'S':'B')+String(i+1).padStart(2,'0')));
+    assert.deepEqual(sim.questions.map(q=>q.id),Array.from({length:80},(_,i)=>(form==='A'?'S':form)+String(i+1).padStart(2,'0')));
     const groups=Map.groupBy(sim.questions.filter(q=>q.groupId),q=>q.groupId);
     assert.equal(groups.size,7);
     assert.deepEqual([...groups.values()].map(g=>g.length),[5,5,4,4,4,4,4]);
@@ -54,8 +54,10 @@ test('each fixed form retains all 80 items in order and every shared passage int
       assert.equal(indices.at(-1)-indices[0],indices.length-1);
     }
   }
-  const formB=buildSimulation(bank,fresh(),{form:'B'}).questions;
-  assert.deepEqual([0,1,2,3,4].map(i=>formB.filter(q=>q.answer===i).length),[16,16,16,16,16]);
+  for(const form of ['B','C','D']) {
+    const items=buildSimulation(bank,fresh(),{form}).questions;
+    assert.deepEqual([0,1,2,3,4].map(i=>items.filter(q=>q.answer===i).length),[16,16,16,16,16]);
+  }
   assert.throws(()=>buildSimulation(bank,fresh(),{form:'Z'}),/80/);
 });
 
@@ -130,13 +132,13 @@ test('practice mixes due errors, independent items, uncertain skills and preserv
   assert.equal(pairPositions[1],pairPositions[0]+1);
 });
 
-test('90 days include two full forms, all ten skill lessons and all 176 distinct original word cards',()=>{
+test('90 days include four full forms, all ten skill lessons and all 176 distinct original word cards',()=>{
   const state=fresh(),plans=Array.from({length:90},(_,i)=>dayPlan(i+1,state,bank));
   assert.equal(plans[0].date,'2030-01-01');assert.equal(plans.at(-1).date,'2030-03-31');
   assert.equal(new Set(plans.map(p=>p.date)).size,90);
   assert.equal(new Set(plans.map(p=>p.phase)).size,6);
   const simulations=plans.filter(p=>p.isSimulation);
-  assert.deepEqual(simulations.map(p=>[p.day,p.minutes,p.tasks[0].form]),[[45,180,'A'],[80,180,'B']]);
+  assert.deepEqual(simulations.map(p=>[p.day,p.minutes,p.tasks[0].form]),[[24,180,'A'],[45,180,'B'],[64,180,'C'],[80,180,'D']]);
   assert.deepEqual(new Set(plans.map(p=>p.type)),new Set(Object.keys(TYPES)));
   assert.deepEqual(new Set(plans.flatMap(p=>p.wordIds)),new Set(vocab.map(w=>w.id)));
   assert.equal(plans.flatMap(p=>p.wordIds).length,176);
@@ -187,7 +189,7 @@ test('15 successive 10-item mixed sessions use fresh evidence daily while retain
 });
 
 test('each numbered cloze blank occurs once, matches its group and reconstructs a complete passage',()=>{
-  for(const form of ['A','B']){
+  for(const form of ['A','B','C','D']){
     const groups=Map.groupBy(bank.filter(q=>q.form===form&&q.type==='cloze'),q=>q.groupId);
     for(const qs of groups.values()){
       const placeholders=[...qs[0].passage.matchAll(/\((\d+)\) ----/g)].map(m=>m[1]);
@@ -217,4 +219,38 @@ test('kayıt yükleme bozuk yanıt ve tekrar satırlarını ayırırken geçerli
   ]);
   const reloaded=JSON.parse(JSON.stringify(restored));
   assert.equal(restoreHistory(reloaded),reloaded);
+});
+
+test('new practice passages, worked transfers and pre-answer hints have distinct roles',()=>{
+  const expanded=bank.filter(q=>/^(?:[CD]\d{2}|R\d{3})$/.test(q.id));
+  assert.equal(expanded.length,400);
+  const routine=expanded.filter(q=>q.id.startsWith('R'));
+  assert.deepEqual(new Set(routine.map(q=>q.id)),new Set(Array.from({length:240},(_,i)=>'R'+String(i+1).padStart(3,'0'))));
+  assert.ok(routine.every(q=>!q.form && q.source==='practice'));
+  for(const q of expanded) {
+    assert.ok(q.hint?.trim() && q.rationale?.trim(),q.id);
+    assert.notEqual(q.hint.trim(),q.rationale.trim(),q.id);
+    assert.ok(!q.explanations.includes(q.hint),q.id);
+  }
+  for(const [type,count,size] of [['reading',12,4],['cloze',5,5]]) {
+    const groups=Map.groupBy(routine.filter(q=>q.type===type),q=>q.groupId);
+    assert.equal(groups.size,count);
+    for(const [name,items] of groups){
+      assert.ok(name && items[0].passage.length>100);
+      assert.equal(items.length,size);
+      assert.equal(new Set(items.map(q=>q.passage)).size,1);
+      if(type==='cloze'){
+        const markers=[...items[0].passage.matchAll(/\(\d+\)(?= ----)/g)].map(m=>m[0]);
+        assert.deepEqual(markers,items.map(q=>q.stem));
+        let passage=items[0].passage;
+        for(const q of items) passage=passage.replace(q.stem+' ----',q.options[q.answer]);
+        assert.ok(!passage.includes('----'));
+      }
+    }
+  }
+  for(const lesson of Object.values(lessons)){
+    const {stem,answer,explanation}=lesson.transfer;
+    assert.ok(stem.trim() && answer.trim() && explanation.trim());
+    assert.notEqual(stem,lesson.example.stem);
+  }
 });
