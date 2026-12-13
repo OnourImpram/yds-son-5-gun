@@ -50,7 +50,7 @@ Bu sayılar seçim kurallarına ilişkin teknik örneklerdir. Bir kişinin gerç
 | Ders ve kelime | On ders, yeni bağlama aktarma örneği, ders notu, kelime değerlendirmesi ve on becerinin raporu çalıştı. |
 | Mobil görünüm | 390 piksel genişlikte başlangıç, soru, geri bildirim, sonuç, plan ve günlük özet ekranlarında yatay taşma görülmedi. Dokunma ile yanıt seçildi. Masaüstü ve mobil ekran görüntüleri ayrıca incelendi. |
 | Çevrimdışı paket | 21 genel dosya, doğru sürüm kimliği ve uygulama kapsamıyla doğrulandı. |
-| Bağlantısız yenileme | Ağ kapalıyken hem `/yds90/` hem `/yds90/index.html` hizmet çalışanından açıldı. İki cevap ile 80 boş teslimden oluşan 82 geçmiş kaydı, ders notu ve kelime tekrarı korundu. |
+| Bağlantısız yenileme | Ağ kapalıyken hem `/yds90/` hem `/yds90/index.html` hizmet çalışanından açıldı. İki cevap ile 80 boş teslimden oluşan 82 geçmiş kaydı, ders tamamlama kaydı ve kelime tekrarı korundu. |
 | Otomatik teslim | Ayrı tarayıcı bağlamında saat ilerletildi. Deneme 179. dakikada açıktı; 180 dakika geçince bir seçim ve 79 boşla kendiliğinden tamamlandı. |
 
 Süre testi üç saat gerçek zaman bekleyerek yapılmadı. Mobil kontrol fiziksel telefonda değil, Chromium'un dokunmatik mobil görünümünde yapıldı. Canlı testlerin tamamı geçici misafir bağlamlarındaydı; gerçek hesaplara giriş yapılmadı. E-posta teslimi ve özel bulut kaydına ilişkin açık adımlar aşağıda ayrıca belirtilmiştir.
