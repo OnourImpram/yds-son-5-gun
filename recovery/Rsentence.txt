@@ -30,8 +30,8 @@ Eşzamanlı gözlemin gerekçesi|It was only after the second telescope was brou
 since the stars lay too far apart to fit within a single field of view|İki yıldız tek görüş alanına sığmıyorsa eşzamanlı gözlem için iki teleskoba ihtiyaç duyulması anlaşılır.
 because the first telescope had always shown both stars together in a single image|İlk teleskop zaten iki yıldızı tek görüntüde veriyorsa ikinci teleskop eşzamanlı gözlemi ilk kez mümkün kılmış olamaz.
 although the team had taken simultaneous pictures of both stars with the first telescope alone|Önceden tek teleskopla eşzamanlı fotoğraf çekilmiş olması only after ile belirtilen ilk olanağı geçersiz kılar.
-as the team had already observed both stars at once using only the original telescope|İlk teleskopla iki yıldızın birlikte gözlemlenmiş olması, bunun ancak ikincisinden sonra mümkün olduğu bilgisiyle çelişir.
-given that both stars had already been observed simultaneously before either instrument arrived|Gözlem daha iki teleskop da gelmeden eşzamanlı yapılabilmişse only after ifadesi geçersiz kalır.
+as the new instrument could detect neither star and the first could detect only one|Yeni alet iki yıldızı da göremiyorsa ve ilk alet yalnızca birini gösteriyorsa iki yıldız gözlenemez.
+even though the two stars were never visible from the observatory at the same time|Yıldızların gözlemevinden aynı anda hiç görünmemesi, eşzamanlı gözlem bilgisiyle bağdaşmaz.
 
 +Oran ile sayı ayrımı|Although the proportion of households renting their homes fell from one half to one third, ----.|Kesrin paydasını sabit kabul etme. Örneğin başlangıçta 300 hane olduğunu varsay.^Oran düşerken kiracı hane sayısı artabilir. Bunun için toplam hane sayısının ne ölçüde değiştiğini kontrol et.
 the number of renting households rose because the total number of households doubled|300 hanenin yarısı 150, 600 hanenin üçte biri 200 eder. Oran düşerken sayı artar.
@@ -113,9 +113,9 @@ the critic had never found anything to admire in the novel|Romanda beğendiği h
 +Nedensel yorumu sınama|Sales fell in the week after the shop removed its window display. Before attributing the decline to that decision, however, ----.|After zaman sırası veriyor. However ile başlayan devamda hangi alternatif etkenin kontrol edilmesi gerekir?^Vitrinin kaldırılması ile satış düşüşü art arda olmuş. Nedeni buna bağlamadan önce düşüşü açıklayabilecek başka bir değişikliği araştıran seçeneği bul.
 the owner checked whether nearby roadworks had also reduced the number of passers-by|Yol çalışması dükkân önünden geçenleri azaltarak satışları etkilemiş olabilir. İşletmeci bu alternatif açıklamayı inceliyor.
 the owner took the timing alone as conclusive evidence that the display had caused the decline|Sadece zaman sırasını kesin kanıt sayarak girişte henüz yapılmadığı söylenen nedensel atfı hemen yapıyor.
-the owner had already identified the removal of the display as the only possible cause|Tek açıklama olarak vitrin kararını zaten kabul etmiş oluyor. Başta sözü edilen değerlendirme öncesi aşamaya uymaz.
+the owner concluded that sales had remained unchanged throughout the week in question|Satışların hiç değişmediğini söylemek ilk cümlede verilen düşüşle bağdaşmaz.
 the owner announced that removing the display was the sole reason for lower sales|Kararın tek neden olduğunu duyurmak doğrudan nedensel atıftır. Before ile aranan önceki inceleme basamağını sağlamaz.
-the owner blamed the decline entirely on the decision to leave the window empty|Vitrini boş bırakmayı tek neden saymak girişte ertelenen işlemin kendisini tekrarlar.
+the owner found that the display was still in place and had never been removed|Vitrinin hiç kaldırılmadığını öne sürüyor. Oysa ilk cümlede kaldırıldığı belirtiliyor.
 
 -Seçenekler arasında paralellik|Tenants who cannot attend the meeting in person may either send a representative ----.|Either hangi sözcükle eşleşiyor? May yardımcı fiilinden sonra iki eylemin biçimini kontrol et.^Kiracıların katılım için kullanabileceği iki yol veriliyor. İlk eylem send olduğundan ikinci eylem de aynı biçimde olmalı.
 or submit their comments in writing beforehand|Either send … or submit, kiracılara temsilci gönderme veya önceden yazılı görüş sunma seçeneği tanır.
@@ -222,10 +222,10 @@ Mühendisler ilk denetimi bitirdikten uzun süre sonra ikinci bir arıza bildiri
 Çatısı onarılan evlerin yarısından azında temellerin de onarılması gerektiği görüldü.|Paydayı incelenen bütün evlerden çatısı onarılan evlere çeviriyor. Ayrıca çatı onarımını gerçekleşmiş sayıyor.
 İncelenen evlerin yarısından fazlasında ne çatının ne de temellerin onarılması gerekiyordu.|Her iki onarımın birlikte gerekmemesi, hiçbirine gerek olmaması anlamına gelmez. Tek onarım gerektiren evler de olabilir.
 
-Geçmiş alışkanlık ve süreklilik|The village used to hold its market on Fridays, but it has been held on Sundays since the railway station closed.|Cuma ve pazar günlerini hangi dönemlerle eşleştirmek gerekiyor? Since bir başlangıç mı yoksa bitiş mi veriyor?^Eskiden cuma olan pazar günü, istasyonun kapanmasından bugüne kadar haftanın başka bir gününe geçmiş. Nedensellik ayrıca ileri sürülmüyor.
+Geçmiş alışkanlık ve süreklilik|The village used to hold its market on Fridays, but it has been held on Sundays since the railway station closed.|Cuma ve pazar günlerini hangi dönemlerle eşleştirmek gerekiyor? Since bir başlangıç mı yoksa bitiş mi veriyor?^Eskiden cuma günleri kurulan pazar, istasyonun kapanmasından bu yana başka bir günde kuruluyor. Nedensellik ayrıca ileri sürülmüyor.
 Köy pazarı eskiden cumaları kurulurdu ama tren istasyonu kapandığından beri pazar günleri kuruluyor.|Used to geçmiş alışkanlığı, has been held … since ise kapanıştan bu yana süren düzeni aktarır.
-Köy pazarı eskiden pazar günleri kurulurdu ama tren istasyonu kapandığından beri cumaları kuruluyor.|İki dönemin günlerini birbirine karıştırır. Önceki düzen cuma, güncel düzen pazar günüdür.
-Köy pazarı tren istasyonu kapanana kadar pazar günleri kurulurdu, daha sonra cuma gününe alındı.|Pazar gününü kapanıştan önceye yerleştirir. Since sonrasındaki olay yeni düzenin başlangıcı.
+Köy pazarı eskiden pazar günleri kurulurdu ama tren istasyonu kapandığından beri cumaları kuruluyor.|İki dönemin günlerini birbirine karıştırır. Pazar eskiden cuma, şimdi pazar günleri kuruluyor.
+Tren istasyonu açılana kadar köy pazarı cumaları kurulurdu, o zamandan beri pazar günleri kuruluyor.|Değişimin başlangıcını istasyonun açılışına bağlıyor. Kaynakta başlangıç noktası kapanış tarihidir.
 Köy pazarı cuma günleri kurulduğu için tren istasyonu kapatıldı ve pazar günleri hizmete ara verildi.|Pazar gününü istasyonun kapanma nedeni gibi gösterir ve sonrasında pazarın kurulmadığını ekler.
 Köy pazarı eskiden cumaları kurulurdu ama tren istasyonu kapanırsa pazar günleri kurulacak.|Gerçekleşen kapanışı gelecekteki bir koşula, sürmekte olan düzeni ise plana dönüştürüyor.
 
@@ -242,4 +242,95 @@ Köy pazarı eskiden cumaları kurulurdu ama tren istasyonu kapanırsa pazar gü
 Gece boyunca iki makinenin de çalışmadığını ne müdür biliyordu ne de yardımcıları.|Hangi makinenin çalıştığına dair sorunun yerine her ikisinin de çalışmadığı iddiasını koyuyor.
 Müdür de yardımcıları da gece boyunca kaç makinenin çalıştığını bilmiyordu.|Which of the two machines bir kimlik sorusudur. Kaç tane çalıştığı sorusuna dönüşmemeli.
 İki makineden hangisinin gece boyunca çalışacağını ne müdür biliyordu ne de yardımcıları.|Geceki çalışmayı geçmişteki bilgi anına göre geleceğe taşıyor. Had been running önceki bir süreci bildirir.
+
+-Çıkarımın sınırı|Bir kitabın çok satması, uzun yıllar okunmaya devam edeceği anlamına gelmez.|Olumsuzluğun satışa mı, okunmaya mı yoksa ikisi arasında kurulan zorunlu bağa mı ait olduğunu belirle.^Çok satan bir kitabın yıllarca okunması mümkün. Cümle yalnızca yüksek satışın böyle bir sonucu garanti etmediğini söylüyor.
+A book’s strong sales do not mean it will be read for many years to come.|Do not mean çıkarımın zorunlu olmadığını belirtir. Gelecekte uzun süre okunma olasılığı açık kalır.
+A book that sells well will no longer be read after just a few years.|Birkaç yıl sonra okunmanın kesinlikle sona ereceğini ileri sürüyor. Kaynakta böyle bir sonuç belirtilmemiş.
+A book must sell well if it is to be read for many years to come.|Yüksek satışı uzun süre okunmanın zorunlu koşulu yapıyor. Türkçe cümle böyle bir gereklilik kurmuyor.
+A book’s continued popularity over many years does not mean it has sold well.|Hangi bilgiden hangi sonucun çıkarılamayacağını tersine çeviriyor. Başlangıçtaki bilgi yüksek satış.
+The better a book sells, the longer it tends to remain in circulation.|Satışla dolaşım süresi arasında olumlu bir eğilim ileri sürüyor. Böyle bir ilişki verilmemiş.
+
+Son tarih ve zorunluluk|Başvuruları incelemekle görevli kurulun, kararını en geç cuma gününe kadar bildirmesi gerekiyor.|İnceleme ile bildirimden hangisi için son tarih veriliyor? Cuma günü bu süreye dâhil mi?^Zorunlu olan, başvuruları değerlendiren kurulun kararını duyurması. Son gün cuma, daha erken bir bildirim de mümkün.
+The committee reviewing the applications must announce its decision no later than Friday.|Reviewing the applications kurulun görevini, must announce yükümlülüğü, no later than Friday son günü doğru verir.
+The committee must finish reviewing the applications on Friday before announcing its decision.|Cuma gününü karar bildiriminin son günü yerine değerlendirmenin bitirileceği gün olarak aktarıyor.
+The committee reviewing the applications may announce its decision no earlier than Friday.|May yükümlülüğü izne çevirir. No earlier than Friday cumayı son gün yerine ilk olası gün yapar.
+The applicants must notify the committee of their decisions by Friday at the latest.|Bildirim görevini kuruldan başvuru sahiplerine aktarıyor. Kararı verecek ve duyuracak olan kuruldur.
+The committee reviewing the applications must announce its decision before Friday begins.|Cuma günü yapılabilecek bildirimi dışarıda bırakıyor. En geç cuma ifadesi cuma gününü de kapsar.
+
++Yalnızca ile kapsam sınırlama|Yeni düzenlemeden yalnızca sözleşmesi yıl sonundan önce sona erecek çalışanlar etkilenecek.|Yalnızca hangi grubu sınırlıyor? Yıl sonundan önce ifadesi hangi olaya bağlı?^Çalışan grubunu sınırlayan özellik sözleşmenin bitiş tarihidir. Düzenlemenin yürürlüğe girdiği veya etkisinin sona erdiği tarih açıklanmıyor.
+Only employees whose contracts expire before the end of the year will be affected by the new regulation.|Only employees … grubu sınırlar. Whose contracts expire, çalışanlarla sözleşmeleri arasındaki ilişkiyi kurar.
+The new regulation will affect all employees until their contracts expire at the end of the year.|Tüm çalışanları kapsıyor ve yıl sonunu sözleşmeler için tek bir ortak bitiş tarihi yapıyor.
+Only employees whose contracts expire after the end of the year will be affected by the new regulation.|After, sözleşmesi belirtilen sınırdan sonra bitecek kişileri seçer. Kaynakta önce bitenler var.
+The new regulation will take effect before the end of the year for employees with fixed-term contracts.|Süreyi sözleşmenin sona ermesi yerine düzenlemenin yürürlüğe girmesine bağlıyor.
+Employees whose contracts expire before the end of the year will be exempt from the new regulation.|Doğru grubu seçer fakat affected yerine exempt diyerek grubu düzenlemenin kapsamı dışına çıkarır.
+
+-Süren alışkanlık|Usta, bu dükkânı devraldığından beri aynı tedarikçiden deri alıyor.|Dükkânın devralınması bir kez gerçekleşmiş. Bu tarihten bugüne tekrar edilen işlem hangisi?^Geçmişte başlayıp bugün de süren alışveriş alışkanlığını ve tedarikçinin değişmediğini birlikte koru.
+The craftsperson has been buying leather from the same supplier since taking over this shop.|Has been buying devam eden alışkanlığı, since taking over ise bu alışkanlığın başlangıcını verir.
+The craftsperson had bought leather from the same supplier before taking over this shop.|Alımları devralma öncesine yerleştiriyor. Bugüne uzanan süreyi aktarmıyor.
+The craftsperson has been selling leather to the same supplier since taking over this shop.|Aynı dönem korunur ancak ustayı deriyi satın alan kişi yerine satan kişi yapar.
+The craftsperson changed leather suppliers as soon as the shop was taken over by someone else.|Dükkânı başkasının aldığını ve ustanın tedarikçi değiştirdiğini söylüyor. İkisi de aktarılan bilgiye aykırı.
+The craftsperson stopped buying leather from the usual supplier upon taking over this shop.|Devralmayı aynı tedarikçiden alışverişin bitişi yapıyor. Kaynakta alışkanlık o tarihten beri sürüyor.
+
+Derecenin yönü ve ölçütü|Yeni salondaki yankı, mimarların başlangıçta tahmin ettiğinden çok daha az belirgindi.|Karşılaştırmanın ikinci tarafı eski salon mu, mimarların ilk beklentisi mi? Çok daha az ifadesinin gücünü koru.^Yankının gerçek belirginliği mimarların ilk tahmininden oldukça düşük. Hem yön hem de farkın büyüklüğü aktarılmalı.
+The echo in the new hall was far less noticeable than the architects had originally predicted.|Far less noticeable belirginliğin beklenenden çok düşük olduğunu, originally ilk tahmini gösterir.
+The echo in the new hall was far more noticeable than the architects had originally predicted.|More değişimin yönünü tersine çevirir. Yankı beklenenden daha az belirgin.
+The architects had originally predicted a much less noticeable echo than the one in the new hall.|Tahmini gerçekleşen yankıdan daha düşük gösterir. Kaynakta tahmin gerçekleşenden yüksektir.
+The echo in the new hall was slightly less noticeable than the architects had originally predicted.|Slightly küçük bir fark bildirir. Çok daha az ifadesi farkın belirgin ölçüde büyük olduğunu anlatıyor.
+The architects found the echo in the new hall far less noticeable than that in the old hall.|Karşılaştırma ölçütünü ilk beklentiden eski salondaki yankıya çeviriyor. Eski salon hakkında bilgi yok.
+
+-Ödünleme ve neden|Yollar kar yüzünden kapalı olduğu hâlde köydeki okul açık kaldı.|Kar hangi duruma yol açtı? Beklentiye aykırı biçimde devam eden durum hangisiydi?^Yol kapanmasının nedeni kar. Buna rağmen okulun açık kalması ikinci bir ilişki, yani ödünleme.
+Although snow had closed the roads, the village school stayed open.|Although beklenmedik devamı, snow had closed the roads kapanmanın nedenini, stayed open süren durumu korur.
+The village school stayed open because the roads had been closed by snow.|Yolların kapanmasını okulun açık kalma nedeni yapar. Türkçe cümlede buna rağmen anlamı var.
+Despite the heavy snow, both the roads and the village school remained open.|Okulun yanı sıra yolları da açık gösterir. Kaynakta yollar kapalı.
+The village school reopened as soon as the roads were cleared of snow.|Okulun önceden kapandığını ve yollar açılınca yeniden açıldığını ileri sürer. Açık kalma anlamı kaybolur.
+Even though the village school stayed open, snow failed to close any of the roads.|Olumsuz failed to close nedeniyle hiçbir yolun kapanmadığını söyler. İlk bilgiyle çelişir.
+
+Artış hızı ile düzey ayrımı|Son beş yılda kiralar, kent merkezinde banliyölere göre daha hızlı arttı.|Kiraların tutarı ile hangi hızda yükseldiklerini ayır. Karşılaştırmadaki iki yerin sırasına bak.^Karşılaştırma bugüne uzanan beş yıllık dönemdeki artış hızına ait. İki bölgedeki kira düzeylerinin hangisinin yüksek olduğu söylenmiyor.
+Over the past five years, rents have risen faster in the city centre than in the suburbs.|Have risen faster artış hızını, over the past five years dönemi ve iki yerin sıralanışı doğru yönü aktarır.
+Over the past five years, rents have been higher in the city centre than in the suburbs.|Higher kira düzeyini karşılaştırır. Daha hızlı artan bir kira yine de diğer bölgeden düşük kalabilir.
+Over the past five years, rents have risen faster in the suburbs than in the city centre.|Artış hızını doğru karşılaştırır ancak daha hızlı artan bölgeyi banliyöler olarak belirler.
+Five years ago, rents began to rise in the city centre before they did in the suburbs.|Hız farkını artışın başlangıç zamanına çevirir. Beş yıl önce başlamış olması da söylenmiyor.
+Over the next five years, rents will rise faster in the city centre than in the suburbs.|Son beş yılın gerçekleşen artışını gelecek beş yılın tahminine dönüştürür.
+
++Karma koşul yapısı|Daha önce bu kadar çok prova yapmamış olsaydık bugün sahnede kendimizi bu kadar rahat hissetmezdik.|Koşul ve sonucun zamanlarını ayrı ayrı işaretle. Bugün sözcüğü hangi bölüme ait?^Geçmişte yapılmış provaların yokluğu varsayılıyor. Bu varsayımın sonucu bugünkü rahatlık düzeyiyle ilgili.
+If we had not rehearsed so much beforehand, we would not feel this comfortable on stage today.|Had not rehearsed geçmişteki karşıolgusal koşulu, would not feel güncel sonucu verir.
+If we had rehearsed more beforehand, we would not feel this comfortable on stage today.|Koşulun yönünü tersine çevirir. Daha çok prova yerine yapılmış provaların eksikliği varsayılıyor.
+If we did not feel so comfortable on stage today, we would not have rehearsed so much beforehand.|Bugünkü duyguyu koşul, geçmiş provaları sonuç yapıyor. Zamanlar arasındaki yön değişmiş.
+If we had not rehearsed so much beforehand, we would not have felt this comfortable at yesterday’s performance.|Geçmiş koşulu koruyor ama sonucunu bugünden dünkü gösteriye taşıyor.
+Even if we had not rehearsed beforehand, we would still feel just as comfortable on stage today.|Prova yokluğunda bile bugünkü rahatlığın değişmeyeceğini söyler. Kaynak tersini bildiriyor.
+
++Kanıt yokluğunu yorumlama|Arşivde bu mektubun bir kopyasının bulunmaması, mektubun hiç gönderilmediğini kanıtlamaz.|Arşivde eksik olan nesne ile bu eksiklikten çıkarılamayan sonucu ayır. İki olumsuzluğu da koru.^Kopya bulunmuyor. Bu durumdan mektubun hiç gönderilmediği sonucuna kesin biçimde varılamaz. Gönderilip gönderilmediği açık kalıyor.
+The absence of a copy of this letter in the archive does not prove that the letter was never sent.|Absence of a copy kopyanın yokluğunu, does not prove ve never sent ise çıkarımın iki ayrı olumsuzluğunu korur.
+The absence of a copy of this letter in the archive proves that the letter was never sent.|Kanıtlamaz yerine kanıtlar diyerek tam da kaynak cümlenin sınırladığı çıkarımı kesinleştiriyor.
+The absence of a copy of this letter in the archive does not prove that the letter was sent.|Never sözcüğü düştüğü için hangi iddianın kanıtlanmadığı değişiyor. Kaynakta gönderilmemiş olma iddiası var.
+The fact that this letter was never sent explains why no copy of it is kept in the archive.|Gönderilmeme olasılığını kesin bir neden yapar. Kopyanın yokluğuna gerekçe ekler.
+The presence of a copy of this letter in the archive proves that the original was sent.|Arşivde bir kopya bulunduğunu ve bunun gönderimi kanıtladığını bildirir. İki yargı da değişmiş.
+
+Amaç ve özne|El yazısını daha kolay okuyabilmeleri için öğrencilere notların büyütülmüş kopyaları verildi.|Kopyalar kime verildi, el yazısını okuyacak kişiler kimlerdi? Amaçla gerçekleşmiş sonucu ayır.^Öğrenciler büyütülmüş kopyaları alan ve el yazısını okumaları beklenen kişiler. Kolay okuma bir amaç olarak belirtilmiş.
+The students were given enlarged copies of the notes so that they could read the handwriting more easily.|Were given alıcıları, enlarged copies müdahaleyi ve so that they could read amaçlanan kolaylığı korur.
+The students enlarged copies of the notes so that their teachers could read the handwriting more easily.|Büyütme işlemini öğrencilere yaptırır ve hedef okuyucuları öğretmenler yapar. Kaynakta öğretmenlerden söz edilmiyor.
+The students were asked to make larger copies of their notes after they had read the handwriting.|Kopyaların verilmesini kopya hazırlama görevine, okuma amacını önce gerçekleşmiş eyleme çevirir.
+The students received enlarged copies of the notes because they could already read the handwriting easily.|Daha kolay okumayı geleceğe dönük amaç yerine mevcut bir beceri ve dağıtımın nedeni yapar.
+The students were given copies of the notes so that they could practise writing in larger letters.|Büyütülmüş kopya ve el yazısını okuma amacı kaybolur. Yerine büyük harflerle yazma alıştırması eklenir.
+
++İki dolaylı soru|Araştırmacılar, kaç kişinin ayrıldığından çok, ayrılanların neden geri dönmediğiyle ilgileniyordu.|Daha fazla ilgi gören soruyu belirle. Neden sözcüğü ayrılmaya mı yoksa dönmemeye mi bağlı?^İkinci soru geri dönmeme nedenini araştırıyor. Daha az ilgi gören bilgi ise ayrılanların sayısı.
+The researchers were more interested in why those who left did not return than in how many left.|More interested in … than in iki soru arasındaki önceliği aktarır. Did not return, neden sorusunun bağlı olduğu eylemdir.
+The researchers were more interested in how many people left than in why they did not return.|İki sorunun içeriği doğru ama ilgi sırası tersine çevrilmiş. Sayı daha önemli gösteriliyor.
+The researchers were more interested in why people left than in how many of them returned.|Nedeni sorulan eylem ayrılmaya, sayısı sorulan grup geri dönenlere dönüşüyor.
+The researchers were interested only in why those who left did not return, regardless of how many left.|Karşılaştırmalı ilgi farkı yerine yalnızca tek soruyla ilgilenildiğini iddia eder. Sayı bütünüyle dışlanmamış.
+The researchers were as interested in why people did not return as in how many of them had left.|As … as iki konuya eşit ilgi bildirir. Kaynakta geri dönmeme nedenine öncelik veriliyor.
+
+Sınırlayıcının konumu|Ziyaretçilerin sergi salonunda fotoğraf çekmesine yalnızca hafta içi izin veriliyor.|Yalnızca sözcüğü izin verilen kişileri mi, yeri mi, günleri mi sınırlıyor?^Kısıtlama izin verilen günlere ait. Ziyaretçiler fotoğraf çekmek zorunda değil, hafta içinde buna izin veriliyor.
+Visitors are allowed to take photographs in the exhibition hall only on weekdays.|Are allowed izin anlamını, only on weekdays ise iznin geçerli olduğu günlerin sınırını korur.
+Only visitors are allowed to take photographs in the exhibition hall on weekdays.|Only visitors, izni kişiler bakımından sınırlar. Hafta sonu izin olmadığı bilgisi kaybolur.
+Visitors are allowed to take photographs only in the exhibition hall on weekdays.|Only in the exhibition hall, fotoğraf çekilebilen yeri sınırlar. Gün kısıtını ifade etmez.
+Visitors are required to take photographs in the exhibition hall on weekdays only.|Required fotoğraf çekmeyi zorunlu hâle getirir. Kaynakta yalnızca izin bildiriliyor.
+Visitors are allowed to take photographs in the exhibition hall every day except weekdays.|Except weekdays hafta içini dışarıda bırakır. İzin verilen günler tersine çevrilmiş.
+
++Olumsuz kararda zaman sınırı|Kurul, yeni bulgular bağımsız bir ekip tarafından incelenene kadar öneriyi oylamamaya karar verdi.|Oylamayı ertelemek ile öneriye karşı oy vermek arasındaki farkı koru. İncelemeyi kim yapacak?^Kurulun kararı, bağımsız inceleme tamamlanmadan oylama yapmamak. İnceleme sonrasındaki oyun yönü veya tarihi belirtilmiyor.
+The board decided not to vote on the proposal until the new findings had been reviewed by an independent team.|Not to vote on … until oylamayı inceleme sonrasına bırakır. Edilgen yapı incelemenin bağımsız ekipçe yapılacağını gösterir.
+The board decided to vote against the proposal once an independent team had reviewed the new findings.|Vote against öneriye karşı oy vermek demektir. Oylamanın ertelenmesinden sonucun ne olacağı çıkarılamaz.
+The board decided to vote on the proposal before an independent team reviewed the new findings.|Before oylamayı incelemeden önceye alır. Kaynakta bu dönemde oylama yapılmaması kararlaştırılmış.
+An independent team decided not to vote on the proposal until the board had reviewed the new findings.|Karar veren kurulla bulguları inceleyecek bağımsız ekibin görevlerini değiştiriyor.
+The board decided not to review the new findings until an independent team had voted on the proposal.|Ertelenen eylemi inceleme yapıyor ve oylamayı bağımsız ekibe veriyor. Zaman sırası da ters.
 
